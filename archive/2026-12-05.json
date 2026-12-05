@@ -1,5 +1,25 @@
 [
 {
+"link": "https://21stcenturywire.com/2026/12/05/europe-tries-to-provoke-russia-into-war-iran-corners-trump-col-larry-wilkerson-patrick-henningsen/",
+"title": "Europe Tries to Provoke Russia Into War, Iran Corners Trump – Col. Larry Wilkerson & Patrick Henningsen",
+"desc": "Danny Haiphong | Is there a danger of Ukraine and Iran conflicts expanding, and even converging?",
+"src": "21st Century Wire",
+"grp": "fringe",
+"pub": "2026-12-05T17:27:10+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://activistpost.com/aspirin-may-fight-cancer-but-not-for-the-reason-you-think/",
+"title": "Aspirin May Fight Cancer — But Not for the Reason You Think",
+"desc": "Story at-a-glance I’ve written before about the many health benefits of aspirin that many people don’t hear about — from protecting your heart and preventing cancer to boosting your metabolism and balancing your hormones. But new research is revealing something about aspirin and cancer that changes the story in ways […] The post Aspirin May Fight Cancer — But Not for the Reason You Think appeared ",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-05T20:00:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://activistpost.com/pentagon-fails-9th-straight-audit-cant-account-for-2-trillion/",
 "title": "Pentagon fails 9th straight audit, can’t account for $2 trillion",
 "desc": "But yet it wants more money for the war and a total of $1.5 trillion next year. Taxpayer money is flowing to the Pentagon at record levels, yet the Pentagon can’t actually tell you where all that money is going. That’s the conclusion from the Pentagon’s 9th consecutive failed financial […] The post Pentagon fails 9th straight audit, can’t account for $2 trillion appeared first on Activist Post .",
@@ -60,6 +80,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://dailysceptic.org/2026/12/05/take-me-back-to-memory-lane-and-a-human-being/",
+"title": "The Digital Revolution Nobody Asked For",
+"desc": "From QR codes and 'donotreply' emails to the battle to see your GP, Alexander McKibbin asks whatever happened to a bit of human contact – and why technology seems to make everything worse. The post The Digital Revolution Nobody Asked For appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-05T17:00:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://dailysceptic.org/2026/12/05/the-c-word-problem-in-australia/",
 "title": "The ‘C’ Word Problem in Australia",
 "desc": "Australia's politicians have a dismal record on free speech, says James Allan. Labor wants to censor the internet, the Libs repeatedly fail to stand up for free speech and One Nation's plan to protect it is barking mad. The post The ‘C’ Word Problem in Australia appeared first on The Daily Sceptic .",
@@ -100,6 +130,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
+"title": "Homemade Turbopump Keeps Itself from Melting",
+"desc": "Although they get less attention than such components as engines, heat shields, and valves, turbopumps are one of the hardest parts of a rocket to design. A turbopump burns a …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-05T21:00:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
 "title": "It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!",
 "desc": "There are a lot of ways you can put thread together to make fabric, but in terms of mechanization it usually comes down to weaving, braiding, or knitting. Weaving, of …read more",
@@ -107,6 +147,16 @@
 "grp": "cyber",
 "pub": "2026-12-05T09:00:20+00:00",
 "seen": "2026-12-05T09:14:59.867385+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
+"title": "That’s Not My Forearm, It’s My Trackpad",
+"desc": "As personal technology progresses, so too must user interfaces evolve. EpiPad is an example of how unusual and interesting the early steps in experimental new directions can be. EpiPad is …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-05T18:00:58+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
 "day": "2026-12-05"
 },
 {
@@ -120,6 +170,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+"title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+"desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-05T17:28:53+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
 "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
 "desc": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
@@ -130,6 +190,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+"title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+"desc": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-05T18:12:30+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
 "title": "The State of Cybersecurity in the Age of AI",
 "desc": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
@@ -137,6 +207,26 @@
 "grp": "cyber",
 "pub": "2026-12-05T11:16:48+00:00",
 "seen": "2026-12-05T13:29:04.719637+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://thenewamerican.com/us/culture/faith-and-morals/whites-only-pagan-church-is-growing-resulting-in-fear-and-ire-and-ignorance/",
+"title": "Whites-only Pagan Church Is Growing, Resulting in Fear and Ire — and Ignorance",
+"desc": "The Asatru Folk Assembly for whites is a bit like Kwanzaa is for blacks, in that it seduces the target race away from Christianity. ... The post Whites-only Pagan Church Is Growing, Resulting in Fear and Ire — and Ignorance appeared first on The New American .",
+"src": "The New American",
+"grp": "fringe",
+"pub": "2026-12-05T18:23:50+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+"title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+"desc": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-05T19:29:11+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
 "day": "2026-12-05"
 },
 {
@@ -157,6 +247,26 @@
 "grp": "cyber",
 "pub": "2026-12-05T15:05:15+00:00",
 "seen": "2026-12-05T17:10:51.022735+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+"title": "Mixpanel discloses new security breach impacting customers",
+"desc": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-05T20:33:30+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.foxnews.com/media/trump-fires-back-james-carville-over-profanity-laced-podcast-attack-resignation-prediction",
+"title": "Trump fires back at James Carville over profanity-laced podcast attack, resignation prediction",
+"desc": "Donald Trump blasted James Carville as an \"unhinged lunatic\" on Truth Social after the political strategist claimed the president would resign by spring.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-05T17:32:29+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
 "day": "2026-12-05"
 },
 {
@@ -190,6 +300,26 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.foxnews.com/politics/trump-pumps-brakes-35000-truckers-who-failed-english-checks-sweeping-crackdown",
+"title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
+"desc": "The Trump administration pulled over 35,000 truck drivers off roads over failed English proficiency tests in a crackdown on commercial trucking safety.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-05T19:21:02+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
+"title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China",
+"desc": "The United Kingdom's MI6 chief Blaise Metreweli warned AI \"might accelerate access to the development of chemical, biological, or autonomous weapons.\"",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-05T19:53:09+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.foxnews.com/tech/fall-detection-robot-help-seniors-living-alone",
 "title": "Fall detection robot could help seniors living alone",
 "desc": "University at Buffalo students built Pebble, a fall detection robot that listens for falls and alerts caregivers, no smartwatch or pendant needed.",
@@ -197,6 +327,26 @@
 "grp": "cyber",
 "pub": "2026-12-05T15:14:12+00:00",
 "seen": "2026-12-05T17:10:51.022735+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.foxnews.com/us/chicago-man-accused-wreaking-havoc-state-property-breaching-coast-guard-ship",
+"title": "Chicago man accused of wreaking havoc on state property before breaching Coast Guard ship",
+"desc": "A 27-year-old Chicago man allegedly broke onto the Coast Guard icebreaker Biscayne Bay in St. Ignace, Michigan, and activated its sprinklers, police say.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-05T20:00:20+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.foxnews.com/us/inside-mass-shooter-fan-clubs-radicalizing-teens-plain-sight-turning-kids-copycat-killers",
+"title": "Inside the mass shooter ‘fan clubs’ radicalizing teens in plain sight, turning kids into copycat killers",
+"desc": "From suicide tribute edits to shooter AI chatbots, a leaderless online network is gamifying mass murder and turning isolated teens into copycat killers.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-05T17:53:05+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
 "day": "2026-12-05"
 },
 {
@@ -217,6 +367,16 @@
 "grp": "cyber",
 "pub": "2026-12-05T15:43:57+00:00",
 "seen": "2026-12-05T17:10:51.022735+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.globalresearch.ca/dinheiro-destinado-a-ucrania-desaparece-na-belgica/5947645",
+"title": "Dinheiro destinado à Ucrânia “desaparece” na Bélgica",
+"desc": "Ao que parece, a política de apoio à Ucrânia está sendo usada para mascarar diversos esquemas de corrupção e lavagem de dinheiro em toda a Europa. As autoridades de alguns países europeus simplesmente não conseguem prestar contas sobre o paradeiro … The post Dinheiro destinado à Ucrânia “desaparece” na Bélgica appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-05T17:46:23+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
 "day": "2026-12-05"
 },
 {
@@ -320,6 +480,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.snopes.com/collections/lead-azide-detonation-rumors/",
+"title": "5 claims about Army's lead azide detonation in Iowa, investigated",
+"desc": "The public had questions about whether the explosion was real, where it would take place and what was being detonated.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-05T19:00:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.survivalsullivan.com/survival-hygiene-tips/",
 "title": "7 Survival Hygiene Tips for When SHTF",
 "desc": "It’s no secret that, in a survival situation, you’ll face an enemy just as dangerous as than the disaster itself: disease. Whether we’re talking about mosquitos, rats, or invisible microorganisms, you’re looking at an entire array of hygiene issues that could complicate your survival.. And don’t think that if you bug in, you’ll be safe […] The post 7 Survival Hygiene Tips for When SHTF appeared fi",
@@ -370,6 +540,26 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/breaking-fort-hood-terrorist-nidal-hasan-executed-firing/",
+"title": "BREAKING: Fort Hood Terrorist Nidal Hasan Executed by Firing Squad in Front of Survivors – Firing Squad Included FEMALE SOLDIER – with Details",
+"desc": "The Fort Hood Jihadist is dead. The post BREAKING: Fort Hood Terrorist Nidal Hasan Executed by Firing Squad in Front of Survivors – Firing Squad Included FEMALE SOLDIER – with Details appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T19:25:45+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/china-courts-iraq-belt-road-pitch-after-rubio/",
+"title": "China Courts Iraq With Belt and Road Pitch After Rubio Warned Baghdad Over Iranian Oil to China",
+"desc": "China's embassy in Baghdad said on November 26 that Beijing is ready to expand its strategic partnership with Iraq and deepen cooperation under the Belt and Road Initiative, Iraq's state news agency reported. The post China Courts Iraq With Belt and Road Pitch After Rubio Warned Baghdad Over Iranian Oil to China appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T20:20:02+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/clinton-appointed-federal-judge-strikes-down-trump-dhs/",
 "title": "Clinton-Appointed Federal Judge Strikes Down Trump DHS Policy Requiring Detention and Re-Vetting of Refugees Who Fail to Obtain Green Cards After One Year",
 "desc": "A federal judge in Massachusetts ruled on Friday to vacate a Department of Homeland Security (DHS) policy that allowed for the arrest and detention of refugees who have been in the United States for over a year without obtaining permanent residency. The post Clinton-Appointed Federal Judge Strikes Down Trump DHS Policy Requiring Detention and Re-Vetting of Refugees Who Fail to Obtain Green Cards A",
@@ -390,6 +580,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/europe-vows-board-more-russian-shadow-fleet-tankers/",
+"title": "Europe Vows to Board More Russian Shadow Fleet Tankers as the U.S. Navy Turns Back 163 Ships in Its Iran Blockade",
+"desc": "Officials from about 40 countries met in Paris on Dec. The post Europe Vows to Board More Russian Shadow Fleet Tankers as the U.S. Navy Turns Back 163 Ships in Its Iran Blockade appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T17:20:59+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/exclusive-interview-rep-tim-burchett-gives-democrats-history/",
 "title": "EXCLUSIVE INTERVIEW – Rep. Tim Burchett Gives Democrats A History Lesson On The Constitution",
 "desc": "Rep. The post EXCLUSIVE INTERVIEW – Rep. Tim Burchett Gives Democrats A History Lesson On The Constitution appeared first on The Gateway Pundit .",
@@ -400,6 +600,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/feel-good-video-day-right-wing-reporter-beats/",
+"title": "Feel-Good Video of the Day: Right Wing Reporter Beats Antifa to a Pulp in Paris After He was Attacked for Reporting!",
+"desc": "Here's your feel-good story of the day... The post Feel-Good Video of the Day: Right Wing Reporter Beats Antifa to a Pulp in Paris After He was Attacked for Reporting! appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T19:40:51+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/fl-gov-ron-desantis-blasts-senate-republicans-failing/",
 "title": "FL Gov. Ron DeSantis Blasts Senate Republicans for Failing to Deliver: “We Had a Trifecta! We Had a Once in a Generation Opportunity!”",
 "desc": "Florida Governor Ron DeSantis blasted Republicans in the Senate for a \"lack of productivity\" when Republicans had control of the House, Senate, and the Presidency over the last two years, and credited their failures for the midterm bloodbath last month. \"We have a mandate,\" the Republicans used to say after a decisive victory in 2024. The post FL Gov. Ron DeSantis Blasts Senate Republicans for Fai",
@@ -407,6 +617,16 @@
 "grp": "fringe",
 "pub": "2026-12-05T16:45:08+00:00",
 "seen": "2026-12-05T17:10:51.022735+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/going-viral-woman-dressed-as-christmas-elf-arrested/",
+"title": "Woman Dressed as Christmas Elf Arrested on Cape Cod on DUI Charges After Police Chase",
+"desc": "A woman dressed in a Christmas elf costume was arrested on Cape Cod this week on DUI charges after a low-speed police chase. The post Woman Dressed as Christmas Elf Arrested on Cape Cod on DUI Charges After Police Chase appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T18:00:26+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
 "day": "2026-12-05"
 },
 {
@@ -440,6 +660,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/man-florida-arrested-attempted-murder-placed-immigration-detainer/",
+"title": "Man in Florida Arrested for Attempted Murder, Placed on Immigration Detainer Hold",
+"desc": "A man in Florida had an immigration detainer placed on him after being arrested for attempted murder. The post Man in Florida Arrested for Attempted Murder, Placed on Immigration Detainer Hold appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T21:00:06+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/new-details-emerge-about-us-attorney-san-diego/",
 "title": "New Details Emerge About US Attorney in San Diego Who Died by Suicide",
 "desc": "Former Assistant US Attorney Andrew Haden was found dead inside the Edward J. The post New Details Emerge About US Attorney in San Diego Who Died by Suicide appeared first on The Gateway Pundit .",
@@ -470,6 +700,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/she-thinks-its-okay-me-see-male-genitalia/",
+"title": "“She Thinks it’s Okay for Me to See Male Genitalia in My Locker Room” – High School Senior Blasts Seattle Mayor for Backing Lawsuit Against Voter-Approved Girls’ Sports Initiative",
+"desc": "A Washington high school senior joined Fox News on Saturday and slammed the mayor of Seattle for teaming up with the ACLU to enforce cruel policies, subjecting female athletes \"to see male genitalia\" in their locker rooms and compete against males in sports. \"None of the girls are okay with this happening,\" 17-year-old basketball and track star Frances Staudt said. The post “She Thinks it’s Okay f",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T20:40:27+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/trump-goes-james-carville-following-carvilles-unhinged-profanity/",
 "title": "Trump Goes Off on James Carville Following Carville’s Unhinged, Profanity-Laced Holiday Message",
 "desc": "President Trump raged against longtime Democratic strategist James Carville on Friday, calling him \"one of the dumbest and most unhinged Lunatics in Politics.\" This comes after Carville went on a crazed, profanity-laced rant against Trump on his \"James Carville Explains\" podcast, attacking Trump and predicting that Trump would resign by Tax Day on April 15 to receive a pardon from JD Vance. The po",
@@ -480,6 +720,36 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/trumps-sleazebag-gets-six-months-bolton-attacked-hillarys/",
+"title": "‘Sleazebag’ Gets Six Months: Bolton Attacked Hillary’s Emails, Then Iran Hacked His AOL Account",
+"desc": "Former National Security Advisor John Bolton was sentenced Friday to six months in federal prison for retaining classified information, some of which he sent through a personal AOL account that hackers linked to Iran later breached. The post ‘Sleazebag’ Gets Six Months: Bolton Attacked Hillary’s Emails, Then Iran Hacked His AOL Account appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T17:40:20+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/turning-point-usa-announces-massive-expansion-phoenix-headquarters/",
+"title": "Turning Point USA Announces Massive Expansion of Phoenix Headquarters to Serve as “Permanent Home for the Conservative Movement”",
+"desc": "Turning Point USA announced Saturday that it will expand its Phoenix, Arizona, headquarters into a sprawling hub, fulfilling late founder Charlie Kirk's 100-year vision of building \"a permanent home for the conservative movement.\" The multi-year expansion is set to include more than 100,000 square feet of new facilities to honor the slain Turning Point founder, Charlie Kirk. The post Turning Point",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T20:00:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/unitedhealthcare-ceo-killer-luigi-mangione-says-i-am/",
+"title": "UnitedHealthcare CEO Killer Luigi Mangione Says, ‘I Am Certainly Not a Hero’ While Begging Judge for 25 Year Sentence",
+"desc": "Luigi Mangione has told a federal judge he is “certainly not a hero” and that the online admiration he received after gunning down UnitedHealthcare CEO Brian Thompson is “both unwarranted and misplaced.” In a letter filed ahead of his December 18 sentencing, the 28-year-old University of Pennsylvania graduate also apologized to Thompson’s family for “the terrible thing that I have done” and said h",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T18:20:06+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/video-hillary-clinton-calls-prosecution-elon-musk-muskrats/",
 "title": "(VIDEO) Hillary Clinton Calls for Prosecution of Elon Musk and “Muskrats” at DOGE – Says “Millions” Will Die Because of DOGE Cuts",
 "desc": "Hillary Clinton said on Thursday that she wants to see Elon Musk and his Department of Government Efficiency staffers, many of whom were young software engineers, investigated and prosecuted for trying to save Americans money. DOGE estimated savings of $110 billion across contracts, grants, and leases, but Congress failed to codify nearly all the spending cuts, except for its one and only $9 billi",
@@ -487,6 +757,26 @@
 "grp": "fringe",
 "pub": "2026-12-05T16:15:32+00:00",
 "seen": "2026-12-05T17:10:51.022735+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/watch-mamdani-posts-video-himself-singing-antifa-anthem/",
+"title": "WATCH: Mamdani Posts Video of Himself Singing Antifa Anthem ‘Bella Ciao,’ the Same Lyrics Found on Charlie Kirk’s Killer’s Bullet Casing",
+"desc": "New York City Mayor Zohran Mamdani opened a promotional video for a Metropolitan Opera ticket lottery by singing the opening lines of “Bella Ciao,” the Italian folk song long adopted as an Antifa anthem by the far left. The post WATCH: Mamdani Posts Video of Himself Singing Antifa Anthem ‘Bella Ciao,’ the Same Lyrics Found on Charlie Kirk’s Killer’s Bullet Casing appeared first on The Gateway Pund",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T19:00:54+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/whoa-80000-lb-semi-truck-swerves-oncoming-traffic/",
+"title": "WHOA! 80,000 lb Semi-Truck Swerves into Oncoming Traffic, Hits Power Pole During Wild Cartel-Linked Police Chase in Oklahoma City – Sparks Shootout (VIDEO)",
+"desc": "Oklahoma Highway Patrol and State Troopers were led on a wild chase through Oklahoma City on Tuesday while pursuing a cartel-linked semi-truck, resulting in gunfire. Per Oklahoma News9, the suspect told police he was being forced to drive a load of \"supplies\" for the Sinaloa Cartel and MS13. The post WHOA! 80,000 lb Semi-Truck Swerves into Oncoming Traffic, Hits Power Pole During Wild Cartel-Linke",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-05T18:40:47+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
 "day": "2026-12-05"
 },
 {
@@ -550,6 +840,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/five-more-oil-tankers-explode-eastern-strait-hormuz-saturday-irgc",
+"title": "Five More Oil Tankers Explode In Eastern Strait Of Hormuz On Saturday: IRGC",
+"desc": "Five More Oil Tankers Explode In Eastern Strait Of Hormuz On Saturday: IRGC Saturday saw another big day of Iranian attacks on international shipping in the Strait of Hormuz, with the IRGC Navy claiming that five oil tankers caught fire in the contested waterway , after seeking passage through \"unauthorized routes\". The attacks occurred in the afternoon and evening (local time) in the eastern part",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-05T20:00:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/germanys-largest-state-reveals-whos-doing-street-raping",
 "title": "Germany's Largest State Reveals Who's Doing The Street Raping",
 "desc": "Germany's Largest State Reveals Who's Doing The Street Raping Authored by Remix News Staff via Remix News , In the first half of 2026, German police in the state of North Rhine-Westphalia recorded 51 rapes committed on public streets and squares. Incredibly, the data shows that 75 percent of the suspects who have been apprehended for this crime are foreigners or have a dual passport . A number of ",
@@ -610,6 +910,16 @@
 "day": "2026-12-05"
 },
 {
+"link": "https://www.zerohedge.com/markets/watch-trump-brings-john-waynes-family-stage-renames-national-forest-and-peak-after-duke",
+"title": "Watch: Trump Brings John Wayne's Family On Stage, Renames A National Forest And A Peak After The Duke",
+"desc": "Watch: Trump Brings John Wayne's Family On Stage, Renames A National Forest And A Peak After The Duke Authored by Travis Gillmore via The Epoch Times , President Donald Trump signed an executive order honoring actor John Wayne while delivering the keynote address at the Reagan National Defense Forum on Friday. The order renames the San Bernardino National Forest the John Wayne National Forest and ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-05T17:30:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
 "link": "https://www.zerohedge.com/military/us-army-building-autonomous-kill-webs-russias-doorstep",
 "title": "US Army Building \"Autonomous Kill Webs\" On Russia's Doorstep",
 "desc": "US Army Building \"Autonomous Kill Webs\" On Russia's Doorstep Authored by Dave DeCamp via Antiwar.com , The acting commander of US Army Europe and Africa said on Thursday that the US military is working to create a data-sharing \"kill web\" across NATO's \"eastern flank\" in Eastern Europe as part of the preparations for a potential future war with Russia . Maj. Gen. Christopher R. Norrie made the comm",
@@ -637,6 +947,66 @@
 "grp": "fringe",
 "pub": "2026-12-05T15:35:00+00:00",
 "seen": "2026-12-05T17:10:51.022735+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.zerohedge.com/political/hasan-will-be-executed-question-when-fort-hood-killers-final-supreme-court-gambit",
+"title": "Firing Squad Executes Nidal Hassan, The Fort Hood Shooter Who Murdered 13",
+"desc": "Firing Squad Executes Nidal Hassan, The Fort Hood Shooter Who Murdered 13 Fort Hood shooter Nidal Hassan, 56, of Arlington County, Virginia was executed by firing squad at Fort Hood, Texas on Saturday - where he murdered 13 people and wounded 30 others in a November, 2009 rampage. According to a statement, \" The firing squad consisted of 14 Soldiers - four live firing squad members, nine blank fir",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-05T20:05:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.zerohedge.com/political/mangione-apologizes-asks-25-years-lawyers-say-feds-want-life-only-because-victim-was-ceo",
+"title": "Mangione Apologizes, Asks For 25 Years As Lawyers Say Feds Want Life Only Because Victim Was A CEO",
+"desc": "Mangione Apologizes, Asks For 25 Years As Lawyers Say Feds Want Life Only Because Victim Was A CEO Luigi Mangione's lawyers asked a federal judge on Saturday to sentence him to 25 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, in an 81-page sentencing memo arguing that years of chronic back pain sent him from \"the precipice of suicide to perpetrating an unimaginable act.\" ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-05T18:00:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.zerohedge.com/political/over-5000-illegal-immigrant-truckers-cdls-arrested-including-three-child-sex-offenders",
+"title": "Over 5,000 Illegal Immigrant Truckers With CDLs Arrested, Including Three Child Sex Offenders",
+"desc": "Over 5,000 Illegal Immigrant Truckers With CDLs Arrested, Including Three Child Sex Offenders Authored by Aldgra Fredly via The Epoch Times , Nearly 5,200 illegal immigrants with commercial driver's licenses (CDL) had been arrested and taken off the roads as part of a federal crackdown since September, Homeland Security Secretary Markwayne Mullin said on Dec. 3. Mullin told reporters that 5,188 il",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-05T18:30:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.zerohedge.com/political/ukraine-fighting-spills-natos-backyard-wargame-shows-estonia-invasion-would-be-bloodbath",
+"title": "Ukraine Fighting Spills Into NATO's Backyard As Wargame Shows Estonia Invasion Would Be Bloodbath",
+"desc": "Ukraine Fighting Spills Into NATO's Backyard As Wargame Shows Estonia Invasion Would Be Bloodbath As regular readers know all too well , things are heating up in Europe. Within the past month alone, Ukrainian drones have crippled a Russian warship in the Gulf of Finland and set a Russian military-linked cargo ship ablaze just 11 nautical miles off Estonia's coast , while Russian missiles strayed i",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-05T19:35:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.zerohedge.com/political/well-see-you-court-biden-judge-hands-maine-win-over-trump-boys-girls-sports",
+"title": "\"We'll See You In Court\": Biden Judge Hands Maine A Win Over Trump On Boys In Girls' Sports",
+"desc": "\"We'll See You In Court\": Biden Judge Hands Maine A Win Over Trump On Boys In Girls' Sports Authored by Rachel Roberts via The Epoch Times , A federal judge on Wednesday dismissed a lawsuit brought by the U.S. Department of Justice against Maine , challenging the state's refusal to bar males who identify as transgender from competing in women's and girls' sports. The ruling, by District Judge Stac",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-05T19:10:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
+"day": "2026-12-05"
+},
+{
+"link": "https://www.zerohedge.com/political/you-want-do-michael-trump-names-un-ambassador-waltz-white-house-press-secretary",
+"title": "\"You Want To Do That, Michael?\": Trump Names UN Ambassador Waltz White House Press Secretary",
+"desc": "\"You Want To Do That, Michael?\": Trump Names UN Ambassador Waltz White House Press Secretary Authored by Aldgra Fredly via The Epoch Times , President Donald Trump announced on Friday that he has appointed Mike Waltz, who currently serves as U.S. Ambassador to the United Nations, as White House press secretary . Trump announced the appointment in a Truth Social post , saying that Waltz would begin",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-05T20:55:00+00:00",
+"seen": "2026-12-05T21:07:46.359301+00:00",
 "day": "2026-12-05"
 },
 {
