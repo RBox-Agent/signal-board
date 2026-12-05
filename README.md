@@ -1,4 +1,9 @@
-# signal-board (private)
-Builds the Signal Board page, archives every headline by day, uploads to Neocities.
-Runs every 4 hours on GitHub Actions. Needs one secret: NEOCITIES_API_KEY.
-No license needed: private repo.
+# signal-board
+
+Builds the Signal Board news page: pulls public RSS/Atom feeds, keeps a daily archive of headlines, and publishes a static site to GitHub Pages every 4 hours with GitHub Actions. No secrets are used. The page escapes all feed text.
+
+Headlines belong to their sources. The page only shows the title, a short excerpt and a link.
+
+## License
+
+MIT. Free to use, just credit RickintheBox.

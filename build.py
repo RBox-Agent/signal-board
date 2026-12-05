@@ -8,7 +8,6 @@ import parse as P
 E = html.escape
 HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
-BASE = 'rbox-mirror/signal-test'          # Neocities folder
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36'
 PST = timezone(timedelta(hours=-8))
 now = datetime.now(timezone.utc)
@@ -19,7 +18,7 @@ STOP = set('about after again also been before being between could does from hav
 def fetch(url):
     for _ in range(2):
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=30).read()
+            return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=20).read()
         except Exception as e:
             err = e
     print('FEED FAIL', url, err); return None
@@ -121,7 +120,7 @@ CSS = '''<style>
 def head(title, up, sub, extra=''):
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\' \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'self\'; form-action \'none\'; base-uri \'none\'">{extra}<title>{E(title)}</title>'
             f'<link rel="stylesheet" href="{up}assets/style.css">{CSS}</head><body><div class="scanlines"></div><div class="page-shell">'
-            f'<nav class="topnav panel"><a href="{up}games.html">Games</a><a href="https://rboxdev.neocities.org/">The Box Brief</a><a href="https://rboxdev.neocities.org/security/">Out of the Box Security</a>'
+            f'<nav class="topnav panel"><a href="https://rboxdev.neocities.org/rbox-mirror/games">Games</a><a href="https://rboxdev.neocities.org/">The Box Brief</a><a href="https://rboxdev.neocities.org/security/">Out of the Box Security</a>'
             f'<a href="{sub}history/">History</a></nav>')
 stamp = now.astimezone(PST).strftime('%Y-%m-%d %H:%M PST')
 FOOT = '<footer class="panel small">Headlines belong to their sources. This page links out and copies only the headline and a short excerpt. Rebuilt automatically by a scheduled job.</footer></div>'
@@ -145,7 +144,7 @@ psrc = ', '.join(n for n, g, u in FEEDS if g == 'prep')
 nm = sum(1 for d in fr if match(d))
 warn = f'<p class="small">Feeds that failed on this run: {E(", ".join(failed))}</p>' if failed else ''
 boot = f'> connecting to {len(FEEDS)} feeds...\\n> {len(fr)+len(cy)+len(fcl)+len(pp)} items decrypted\\n> trending themes: {len(themes)}\\n> status: DO NOT TRUST ANYTHING. CHECK EVERYTHING.\\n> '
-main = (head('RBox Mirror // SIGNAL BOARD', '../', '') +
+main = (head('RBox Mirror // SIGNAL BOARD', '', '') +
  f'<header class="panel hero glow"><div><p class="eyebrow">RBox Mirror // auto-refreshing</p><h1>SIGNAL BOARD</h1><p class="tagline">The latest spicy news and the theories everyone is chasing. Read it all, believe it carefully.</p></div>'
  f'<div class="status-card"><p>PULLED: <span>{stamp}</span></p><p>FRINGE ITEMS: <span>{len(fr)}</span></p><p>CYBER ITEMS: <span>{len(cy)}</span></p><p>IN THE ARCHIVE: <span>{len(arch)}</span></p><p>CLEARANCE: <span class="redact">TOP SECRET</span></p></div></header>'
  f'<div class="term"><div class="bar">root@rbox-mirror:~# ./signal --pull all --classified</div><pre id="t"></pre></div>'
@@ -169,12 +168,12 @@ for day in days:
     its = sorted(byday[day], key=eff, reverse=True)
     idx = days.index(day)
     nav = ''.join([f'<a href="{days[idx+1]}.html">&larr; {days[idx+1]}</a> ' if idx + 1 < len(days) else '', f'<a href="{days[idx-1]}.html">{days[idx-1]} &rarr;</a>' if idx > 0 else ''])
-    files[f'history/{day}.html'] = (head(f'Signal Board // {day}', '../../', '../') +
+    files[f'history/{day}.html'] = (head(f'Signal Board // {day}', '../', '../') +
       f'<header class="panel"><p class="eyebrow">SIGNAL BOARD // ARCHIVE</p><h1>{day}</h1><p class="small">{len(its)} headlines first seen this day (Pacific time). <a href="./">All days</a> &middot; {nav}</p></header>'
       f'<section class="panel"><input id="q" class="srch" placeholder="filter this day..." autocomplete="off">{chips(its)}</section>'
       f'<section class="panel">{"".join(card(d, False, True) for d in its)}</section>' + FOOT + FILT + '</body></html>')
 rows = ''.join(f'<li><a href="{d}.html">{d}</a> <span class="small">{len(byday[d])} items</span></li>' for d in days)
-files['history/index.html'] = (head('Signal Board // History', '../../', '../') +
+files['history/index.html'] = (head('Signal Board // History', '../', '../') +
   f'<header class="panel hero glow"><div><p class="eyebrow">SIGNAL BOARD // ARCHIVE</p><h1>HISTORY</h1><p class="tagline">Every headline the board has pulled, kept by day. {len(arch)} items across {len(days)} days.</p></div></header>'
   f'<section class="panel"><h2>Search everything</h2><input id="sq" class="srch" placeholder="search all headlines (e.g. iran, vaccine, bitcoin)..." autocomplete="off"><p class="small" id="sc"></p><div id="sr"></div></section>'
   f'<section class="panel"><h2>Days</h2><ul class="days">{rows}</ul></section>' + FOOT +
@@ -187,32 +186,14 @@ sl = ''
 for g, t in GN.items():
     sl += f'<h2>{t}</h2><ul class="srcs">' + ''.join(f'<li><a href="{E(base(u),quote=True)}" target="_blank" rel="noopener noreferrer">{E(n)}</a> <span class="small">feed: {E(u)}</span></li>' for n, gg, u in FEEDS if gg == g) + '</ul>'
 sl += '<h2>Links only (no usable feed)</h2><ul class="srcs">' + lk + '</ul>'
-files['sources.html'] = (head('Signal Board // Sources', '../', '', '<meta name="robots" content="noindex,nofollow">') +
+files['sources.html'] = (head('Signal Board // Sources', '', '', '<meta name="robots" content="noindex,nofollow">') +
   '<header class="panel"><p class="eyebrow">SIGNAL BOARD // INTERNAL</p><h1>SOURCES</h1><p class="small">Everything the board pulls from. Unlisted page: not in the nav, hidden from search engines.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')
 files['history/search.json'] = json.dumps([dict(t=i['title'], s=i['src'], l=i['link'], d=i['day']) for i in sorted(arch.values(), key=eff, reverse=True)], ensure_ascii=False, separators=(',', ':'))
 
-out = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else 'site'
+out = sys.argv[1] if len(sys.argv) > 1 else 'site'
+import shutil; os.makedirs(os.path.join(out, 'assets'), exist_ok=True); shutil.copy('assets/style.css', os.path.join(out, 'assets/style.css'))
 for p, c in files.items():
     fp = os.path.join(out, p); os.makedirs(os.path.dirname(fp), exist_ok=True); open(fp, 'w', encoding='utf-8').write(c)
 print('built', len(files), 'files into', out)
 
-# ---------- upload ----------
-if '--upload' in sys.argv:
-    key = os.environ['NEOCITIES_API_KEY']; H = {'Authorization': 'Bearer ' + key}
-    def api(path, data=None, headers=None):
-        req = urllib.request.Request('https://neocities.org/api/' + path, data=data, headers=dict(H, **(headers or {})))
-        return json.load(urllib.request.urlopen(req, timeout=60))
-    lst = api('list?path=' + urllib.parse.quote(BASE, safe=''))
-    remote = {x['path']: x.get('sha1_hash') for x in lst.get('files', []) if not x.get('is_directory')}
-    todo = []
-    for p, c in files.items():
-        b = c.encode('utf-8'); full = f'{BASE}/{p}'
-        if remote.get(full) != hashlib.sha1(b).hexdigest(): todo.append((full, b))
-    print('uploading', len(todo), 'of', len(files))
-    for i in range(0, len(todo), 20):
-        bd = uuid.uuid4().hex; body = b''
-        for full, b in todo[i:i+20]:
-            body += (f'--{bd}\r\nContent-Disposition: form-data; name="{full}"; filename="{os.path.basename(full)}"\r\nContent-Type: application/octet-stream\r\n\r\n').encode() + b + b'\r\n'
-        body += f'--{bd}--\r\n'.encode()
-        print(api('upload', body, {'Content-Type': 'multipart/form-data; boundary=' + bd}))
