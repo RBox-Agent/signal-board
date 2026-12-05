@@ -1,0 +1,30 @@
+name: refresh
+on:
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - name: Build and upload
+        env:
+          NEOCITIES_API_KEY: ${{ secrets.NEOCITIES_API_KEY }}
+        run: python build.py site --upload
+      - name: Save archive
+        run: |
+          git config user.name "RBox-Agent"
+          git config user.email "364709162+RBox-Agent@users.noreply.github.com"
+          git add archive
+          git diff --cached --quiet || git commit -m "archive $(date -u +%F-%H%M)"
+          git push
