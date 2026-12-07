@@ -1,0 +1,162 @@
+[
+{
+"link": "https://dailysceptic.org/2026/12/07/bloombergs-climate-evangelism-a-glassful-of-nonsense/",
+"title": "Bloomberg’s Climate Evangelism – A Glassful of Nonsense",
+"desc": "Bloomberg reckons the world is well on its way to ditching fossil fuels. The Daily Sceptic's Energy Editor Tilak Doshi takes apart the dodgy sums, hidden costs and wishful thinking behind the green energy sales pitch. The post Bloomberg’s Climate Evangelism – A Glassful of Nonsense appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-07T09:00:00+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://dailysceptic.org/2026/12/07/mi6s-recruitment-portal-reads-like-a-prospectus-for-a-childrens-boarding-school/",
+"title": "MI6’s Recruitment Portal Reads Like a Prospectus for a Children’s Boarding School",
+"desc": "MI6 is warning of growing threats from AI, Putin and foreign interference. So why does its recruitment website read more like a progressive boarding school prospectus? Charlotte Gill takes a look. The post MI6’s Recruitment Portal Reads Like a Prospectus for a Children’s Boarding School appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-07T07:00:00+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
+"title": "SDR Software Running On A Microcontroller",
+"desc": "As microcontrollers start to blur the distinction between an embedded processor and an application processor, it’s inevitable that over time we’ll see applications running on them that might once have …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-07T06:00:00+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://michelchossudovsky.substack.com/p/leaked-macron-burnham-call-reveals-plans-keep-ukraine-fighting-2029",
+"title": "Leaked Macron and Burnham Call Reveals Plans to Keep Ukraine Fighting Until 2029",
+"desc": "… The post Leaked Macron and Burnham Call Reveals Plans to Keep Ukraine Fighting Until 2029 appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-07T06:01:21+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+"title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+"desc": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-07T05:42:14+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+"title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+"desc": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-07T06:16:21+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+"title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+"desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-07T08:28:10+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+"title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+"desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-07T09:34:17+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+"title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+"desc": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-07T08:30:41+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.foxnews.com/us/pair-texas-deputies-wounded-hostage-standoff-released-hospital",
+"title": "Pair of Texas deputies wounded in hostage standoff released from hospital",
+"desc": "Two Montgomery County deputies wounded in a Texas hostage standoff are home from the hospital, but a sergeant remains in critical condition, officials say.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-07T05:54:31+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.globalresearch.ca/looking-back-2022-ukraine-rest-story/5803236",
+"title": "Looking Back on 2022: Ukraine and the Rest of the Story",
+"desc": "[This article was written by the late CRG Research Associate Dr. Chandra Muzaffar in 2022. Since 2022, three wars have erupted: the Russia-Ukraine NATO-EU-proxy war, Israel’s genocide in Gaza, and US-Israel war with Iran. Their impacts reach beyond the frontlines. … The post Looking Back on 2022: Ukraine and the Rest of the Story appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-07T06:30:38+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.technocracy.news/second-hand-witness-when-ai-writes-police-reports/",
+"title": "Second-Hand Witness: When AI Writes Police Reports…",
+"desc": "Two professors of criminology report that \"the early evidence on the effectiveness of AI report writing unpromising and the risks significant.\" Indeed. A machine writing a report about a police incident is absurd. It introduces error, subtle fabrications and even outright hallucinations. If you are ever subject to or mentioned in a police report, demand immediate access to any video or audio colle",
+"src": "Technocracy News",
+"grp": "fringe",
+"pub": "2026-12-07T08:00:42+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.zerohedge.com/energy/blockade-proof-russias-second-gas-pipeline-china-almost-done-europe-shuts-its-door",
+"title": "Blockade-Proof: Russia's Second Gas Pipeline To China Is Almost Done As Europe Shuts Its Door",
+"desc": "Blockade-Proof: Russia's Second Gas Pipeline To China Is Almost Done As Europe Shuts Its Door Authored by Natalia Katona via OilPrice.com , Gazprom expects to open a second gas pipeline route to China in January 2027, just as the EU's ban on Russian LNG takes full effect. The two routes could lift Gazprom's deliveries to China to 56 billion m3/year, but how quickly it gets there depends partly on ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-07T07:00:00+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.zerohedge.com/energy/when-does-berlin-begin-panic-about-its-gas",
+"title": "When Does Berlin Begin To Panic About Its Gas",
+"desc": "When Does Berlin Begin To Panic About Its Gas Germany's natural gas inventories have dropped below half full at the earliest point on record , leaving an unusually thin supply buffer as colder weather and weak renewable generation drive up demand and accelerate withdrawals. The rapid drawdown is occurring even as elevated NatGas prices trigger what a senior EU government energy official describes ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-07T07:45:00+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.zerohedge.com/military/american-friendly-fire-believed-responsible-downed-f-16-near-iran",
+"title": "Pentagon Belatedly Confirms US Friendly Fire Behind Downed F-16 Near Iran",
+"desc": "Pentagon Belatedly Confirms US Friendly Fire Behind Downed F-16 Near Iran The Pentagon has belatedly issued official confirmation that the F-16 warplane that went down near the Strait of Hormuz on December 4 was likely mistakenly targeted by another US aircraft in a \"highly dynamic operating environment.\" Or in other words, it was a friendly fire incident . US Central Command (CENTCOM’) on Sunday ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-07T05:00:00+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+},
+{
+"link": "https://www.zerohedge.com/technology/buying-unitree-humanoid-robot-could-get-harder-china-tightens-export-controls",
+"title": "Buying A Unitree Humanoid Robot Could Get Harder As China Tightens Export Controls",
+"desc": "Buying A Unitree Humanoid Robot Could Get Harder As China Tightens Export Controls The Trump administration is restricting China's access to advanced AI Nvidia chips. Beijing appears to be hitting back in another way by restricting robots, components, and technical expertise needed to bring physical AI into the real world . On Monday, the Commerce Ministry and Customs Agency announced new export l",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-07T06:00:00+00:00",
+"seen": "2026-12-07T09:45:37.981922+00:00",
+"day": "2026-12-07"
+}
+]
