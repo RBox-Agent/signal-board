@@ -1,0 +1,242 @@
+[
+{
+"link": "https://dailysceptic.org/2026/12/08/climate-spin-doctor-bob-wards-attack-on-me-over-hurricane-science/",
+"title": "Climate Spin Doctor Bob Ward’s Attack on Me Over Hurricane Science",
+"desc": "Hurricane experts in the US have found no compelling evidence of a long-term rise in Atlantic hurricanes due to global warming. So why did climate PR wonk Bob Ward accuse me of getting the science wrong? asks Paul Homewood. The post Climate Spin Doctor Bob Ward’s Attack on Me Over Hurricane Science appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-08T09:00:00+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://dailysceptic.org/2026/12/08/i-was-branded-a-kremlin-stooge-by-a-lib-dem-peer-with-a-stake-in-offshore-wind/",
+"title": "I Was Branded a Kremlin Stooge by a Lib Dem Peer With a Stake in Offshore Wind",
+"desc": "A Lib Dem peer with a vested interest in promoting offshore wind claimed the Global Warming Policy Foundation is funded by Putin. Lord Mackinlay, the Director, invited him to repeat it outside the Lords. So far, he hasn’t. The post I Was Branded a Kremlin Stooge by a Lib Dem Peer With a Stake in Offshore Wind appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-08T07:00:00+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
+"title": "Inside a Trojan Power Strip",
+"desc": "Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the bad guys. [OffSeq Cybersecurity] were handed a …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-08T06:00:32+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
+"title": "Drone Tracks Scents With Silk Moth Antenna Detector",
+"desc": "Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone’s favorite flying insect: the humble …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-08T09:00:46+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://odysee.com/flnwo-theprisoner:366bed53adb58ffe7be1fe65f4cfc54073eb9b9a",
+"title": "The Prisoner (1967) - Film, Literature and the New World Order",
+"desc": "SHOW NOTES AND COMMENTS: https://corbettreport.com/the-prisoner-1967-film-literature-the-new-world-order/ What do you want? Whose side are you on? And who is Number 1? That would be telling! Join James Corbett and Hrvoje Moric for this deep dive exploration of the classic 1960s television series, The Prisoner. What makes this series so unique? And what does it all mean, anyway? Find out in this le",
+"src": "Corbett Report",
+"grp": "fringe",
+"pub": "2026-12-08T07:38:27+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+"title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+"desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-08T06:10:57+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+"title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+"desc": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-08T08:48:17+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+"title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+"desc": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-08T07:44:42+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+"title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+"desc": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-08T07:36:09+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+"title": "Woolworths shuts down website, online shopping after new breach",
+"desc": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-08T08:38:40+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.foxnews.com/politics/cruz-breaks-gop-colleagues-says-lawmakers-pounding-hell-jensen-huang-doing-lot-harm",
+"title": "Cruz breaks with GOP colleagues, says lawmakers 'pounding the hell' out of Jensen Huang doing a 'lot of harm'",
+"desc": "Sen. Ted Cruz says politicians \"beating up on\" Nvidia CEO Jensen Huang are doing \"a lot of harm\" and putting America at greater risk in the global AI race.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-08T05:32:05+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.globalresearch.ca/palestine-why-context-important/5876731",
+"title": "Palestine: Why Context Is Important",
+"desc": "[This article by Dr. Chandra Muzaffar was first published by GR in January 2025. “ Why is Israel so determined to wipe out the Palestinians? .. . The very presence of the Palestinians exposes the truth about Israel .”] *** … The post Palestine: Why Context Is Important appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-08T06:34:30+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.globalresearch.ca/the-vaccines-the-plunder-and-the-arrival-of-the-great-reset/5735912",
+"title": "The Vaccines, the Plunder, and the Arrival of the Great Reset",
+"desc": "[This Global Research News Hour episode was originally published in January 2021.] “Rebuilding trust and increasing global cooperation are crucial to fostering innovative and bold solutions to stem the pandemic and drive a robust recovery.” — Klaus Schwab, Founder and … The post The Vaccines, the Plunder, and the Arrival of the Great Reset appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-08T06:30:16+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-07-maga-inc-spending-midterm-election-report-shows.html",
+"title": "MAGA Inc. Spent $471 Million on Midterms, Report Shows",
+"desc": "(NaturalNews) Make America Great Again (MAGA) Inc., President Donald Trump's main super political action committee (PAC), reported spending $471 million on the Nove...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-07-nasdaq-nyse-arca-begin-extended-trading-schedule.html",
+"title": "Nasdaq, NYSE Arca Begin 23/5 Trading Sunday, Extending U.S. Equity Hours Overnight",
+"desc": "(NaturalNews) Nasdaq and NYSE Arca started the 23/5 trading schedule on Sunday, Dec. 6,Â at 9 p.m. Eastern Time (ET), marking a milestone for U.S. equity marketsÂ ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-07-new-alexandria-discovery-alexander-the-great-tomb.html",
+"title": "New Discovery in Alexandria’s Royal Quarter Reignites Search for Alexander the Great’s Lost Tomb",
+"desc": "(NaturalNews) A monumental structure recently uncovered in Alexandria's Royal Quarter has revived hopes of finding Alexander the Great's lost tomb, though its i...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-07-offgrid-power-planning-generators-solar-battery-backup.html",
+"title": "Off-Grid Power Planning: Generators, Solar and Battery Backup for Multi-Day Outages, According to Industry Guidance",
+"desc": "(NaturalNews) The Prepper Journal published a guide on off-grid power basics covering generators, solar and battery backup for outages lasting days rather than hour...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-07-trainer-outlines-hip-stretch-routine-rooted-tcm.html",
+"title": "Certified Trainer Outlines 10-Minute Hip Stretch Routine Rooted in Traditional Chinese Medicine",
+"desc": "(NaturalNews) A certified personal trainer has published a 10-minute hip stretch routine intended for people who notice stiffness after long periods in a chair, acc...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
+"title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
+"desc": "Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-08T07:53:55+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/energy/europes-biggest-port-partly-paralyzed-fire-nobody-can-see",
+"title": "Europe's Biggest Port Partly Paralyzed By A Fire Nobody Can See",
+"desc": "Europe's Biggest Port Partly Paralyzed By A Fire Nobody Can See A hydrogen pipeline the Netherlands opened with royal fanfare less than seven months ago ruptured and caught fire in the port of Rotterdam late Sunday, and a flame nobody could see shut the Maasvlakte, the reclaimed stretch of coast that holds Rotterdam's deepwater container terminals, to road and rail traffic for much of Monday. Gasu",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T07:00:00+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/general-blocking-peace-ukraines-military-hardliners-dig",
+"title": "The General Blocking Peace: Ukraine's Military Hardliners Dig In",
+"desc": "The General Blocking Peace: Ukraine's Military Hardliners Dig In Authored by Ted Snider via The Libertarian Institute A recent interview in the American media gave a disturbing spotlight to the roadblock to peace in Ukraine. Manned by the far-right, ultranationalist commander of a elite army battalion, this rebrand of the Azov battalion has first brought so much hatred and violence to the Maidan c",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T07:45:00+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/great-replacement-whites-europe-proceeds-unabated",
+"title": "Great Replacement Of Whites In Europe Proceeds Unabated",
+"desc": "Great Replacement Of Whites In Europe Proceeds Unabated Authored by Antonius Aquinas via AntoniusAquinas.com , If demographic and cultural trends are not reversed, the Great Replacement of ethnically white Europeans by Middle Eastern (mostly Muslim) and African peoples will become a reality in the not-too-distant future. The staff of Euro-news political website Remix News recently issued a frighte",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T06:00:00+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/italy-fines-netflix-445000-over-joke-about-michelangelos-davids-genitals",
+"title": "Italy Fines Netflix $445,000 Over Joke About Michelangelo's David's Genitals",
+"desc": "Italy Fines Netflix $445,000 Over Joke About Michelangelo's David's Genitals A Florence appeals court has ordered Netflix and two film companies to pay Italy's culture ministry about $445,000 over a scene from a seven-year-old movie in which the characters joke about the size of the penis on Michelangelo's David. The ruling upheld a 2024 lower-court decision against Netflix Italy, Panorama Films a",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T08:30:00+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/two-stories-five-dead-russias-nuclear-lab-blast-explanations-dont-match",
+"title": "Two Stories, Five Dead: Russia's Nuclear Lab Blast Explanations Don't Match",
+"desc": "Two Stories, Five Dead: Russia's Nuclear Lab Blast Explanations Don't Match Moscow has given the UN's nuclear watchdog its account of the blast that killed five workers at Russia's main nuclear weapons research center, and it isn't quite the one Russians were told. Russia told the International Atomic Energy Agency that the Dec. 3 incident in the closed city of Sarov happened during \"experimental ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T05:00:00+00:00",
+"seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+}
+]
