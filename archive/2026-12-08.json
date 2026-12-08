@@ -1,5 +1,35 @@
 [
 {
+"link": "https://21stcenturywire.com/2026/12/08/from-nso-to-bold-the-new-face-of-israels-surveillance-industry/",
+"title": "From NSO to BOLD, the New Face of Israel’s Surveillance Industry",
+"desc": "Freddie Ponton | After Pegasus who gets to turn your relationships into intelligence.",
+"src": "21st Century Wire",
+"grp": "fringe",
+"pub": "2026-12-08T13:07:55+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://activistpost.com/understanding-anarchism-part-2-why-am-i-an-anarchist/",
+"title": "Understanding Anarchism Part 2 — Why Am I An Anarchist?",
+"desc": "Now that we understand what anarchism is, we turn our attention to looking at why the philosophy of anarchism remains prevalent and necessary. Why am I an anarchist? That’s a good question. Why is anyone an anarchist? Of course one can only speak for themselves, but that doesn’t retract from […] The post Understanding Anarchism Part 2 — Why Am I An Anarchist? appeared first on Activist Post .",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-08T11:00:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://dailysceptic.org/2026/12/08/britains-true-debt-1-4-trillion-higher-than-official-figures-think-tank-claims/",
+"title": "Britain’s True Debt £1.4 Trillion Higher Than Official Figures, Think Tank Claims",
+"desc": "Britain's real public debt is £1.4 trillion higher than official estimates, says the Centre for Policy Studies, with public sector pensions adding £1.35 trillion. The post Britain’s True Debt £1.4 Trillion Higher Than Official Figures, Think Tank Claims appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-08T11:28:28+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
 "link": "https://dailysceptic.org/2026/12/08/climate-spin-doctor-bob-wards-attack-on-me-over-hurricane-science/",
 "title": "Climate Spin Doctor Bob Ward’s Attack on Me Over Hurricane Science",
 "desc": "Hurricane experts in the US have found no compelling evidence of a long-term rise in Atlantic hurricanes due to global warming. So why did climate PR wonk Bob Ward accuse me of getting the science wrong? asks Paul Homewood. The post Climate Spin Doctor Bob Ward’s Attack on Me Over Hurricane Science appeared first on The Daily Sceptic .",
@@ -30,6 +60,16 @@
 "day": "2026-12-08"
 },
 {
+"link": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
+"title": "Careful Cuts Hack the SwitchBot Dashboard",
+"desc": "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-08T12:00:57+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
 "link": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
 "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
 "desc": "Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone’s favorite flying insect: the humble …read more",
@@ -50,6 +90,16 @@
 "day": "2026-12-08"
 },
 {
+"link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+"title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+"desc": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-08T11:39:46+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
 "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
 "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
 "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
@@ -57,6 +107,16 @@
 "grp": "cyber",
 "pub": "2026-12-08T06:10:57+00:00",
 "seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+"title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+"desc": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-08T10:49:13+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
 "day": "2026-12-08"
 },
 {
@@ -70,6 +130,16 @@
 "day": "2026-12-08"
 },
 {
+"link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+"title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+"desc": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-08T11:20:18+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
 "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
 "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
 "desc": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
@@ -77,6 +147,26 @@
 "grp": "cyber",
 "pub": "2026-12-08T07:44:42+00:00",
 "seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+"title": "Australia Post discloses data breach affecting 5 million customers",
+"desc": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-08T09:57:06+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+"title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+"desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-08T11:35:20+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
 "day": "2026-12-08"
 },
 {
@@ -100,6 +190,16 @@
 "day": "2026-12-08"
 },
 {
+"link": "https://www.foxnews.com/outkick-sports/washington-officials-fear-girls-quit-sports-i-638-what-about-those-already-did-matt-calkins",
+"title": "Washington officials fear girls will quit sports over I-638 — what about those who already did? | Matt Calkins",
+"desc": "Judge Maureen McKee blocked Initiative 638 over concerns girls may quit Washington sports, yet runners like Elise Bierer already walked away in protest.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-08T11:56:21+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
 "link": "https://www.foxnews.com/politics/cruz-breaks-gop-colleagues-says-lawmakers-pounding-hell-jensen-huang-doing-lot-harm",
 "title": "Cruz breaks with GOP colleagues, says lawmakers 'pounding the hell' out of Jensen Huang doing a 'lot of harm'",
 "desc": "Sen. Ted Cruz says politicians \"beating up on\" Nvidia CEO Jensen Huang are doing \"a lot of harm\" and putting America at greater risk in the global AI race.",
@@ -107,6 +207,26 @@
 "grp": "cyber",
 "pub": "2026-12-08T05:32:05+00:00",
 "seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.foxnews.com/us/north-carolina-hoa-nightmare-could-happen-anybody-homeowners-hammered-2500-fees-family-warns",
+"title": "North Carolina HOA nightmare ‘could happen to anybody’ as homeowners hammered with $2,500 fees, family warns",
+"desc": "Magnolia Cove homeowners say a developer-controlled HOA raised fees and issued a $10,000 special assessment, leaving some facing foreclosure by February.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-08T11:00:40+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism",
+"title": "British spy chief under scrutiny over report she fears far-right more than Islamist terrorism",
+"desc": "A report claims MI6 chief Blaise Metreweli privately said the far-right worries her more than Islamist terrorism, raising questions.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-08T11:00:42+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
 "day": "2026-12-08"
 },
 {
@@ -180,6 +300,66 @@
 "day": "2026-12-08"
 },
 {
+"link": "https://www.snopes.com/fact-check/cat-dog-rescued-ukrainian-front-line/",
+"title": "Is image of cat and dog rescued from Ukrainian front line real?",
+"desc": "The claim spread after Ukrainian soldiers reported rescuing a similar-looking cat and dog in April.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-08T12:00:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.snopes.com/fact-check/image-epstein-baby-mamdani-clinton/",
+"title": "Alleged image of baby Mamdani with Clinton, Epstein isn't what it seems",
+"desc": "We traced the purported image to an X account with a parody label.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-08T11:00:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.survivopedia.com/your-tap-runs-on-a-password-what-the-water-utility-hacks-actually-did/",
+"title": "Your Tap Runs On A Password: What The Water Utility Hacks Actually Did",
+"desc": "Picture the faucet running slow tomorrow morning. A few hours later a notice tells you to boil your drinking water before you use it. There was no storm and no power cut. The treatment plant is fine, the reservoir is full, and the pipe under your street has not moved. Somebody on the other side […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-08T11:47:21+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/there-are-two-versions-american-dream-one-is/",
+"title": "There Are Two Versions of the American Dream – One Is Earned, The Other Is Sold: Tayler Hanson and TPUSA Release Part II on the Criminal India to America Human Smuggling Route (Video)",
+"desc": "In July, investigative reporter Tayler Hansen and Kian Simone followed the trail of Indian illegal migrants who traveled to Canada and then entered the US through America's northern border. The post There Are Two Versions of the American Dream – One Is Earned, The Other Is Sold: Tayler Hanson and TPUSA Release Part II on the Criminal India to America Human Smuggling Route (Video) appeared first on",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-08T13:30:31+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/video-2-days-black-nyc-teens-allegedly-stomp/",
+"title": "Video: 2 Days Before Black NYC Teens Allegedly Stomp Murdered Asian Chef, Black Thugs Allegedly Murdered Asian Girl, 6, on Other Side of Country",
+"desc": "From sea to weeping sea, gang-related violence is taking its toll of innocent lives. The post Video: 2 Days Before Black NYC Teens Allegedly Stomp Murdered Asian Chef, Black Thugs Allegedly Murdered Asian Girl, 6, on Other Side of Country appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-08T13:00:07+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/welcome-new-york-13-year-old-accused-murdering/",
+"title": "Welcome to New York: 13-Year-Old Accused of Murdering NYC Chef Jacky Liang Also Charged With Attempted Murder of Homeless Man — And Allegedly Broke 12-Year-Old Girl’s Nose Months Earlier",
+"desc": "Disturbing new revelations emerged in Brooklyn Family Court on Monday, raising serious questions about New York’s juvenile justice system and whether authorities missed opportunities to intervene before the brutal killing of a hardworking Chinese immigrant. The post Welcome to New York: 13-Year-Old Accused of Murdering NYC Chef Jacky Liang Also Charged With Attempted Murder of Homeless Man — And A",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-08T13:15:44+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
 "link": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
 "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
 "desc": "Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down",
@@ -197,6 +377,36 @@
 "grp": "fringe",
 "pub": "2026-12-08T07:00:00+00:00",
 "seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/energy/qatari-lng-tanker-attack-puts-traders-edge-eu-gas-supplies-alarmingly-low",
+"title": "Qatari LNG Tanker Attack Puts Traders On Edge As EU Gas Supplies Alarmingly Low",
+"desc": "Qatari LNG Tanker Attack Puts Traders On Edge As EU Gas Supplies Alarmingly Low We asked on Monday : When will Brussels' elites publicly panic as rapidly shrinking natural gas inventories leave Europe with little buffer against back-to-back cold snaps or Asian competition or, worse, disruptions to overseas supplies? News on Monday that a Qatari liquefied natural gas tanker was struck by an unident",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T12:40:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/energy/vestas-shares-plunge-15-another-v236-blade-breaks-sea",
+"title": "Shares Of Wind Turbine Giant Vestas Plunge 15% After Another Blade Breaks At Sea",
+"desc": "Shares Of Wind Turbine Giant Vestas Plunge 15% After Another Blade Breaks At Sea By Michael Kern of Oilprice.com Shares in Vestas Wind Systems crashed by 15% in Copenhagen on Monday after one of the world’s biggest wind turbine manufacturers said a blade on a turbine broke during operation at an offshore wind park in the Netherlands. Vestas stock on Monday crumbled the most since February, followi",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T09:15:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/doj-757-jet-make-mystery-moscow-visit-leaves-just-one-hour-later",
+"title": "DOJ 757 Jet Makes Mystery Moscow Visit, Leaves Just One Hour Later",
+"desc": "DOJ 757 Jet Makes Mystery Moscow Visit, Leaves Just One Hour Later The OSINT community on X spotted a Boeing 757-223 operated by the Department of Justice , registration N874TW, on a mystery flight to Moscow Sunday evening . It departed a little over an hour later. X user TheIntelFrog cited flight-tracking service Flightradar24, which showed the DOJ-operated 757 jet taking off from Riga, Latvia's ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T13:20:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
 "day": "2026-12-08"
 },
 {
@@ -220,6 +430,16 @@
 "day": "2026-12-08"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/iran-braces-winter-blackouts-and-gas-shortages",
+"title": "Iran Braces For A Winter Of Blackouts And Gas Shortages",
+"desc": "Iran Braces For A Winter Of Blackouts And Gas Shortages Authored by Felicity Bradstock via OilPrice.com , Iran’s daily natural gas shortfall could reach 430 million cubic metres this winter. Wartime infrastructure damage and U.S. sanctions have exacerbated chronic energy shortages, prompting rolling blackouts. Ageing infrastructure, technological restrictions and investment uncertainty threaten Ir",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T10:45:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/italy-fines-netflix-445000-over-joke-about-michelangelos-davids-genitals",
 "title": "Italy Fines Netflix $445,000 Over Joke About Michelangelo's David's Genitals",
 "desc": "Italy Fines Netflix $445,000 Over Joke About Michelangelo's David's Genitals A Florence appeals court has ordered Netflix and two film companies to pay Italy's culture ministry about $445,000 over a scene from a seven-year-old movie in which the characters joke about the size of the penis on Michelangelo's David. The ruling upheld a 2024 lower-court decision against Netflix Italy, Panorama Films a",
@@ -230,6 +450,16 @@
 "day": "2026-12-08"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/russia-bans-power-grid-data-ukrainian-drones-close",
+"title": "Russia Bans Power Grid Data As Ukrainian Drones Close In",
+"desc": "Russia Bans Power Grid Data As Ukrainian Drones Close In Authored by Charles Kennedy via Oilprice.com , Russia has banned disclosure of its electricity demand, its power-system operations, the location and characteristics of its power plants and grids , and the sector's investment projects and development plans, under a government resolution published last week, Reuters reported on Monday. The res",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T13:35:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/two-stories-five-dead-russias-nuclear-lab-blast-explanations-dont-match",
 "title": "Two Stories, Five Dead: Russia's Nuclear Lab Blast Explanations Don't Match",
 "desc": "Two Stories, Five Dead: Russia's Nuclear Lab Blast Explanations Don't Match Moscow has given the UN's nuclear watchdog its account of the blast that killed five workers at Russia's main nuclear weapons research center, and it isn't quite the one Russians were told. Russia told the International Atomic Energy Agency that the Dec. 3 incident in the closed city of Sarov happened during \"experimental ",
@@ -237,6 +467,46 @@
 "grp": "fringe",
 "pub": "2026-12-08T05:00:00+00:00",
 "seen": "2026-12-08T09:35:07.483339+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/we-will-use-them-german-spies-ready-targeting-unit-ukraines-strikes-inside-russia",
+"title": "\"We Will Use Them\": German Spies Ready 'Targeting' Unit For Ukraine's Strikes Inside Russia",
+"desc": "\"We Will Use Them\": German Spies Ready 'Targeting' Unit For Ukraine's Strikes Inside Russia Germany's foreign intelligence service, the BND, has already set up a \"targeting\" unit of more than a dozen posts to identify military targets on Russian soil and pass their coordinates to Ukraine , according to an investigation published Monday by WDR, one of the regional broadcasters behind Germany's flag",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T11:30:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/markets/futures-rebound-nvidia-races-beat-its-own-10-q-deadline-fed-day",
+"title": "Futures Rebound As Nvidia Races To Beat Its Own 10-Q Deadline On Fed Day",
+"desc": "Futures Rebound As Nvidia Races To Beat Its Own 10-Q Deadline On Fed Day US futures are higher as Nvidia bounces after a four-day, $620 billion rout on a Semafor report that its finance team expects to file the delayed 10-Q by Wednesday's deadline, which also happens to be Fed day, while oil rebounds after Iran's navy said a tanker hit a mine east of the Strait of Hormuz; and with traders bracing ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T13:21:53+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/markets/two-continents-one-industrial-divide-audi-plants-first-us-car-plant-massive-job-cuts-loom",
+"title": "As Mercedes Workers Skip Pay To Keep Jobs, Beleaguered Audi Prepares \"Massive\" German Firings, Plans $4B US Factory",
+"desc": "As Mercedes Workers Skip Pay To Keep Jobs, Beleaguered Audi Prepares \"Massive\" German Firings, Plans $4B US Factory Audi's latest restructuring plans highlight the widening industrial divide between the US and Europe : a proposed $4 billion factory that would create thousands of jobs in Georgia, while management seeks another round of job cuts in Germany, this time targeting 12,500 positions. That",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T10:00:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
+"day": "2026-12-08"
+},
+{
+"link": "https://www.zerohedge.com/political/historic-afd-partys-ulrich-siegmund-lead-germanys-saxony-anhalt",
+"title": "\"This Is Historic\": AfD Party's Ulrich Siegmund To Lead Germany's Saxony-Anhalt",
+"desc": "\"This Is Historic\": AfD Party's Ulrich Siegmund To Lead Germany's Saxony-Anhalt The globalists are in panic mode yet again as Alternative for Germany gained even more power in Europe's largest economy after winning a parliamentary vote on Tuesday afternoon to lead Saxony-Anhalt . This is a major setback for Chancellor Friedrich Merz and his center-right Christian Democratic Union (CDU). The AfD's ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-08T13:00:00+00:00",
+"seen": "2026-12-08T13:41:41.119273+00:00",
 "day": "2026-12-08"
 }
 ]
