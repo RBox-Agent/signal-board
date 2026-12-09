@@ -1,0 +1,362 @@
+[
+{
+"link": "https://21stcenturywire.com/2026/12/09/israel-isnt-just-building-ai-its-building-power/",
+"title": "Israel Isn’t Just Building AI. It’s Building Power",
+"desc": "Freddie Ponton | Nvidia’s Israeli expansion and Pax Silica’s road to normalisation",
+"src": "21st Century Wire",
+"grp": "fringe",
+"pub": "2026-12-09T07:24:45+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://dailysceptic.org/2026/12/09/do-left-wing-ideas-make-you-poorer/",
+"title": "Do Left-Wing Ideas Make You Poorer?",
+"desc": "Do teachers' political views affect their students? A recent Finnish study used a clever method, and found that a socialist curriculum reduced students' later incomes by up to 12%. The post Do Left-Wing Ideas Make You Poorer? appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-09T07:00:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://dailysceptic.org/2026/12/09/surely-its-time-for-the-bbc-to-cancel-reith-lecturer-robert-macfarlane-following-yet-more-fanciful-extinction-claims/",
+"title": "Surely It’s Time for the BBC to Cancel Reith Lecturer Robert Macfarlane Following Yet More Fanciful Extinction Claims",
+"desc": "The BBC's latest Reith lecturer is throwing around some pretty wild extinction claims, but Chris Morrison finds they're built on dodgy sources and even dodgier modelling. Where's BBC Verify when you need it? The post Surely It’s Time for the BBC to Cancel Reith Lecturer Robert Macfarlane Following Yet More Fanciful Extinction Claims appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-09T09:00:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+"title": "A Proper ESP32 OS From Scratch",
+"desc": "As microcontrollers become more powerful it’s inevitable that projects will move from simple firmware into fully-fledged operating systems. We’ve featured a few in our time, and here’s another one. [JorgeGBeltre]’s …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-09T06:00:21+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/",
+"title": "USB Password Manager is Offline By Design",
+"desc": "We’ve always had good luck storing our credentials on whatever crumpled piece of paper we could find laying around, but we understand some folks might be looking for a slightly …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-09T09:00:32+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://korybko.substack.com/p/poland-and-russia-are-embroiled-in",
+"title": "Poland and Russia Are Embroiled in an Undeclared but Very Dangerous Crisis",
+"desc": "… The post Poland and Russia Are Embroiled in an Undeclared but Very Dangerous Crisis appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T06:12:38+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://michelchossudovsky.substack.com/p/putin-rescue-mission-ukraine-aimed-saving-lives",
+"title": "Putin’s “Rescue Mission” in Ukraine Was Aimed at Saving Lives Not Starting a War",
+"desc": "… The post Putin’s “Rescue Mission” in Ukraine Was Aimed at Saving Lives Not Starting a War appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T07:29:31+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+"title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+"desc": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-09T06:42:54+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+"title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+"desc": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-09T07:04:21+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+"title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+"desc": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-09T06:22:09+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+"title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+"desc": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-09T06:22:36+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+"title": "Microsoft fixes boot issues caused by recent Windows updates",
+"desc": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-09T09:44:22+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+"title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+"desc": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-09T09:00:37+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+"title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+"desc": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-09T08:25:38+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/opinion/china-parked-weapon-orbit-americas-satellites-target",
+"title": "China parked a weapon in orbit, and America's satellites are the target",
+"desc": "China tested an orbiting space weapon that could strike satellites, as the Pentagon warns of counterspace threats to U.S. military satellites and security.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T09:50:15+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/opinion/pro-life-opened-home-eight-foster-children-deserve-love",
+"title": "I’m pro-life. I opened my home to eight foster children because they deserve love, too",
+"desc": "A pro-life foster mom shares how caring for eight additional children in two years shaped her belief that vulnerable children deserve love, not convenience.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T10:00:33+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/politics/nato-chief-downplays-trump-warning-us-troop-withdrawals-government-shutdown",
+"title": "NATO chief downplays Trump's warning of troop withdrawals if government shuts down",
+"desc": "NATO Secretary-General Mark Rutte says he has \"every trust\" in the Trump administration despite Trump's Truth Social threat to pull troops in a shutdown.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T09:09:50+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china",
+"title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
+"desc": "Nvidia's top lawyer said he was \"maybe a little\" surprised CEO Jensen Huang brought his personal phone to China despite \"loaner\" device trainings.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T07:49:02+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/us/dc-pipe-bomb-suspect-fights-toss-confession-prosecutors-play-fbi-interview",
+"title": "DC pipe bomb suspect fights to toss confession as prosecutors play FBI interview",
+"desc": "Brian Cole Jr.'s defense claims FBI agents coerced his confession in the Jan. 6 pipe bomb case, as prosecutors play his video confession in court.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T08:11:51+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/us/fbi-seizes-17b-historic-crackdown-global-scam-networks-targeting-americans",
+"title": "FBI seizes nearly $17B in historic crackdown on global scam networks targeting Americans",
+"desc": "The FBI says Operation Blackout seized nearly $17 billion and rescued more than 2,200 trafficking victims, per exclusive figures provided to Fox News Digital.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T06:48:34+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/us/lesbian-bar-faces-backlash-asking-patrons-buy-drinks-not-hang-out-free-amid-financial-woes",
+"title": "Lesbian bar faces backlash for asking patrons to buy drinks and not just hang out for free amid financial woes",
+"desc": "Ginger's Bar in Park Slope, Brooklyn's oldest lesbian and queer bar, asked patrons to buy drinks on arrival, sparking fierce online backlash.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T06:48:54+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.globalresearch.ca/author/chandra-muzaffar",
+"title": "Dr. Chandra Muzaffar’s Analyses",
+"desc": "… The post Dr. Chandra Muzaffar’s Analyses appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T06:48:59+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.globalresearch.ca/holiday-season-greatest-gift-freedom-think-speak/5947383",
+"title": "This Holiday Season, the Greatest Gift Is the Freedom to Think and Speak",
+"desc": "Dear Readers, This holiday season, give a gift that lasts far beyond December: the freedom to think and speak. As a fully reader-supported independent media, your contributions make it possible for us to continue reporting on untold stories and bringing … The post This Holiday Season, the Greatest Gift Is the Freedom to Think and Speak appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T06:40:25+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.globalresearch.ca/specter-germany-rising-diana-johnstone/5793411",
+"title": "The Specter of Germany Is Rising",
+"desc": "[This important article by the late Diana Johnstone was first published by GR in September 2022. Germany, alongside France and the UK, is leading the Coalition of the Willing towards continued aid for Ukraine. This effort is aimed at prevailing … The post The Specter of Germany Is Rising appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T06:54:46+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-08-discarded-fruit-veggie-parts-contain-more-fiber.html",
+"title": "Study: Discarded Fruit and Vegetable Parts Often Contain More Fiber Than Commonly Eaten Portions",
+"desc": "(NaturalNews) Peels, skins, seeds, and stalks from many fruits and vegetables contain more dietary fiber than the portions typically eaten, according to a study pub...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-08-nj-residents-sue-microsoft-over-data-center-noise.html",
+"title": "10,000 New Jersey residents sue Microsoft over AI data center’s “jet engine” noise",
+"desc": "(NaturalNews) More than 10,000 Vineland, New Jersey residents file federal class action lawsuit against Microsoft. 62 natural gas generators powering AI data...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-08-us-navy-reports-14-suicides-124-attempts.html",
+"title": "U.S. Navy Reports 14 Suicides, 124 Attempts Among Carrier Strike Group Sailors Since Iran War Began",
+"desc": "(NaturalNews) The U.S. Navy has disclosed that at least 14 sailors across its carrier strike groups have died by suicide and another 124 have attempted suicide sinc...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-08-weekly-exercise-reduce-heart-attack-stroke-risk.html",
+"title": "Study Suggests Up to 600 Minutes of Weekly Exercise May Reduce Heart Attack, Stroke Risk",
+"desc": "(NaturalNews) Adults may need between 560 and 610 minutes of moderate-to-vigorous aerobic exercise per week to substantially lower their risk of heart attack and st...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+"title": "OpenWrt shrinks security support window, citing its small and part-time team",
+"desc": "This is not great news, given the open-source router OS is widely used by commercial vendors",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-09T06:17:35+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/economics/same-tonnage-five-times-money-chips-are-now-over-half-koreas-record-122-billion-exports",
+"title": "Same Tonnage, Five Times The Money: Chips Are Now Over Half Of Korea's Record $122 Billion In Exports, And It Is Almost All Price",
+"desc": "Same Tonnage, Five Times The Money: Chips Are Now Over Half Of Korea's Record $122 Billion In Exports, And It Is Almost All Price South Korea's exports doubled in a year. The amount of stuff South Korea exports did nothing of the sort. As we noted in last week's wrap , Korea's November exports rose 100.2% YoY to a record $121.64 billion , with semiconductors up 264.9% to $62.98 billion. That puts ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T04:50:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/77-french-say-state-cant-protect-them-and-are-taking-matters-their-own-hands",
+"title": "77% Of French Say The State Can't Protect Them, And Are Taking Matters Into Their Own Hands",
+"desc": "77% Of French Say The State Can't Protect Them, And Are Taking Matters Into Their Own Hands Authored by Remix News Staff via Remix News , Nearly four in five French adults do not trust the government to ensure their security - a record level of distrust in the past five years - according to a new Odoxa poll for the French newspaper Le Figaro conducted and released this week. The poll determined th",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T07:00:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/right-wing-billionaire-media-mogul-slapped-across-face-shocking-courthouse-attack",
+"title": "Right-Wing Billionaire Media Mogul Slapped Across The Face In Shocking Paris Courthouse Attack",
+"desc": "Right-Wing Billionaire Media Mogul Slapped Across The Face In Shocking Paris Courthouse Attack French billionaire and right-wing media mogul Vincent Bolloré was slapped across the face Monday in a bizarre confrontation caught on camera moments before the start of his corruption trial in Paris. Footage shows Bolloré, 74, extending his hand to greet a white-haired man dressed in a suit and tie, only",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T07:45:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/markets/britain-sends-ukraine-more-storm-shadow-missiles-trump-threatens-cut-aid",
+"title": "Britain Sends Ukraine More Storm Shadow Missiles As Trump Threatens To Cut Off Aid",
+"desc": "Britain Sends Ukraine More Storm Shadow Missiles As Trump Threatens To Cut Off Aid Authored by Jill McLaughlin via The Epoch Times , British Prime Minister Andy Burnham announced the United Kingdom has committed to supply Ukraine with more cruise missiles during a meeting on Monday with Ukrainian President Volodymyr Zelenskyy. Britain's Prime Minister Andy Burnham (R) and Ukraine's President Volod",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T08:30:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/military/hoping-global-peace-china-just-flaunted-insane-futuristic-weapons-could-soon-reach-warzone",
+"title": "Hoping For Global Peace? China Just Flaunted Insane Futuristic Weapons That Could Soon Reach A Warzone",
+"desc": "Hoping For Global Peace? China Just Flaunted Insane Futuristic Weapons That Could Soon Reach A Warzone The war in Ukraine and the conflict in the Gulf area show a broader shift toward a fragmented, multipolar world , with a potential Chinese blockade of Taiwan representing another major escalation risk, maybe as soon as 2027 or perhaps sometime this decade. The active conflicts share one very impo",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T06:00:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/political/no-prison-time-migrant-who-went-stabbing-rampage",
+"title": "No Prison Time For Migrant Who Went On Stabbing Rampage",
+"desc": "No Prison Time For Migrant Who Went On Stabbing Rampage Authored by Steve Watson via Modernity , A 24-year-old Libyan-born man who carried out a multi-victim knife rampage in Edinburgh has been formally acquitted on mental-health grounds and will remain in a secure hospital instead of prison or being deported. The outcome, announced at the High Court in Glasgow on December 3, closes the criminal c",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T05:25:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/political/ultimate-progressive-end-game-hell-earth",
+"title": "The Ultimate Progressive End Game Is Hell On Earth",
+"desc": "The Ultimate Progressive End Game Is Hell On Earth Authored by Brandon Smith via Alt-Market.us , When we look at the state of progressive politics and activist movements around the globe, what exactly do we see? For most people it appears as if the political left and their globalist benefactors are engaged in a random series of disjointed movements that are mostly unrelated to each other . For exa",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T04:25:00+00:00",
+"seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+}
+]
