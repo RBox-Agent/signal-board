@@ -10,6 +10,36 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://21stcenturywire.com/2026/12/09/trump-snubs-bibi-over-iran-as-us-hawks-refocus-on-china-henningsen-lt-col-daniel-davis/",
+"title": "Trump Snubs Bibi Over Iran, As US Hawks Refocus on China – Henningsen & Lt Col Daniel Davis",
+"desc": "Danny Haiphong | Why Trump and the Neons continue to fail forward in their geopolitical endeavors.",
+"src": "21st Century Wire",
+"grp": "fringe",
+"pub": "2026-12-09T13:34:07+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://activistpost.com/as-major-internet-outages-keep-erupting-people-are-panic-buying-water-toilet-paper-canned-goods-and-generators/",
+"title": "As Major Internet Outages Keep Erupting, People Are Panic Buying Water, Toilet Paper, Canned Goods And Generators",
+"desc": "We are witnessing a string of major Internet outages that is without precedent. Over the past week, it has just been one after another. Needless to say, this has created quite a bit of fear. Just like we saw during the early days of the last pandemic, people are panic […] The post As Major Internet Outages Keep Erupting, People Are Panic Buying Water, Toilet Paper, Canned Goods And Generators appe",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-09T14:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://activistpost.com/nih-review-of-55-animal-studies-links-glyphosate-to-lower-sperm-counts-reduced-testosterone/",
+"title": "NIH Review of 55 Animal Studies Links Glyphosate to Lower Sperm Counts, Reduced Testosterone",
+"desc": "NIH scientists analyzed the effects of glyphosate and glyphosate-based herbicides, and found strong evidence that the chemical used in Roundup and other widely used weedkillers was consistently associated with lower sperm counts, reduced sperm motility and increased numbers of abnormally shaped sperm. “I have long suspected that glyphosate is contributing […] The post NIH Review of 55 Animal Studi",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-09T11:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://dailysceptic.org/2026/12/09/do-left-wing-ideas-make-you-poorer/",
 "title": "Do Left-Wing Ideas Make You Poorer?",
 "desc": "Do teachers' political views affect their students? A recent Finnish study used a clever method, and found that a socialist curriculum reduced students' later incomes by up to 12%. The post Do Left-Wing Ideas Make You Poorer? appeared first on The Daily Sceptic .",
@@ -17,6 +47,26 @@
 "grp": "fringe",
 "pub": "2026-12-09T07:00:00+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://dailysceptic.org/2026/12/09/kemi-badenoch-leapfrogs-andy-burnham-to-become-most-popular-party-leader-as-support-for-pm-and-labour-plummets-amid-brexit-and-bbc-rows/",
+"title": "Kemi Badenoch Leapfrogs Andy Burnham to Become Most Popular Party Leader as Support for PM and Labour Plummets Amid Brexit and BBC Rows",
+"desc": "Kemi Badenoch has leapfrogged Andy Burnham to become the most popular party leader as polls show support for the Prime Minister and Labour in freefall amid rows over Brexit and the BBC. The post Kemi Badenoch Leapfrogs Andy Burnham to Become Most Popular Party Leader as Support for PM and Labour Plummets Amid Brexit and BBC Rows appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-09T11:20:39+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://dailysceptic.org/2026/12/09/letby-inquiry-failed-to-hand-over-key-evidence-casting-doubt-on-her-guilt/",
+"title": "Letby Inquiry “Failed to Hand Over Key Evidence Casting Doubt on Her Guilt”",
+"desc": "The Lucy Letby Inquiry has been accused of failing to hand over key evidence casting doubt on the nurse's guilt until her retrial was over. The post Letby Inquiry “Failed to Hand Over Key Evidence Casting Doubt on Her Guilt” appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-09T13:26:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
@@ -37,6 +87,16 @@
 "grp": "cyber",
 "pub": "2026-12-09T06:00:21+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/",
+"title": "Exploring the Intel 8087’s Logarithm Algorithms",
+"desc": "Among the instructions provided by Intel’s 8087 FPU the logarithm algorithms were probably the most daunting to implement, requiring a relatively slow approximation approach which [Ken Shirriff] deciphers in a …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-09T12:16:46+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
@@ -70,6 +130,16 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+"title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+"desc": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-09T11:26:24+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
 "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
 "desc": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
@@ -77,6 +147,16 @@
 "grp": "cyber",
 "pub": "2026-12-09T06:42:54+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+"title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+"desc": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-09T11:07:42+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
@@ -110,6 +190,26 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+"title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+"desc": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-09T12:40:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+"title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+"desc": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-09T11:30:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
 "title": "Microsoft fixes boot issues caused by recent Windows updates",
 "desc": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
@@ -117,6 +217,36 @@
 "grp": "cyber",
 "pub": "2026-12-09T09:44:22+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+"title": "Microsoft resolves SQL Server issues caused by Windows updates",
+"desc": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-09T11:56:28+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+"title": "Emperador ransomware uses new SystemKiller tool to disable security",
+"desc": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-09T11:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+"title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+"desc": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-09T10:50:25+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
@@ -160,6 +290,46 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://www.foxnews.com/outkick-sports/american-born-team-china-olympian-eileen-gu-speaks-out-after-fatal-jacky-liang-beating",
+"title": "American-born Team China Olympian Eileen Gu speaks out after fatal Jacky Liang beating",
+"desc": "Eileen Gu is listed as a $111,111 donor to the fundraiser for Jacky Liang's family, urging unity after the fatal Brooklyn subway attack in New York City.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T11:58:43+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/outkick-sports/bill-belichick-refuses-address-nfl-rumors-unc-faces-racial-discrimination-lawsuit",
+"title": "Bill Belichick refuses to address NFL rumors as UNC faces racial discrimination lawsuit",
+"desc": "Bill Belichick brushed off NFL rumors at a UNC press conference, saying he's focused only on the Duke's Mayo Bowl matchup with Illinois on Dec. 26.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T12:10:34+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/outkick-sports/cowgirl-sophie-cunningham-slides-railing-beer-doesnt-spill-drop-bitter-desmond-sad-jer",
+"title": "Cowgirl Sophie Cunningham slides down a railing with a beer & doesn't spill a drop, bitter Desmond & sad Jer",
+"desc": "Screencaps, America's Best Daily Column, follows Sophie Cunningham's National Finals Rodeo fun in Vegas, from hot towel facials for dad to post-rodeo feats.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T13:57:38+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.foxnews.com/politics/doj-rescinds-grand-jury-subpoenas-fbi-employees-related-mar-a-lago-search",
+"title": "DOJ rescinds grand jury subpoenas to FBI employees related to Mar-a-Lago search",
+"desc": "The Justice Department withdrew grand jury subpoenas for former FBI agents tied to the 2022 Mar-a-Lago search, though it calls the probe still active.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T13:05:51+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://www.foxnews.com/politics/nato-chief-downplays-trump-warning-us-troop-withdrawals-government-shutdown",
 "title": "NATO chief downplays Trump's warning of troop withdrawals if government shuts down",
 "desc": "NATO Secretary-General Mark Rutte says he has \"every trust\" in the Trump administration despite Trump's Truth Social threat to pull troops in a shutdown.",
@@ -200,6 +370,16 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://www.foxnews.com/us/fbis-operation-blackout-busts-suspects-historic-sweep-more-top-headlines",
+"title": "FBI’s ‘Operation Blackout’ busts 370 suspects in historic sweep and more top headlines",
+"desc": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T12:08:04+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://www.foxnews.com/us/lesbian-bar-faces-backlash-asking-patrons-buy-drinks-not-hang-out-free-amid-financial-woes",
 "title": "Lesbian bar faces backlash for asking patrons to buy drinks and not just hang out for free amid financial woes",
 "desc": "Ginger's Bar in Park Slope, Brooklyn's oldest lesbian and queer bar, asked patrons to buy drinks on arrival, sparking fierce online backlash.",
@@ -210,6 +390,26 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://www.foxnews.com/world/afghanistan-strikes-hit-pakistani-spy-agency-facility-deadly-mine-attack",
+"title": "Afghanistan says strikes hit Pakistani spy agency facility after deadly mine attack",
+"desc": "Afghanistan says its strikes on Pakistan's Balochistan hit an ISI-linked facility it accused of training ISIS militants, as Islamabad denies casualties.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-09T13:04:36+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.globalresearch.ca/after-france-germany-deploy-ukraine-uk-might-follow-if-it-hasnt-already/5947996",
+"title": "After France, Germany Will Deploy to Ukraine, and the UK Might Follow (If It Hasn’t Already)",
+"desc": "Germany’s Tagesschau reported that the newly passed overhaul of their country’s Federal Intelligence Service (BND) that enters into effect at the start of next year will lead to a significant escalation of tensions with Russia over Ukraine. According to them, … The post After France, Germany Will Deploy to Ukraine, and the UK Might Follow (If It Hasn’t Already) appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T11:47:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://www.globalresearch.ca/author/chandra-muzaffar",
 "title": "Dr. Chandra Muzaffar’s Analyses",
 "desc": "… The post Dr. Chandra Muzaffar’s Analyses appeared first on Global Research .",
@@ -217,6 +417,16 @@
 "grp": "fringe",
 "pub": "2026-12-09T06:48:59+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.globalresearch.ca/dangerous-provocations-western-europe-threatening-european-continent/5948000",
+"title": "Dangerous Provocations by Western Europe Are Threatening the European Continent",
+"desc": "On December 6, Brigadier General Ulrich Meyfeld , a high-ranking officer in the German Armed Forces, was appointed to lead the military attaché team at the German Embassy in Ukraine—the first time in the history of this diplomatic mission that … The post Dangerous Provocations by Western Europe Are Threatening the European Continent appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T11:53:50+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
@@ -237,6 +447,26 @@
 "grp": "fringe",
 "pub": "2026-12-09T06:54:46+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.globalresearch.ca/state-duma-warns-europe-parliaments-consequences-attack-russia/5948005",
+"title": "State Duma Warns Europe’s Parliaments About Consequences of Attack on Russia",
+"desc": "A report from TASS media warns of a nuclear catastrophe should NATO member states escalate the conflict between Ukraine and Russia. The report cited the transcript of a conversation between French President Emmanuel Macron and UK Prime Minister Andy Burnham … The post State Duma Warns Europe’s Parliaments About Consequences of Attack on Russia appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T11:44:04+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.globalresearch.ca/trump-believes-invading-cuba-assuage-bruised-ego/5947992",
+"title": "Following His Humiliating Iran Defeat, Trump Believes Invading Cuba Will Assuage His Bruised Ego",
+"desc": "I’m afraid Ernesto Soberón Guzmán , the Cuban ambassador to the United Nations, is missing the point . He said recently Cuba is “ready to talk about everything” with the Trump administration, including cooperation between his nation and the US, … The post Following His Humiliating Iran Defeat, Trump Believes Invading Cuba Will Assuage His Bruised Ego appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-09T11:56:27+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
@@ -280,6 +510,96 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://www.snopes.com/collections/kennedy-center-rumors/",
+"title": "13 rumors about the Kennedy Center, investigated",
+"desc": "We've looked into many claims surrounding purported name changes and renovations to the historic performing art center.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-09T12:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.snopes.com/fact-check/last-christmas-charities-whamageddon/",
+"title": "Does playing 'Whamageddon' harm charities?",
+"desc": "We examined whether a yearly challenge to avoid hearing Wham!'s \"Last Christmas\" through Christmas Eve caused charities to shed some tears.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-09T14:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.snopes.com/fact-check/moderna-flu-vaccine-human-sacrifice/",
+"title": "Posts called Moderna's flu vaccine 'an instrument of human sacrifice.' Here's the truth",
+"desc": "The claim came from a researcher at a foundation known to spread misleading and unfounded claims about vaccines.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-09T11:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/2395816/",
+"title": "FBI Stalls in Releasing the Ray Epps Files: 1,840 Pages of Records, 27 Minutes of Audio, and 49 Minutes of Video Exist… But Will Not be Fully Released Until Mid-2028",
+"desc": "The FBI is Still Hiding the Truth on Ray Epps. The post FBI Stalls in Releasing the Ray Epps Files: 1,840 Pages of Records, 27 Minutes of Audio, and 49 Minutes of Video Exist… But Will Not be Fully Released Until Mid-2028 appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-09T14:00:58+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/denver-dsa-host-anarchist-who-firebombed-congressman-event/",
+"title": "Denver DSA to Host Anarchist Who Firebombed Congressman’s Office to Write Prison Letters to Cop Killer, Antifa Evidence Hider, and Proud Boys Stabber",
+"desc": "The Denver chapter of the Democratic Socialists of America is hosting anarchist Eric King this Saturday to teach participants how to write letters to inmates the group calls \"political prisoners.\" King pleaded guilty in 2016 to using explosive materials to commit arson after he attacked the Kansas City office of then-Rep. The post Denver DSA to Host Anarchist Who Firebombed Congressman’s Office to",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-09T13:45:47+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/forbes-hyped-most-successful-black-liquor-empire-founders/",
+"title": "Forbes-Hyped “Most Successful Black Liquor Empire” Founders Arrested in $250 Million Fraud Scheme",
+"desc": "Another celebrated American business success story is unraveling, and the allegations are staggering. The post Forbes-Hyped “Most Successful Black Liquor Empire” Founders Arrested in $250 Million Fraud Scheme appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-09T13:30:23+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/trump-doj-rescinds-grand-jury-subpoenas-fbi-agents/",
+"title": "Trump DOJ Rescinds Grand Jury Subpoenas for FBI Agents Involved in Biden-Era Mar-a-Lago Raid — No Current Plans to Have Them Testify",
+"desc": "The Trump Justice Department has pulled the plug on scheduled grand jury testimony from the same FBI personnel who helped execute the August 2022 raid on President Donald Trump’s Mar-a-Lago home. The post Trump DOJ Rescinds Grand Jury Subpoenas for FBI Agents Involved in Biden-Era Mar-a-Lago Raid — No Current Plans to Have Them Testify appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-09T13:15:07+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/weaponized-justice-tina-peters-general-flynn-expose-lawfare/",
+"title": "Weaponized Justice: Tina Peters and General Flynn Expose the Lawfare Playbook Dec. 12",
+"desc": "Former Mesa County Clerk Tina Peters asked whether her county's voting system could be trusted, and Colorado sentenced her to nine years in prison. The post Weaponized Justice: Tina Peters and General Flynn Expose the Lawfare Playbook Dec. 12 appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-09T13:00:44+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
+"title": "Microsoft issues a hotpatch for a hotpatch on the same day",
+"desc": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-09T13:23:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
 "title": "OpenWrt shrinks security support window, citing its small and part-time team",
 "desc": "This is not great news, given the open-source router OS is widely used by commercial vendors",
@@ -287,6 +607,46 @@
 "grp": "cyber",
 "pub": "2026-12-09T06:17:35+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+"title": "UK plans new powers to keep suspected hackers on a tight leash",
+"desc": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-09T12:01:23+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+"title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+"desc": "Mohammad Muzahir, who leaked a crypto scam compound’s secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize—and he’s co-developing a video game about his experience.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-09T12:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+"title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+"desc": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-09T13:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+"title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+"desc": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-09T14:02:25+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
@@ -300,6 +660,16 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://www.zerohedge.com/energy/westinghouse-pitches-new-saudi-reactors-hours-senate-nuclear-agreement-vote",
+"title": "Westinghouse Pitches New Saudi Reactors Hours Before Senate Nuclear Agreement Vote",
+"desc": "Westinghouse Pitches New Saudi Reactors Hours Before Senate Nuclear Agreement Vote About seven hours before the Senate was set to vote on a Democratic bid to kill President Trump's civil nuclear deal with Saudi Arabia, Westinghouse announced that its board had approved an offer to build two AP1000 reactors in the Kingdom . We announced today that our Board of Directors has approved submission of a",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T13:05:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/77-french-say-state-cant-protect-them-and-are-taking-matters-their-own-hands",
 "title": "77% Of French Say The State Can't Protect Them, And Are Taking Matters Into Their Own Hands",
 "desc": "77% Of French Say The State Can't Protect Them, And Are Taking Matters Into Their Own Hands Authored by Remix News Staff via Remix News , Nearly four in five French adults do not trust the government to ensure their security - a record level of distrust in the past five years - according to a new Odoxa poll for the French newspaper Le Figaro conducted and released this week. The poll determined th",
@@ -307,6 +677,36 @@
 "grp": "fringe",
 "pub": "2026-12-09T07:00:00+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/first-i-heard-canada-shrugs-report-pentagon-plans-freeze-it-out-war-games",
+"title": "\"First I Heard Of This\": Canada Shrugs Off Report Pentagon Plans To Freeze It Out Of War Games",
+"desc": "\"First I Heard Of This\": Canada Shrugs Off Report Pentagon Plans To Freeze It Out Of War Games Authored by Jennifer Cowan via The Epoch Times , Canada's defence minister says it is \"business as usual\" between the Canadian Armed Forces and the U.S. military, after a New York Times report claimed the Pentagon has drawn up plans to bar the Canadian military from participating in some training exercis",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T11:30:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/iran-declares-nationwide-holiday-save-fuel-curb-flu-spread-temperatures-plunge",
+"title": "Iran Declares Emergency Holiday To Save Fuel, Curb Flu Spread As Temperatures Plunge",
+"desc": "Iran Declares Emergency Holiday To Save Fuel, Curb Flu Spread As Temperatures Plunge Iranian leaders have continued calling for national unity and drastic fuel rationing measures as both US-led sanctions and Washington's naval blockade of Iran's oil exports continue to bite. They are also dealing with damaged infrastructure due to the prior US-Israel bombing campaign that kicked off the war. Iran ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T09:15:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/photos-extensive-damage-riyadhs-kingdom-tower-after-houthi-missile-injured-13",
+"title": "Photos: Extensive Damage At Riyadh's Kingdom Tower After Houthi Missile Injured 13",
+"desc": "Photos: Extensive Damage At Riyadh's Kingdom Tower After Houthi Missile Injured 13 Thirteen people were wounded in the overnight missile attack on the Saudi capital's iconic Kingdom Tower (formally known as Kingdom Center), authorties have said, while also acknowleding serious damage that they vow will be quickly fixed. The NY Times on Wednesday reports, \"The strike caused significant damage to th",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T13:15:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
@@ -330,6 +730,26 @@
 "day": "2026-12-09"
 },
 {
+"link": "https://www.zerohedge.com/markets/nobody-will-say-why-doj-mystery-jet-lands-russia-twice-three-days",
+"title": "Nobody Will Say Why: DOJ Mystery Jet Lands In Russia Twice In Three Days",
+"desc": "Nobody Will Say Why: DOJ Mystery Jet Lands In Russia Twice In Three Days The Justice Department's Boeing 757 was back in Russia on Tuesday, its second unannounced trip there in three days, touching down in Moscow for about an hour before flying on to St. Petersburg , according to flight-tracking data reported by Reuters . Neither Washington nor Moscow has said who was aboard or why. The jet, tail ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T10:45:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/markets/vw-deepens-job-cuts-slashes-profit-outlook-again-shares-suffer-worst-drawdown-record",
+"title": "VW Deepens Job Cuts, Slashes Profit Outlook Again As Shares Suffer Worst Drawdown On Record",
+"desc": "VW Deepens Job Cuts, Slashes Profit Outlook Again As Shares Suffer Worst Drawdown On Record The flow of bad news from Europe's automotive sector shows little sign of easing. After Tuesday's reports on Audi and Mercedes-Benz , Volkswagen's latest update on further planned job cuts underscores the scale of the downturn. VW wrote in a press release earlier this morning that it plans to cut 7,500 posi",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T12:35:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
 "link": "https://www.zerohedge.com/military/hoping-global-peace-china-just-flaunted-insane-futuristic-weapons-could-soon-reach-warzone",
 "title": "Hoping For Global Peace? China Just Flaunted Insane Futuristic Weapons That Could Soon Reach A Warzone",
 "desc": "Hoping For Global Peace? China Just Flaunted Insane Futuristic Weapons That Could Soon Reach A Warzone The war in Ukraine and the conflict in the Gulf area show a broader shift toward a fragmented, multipolar world , with a potential Chinese blockade of Taiwan representing another major escalation risk, maybe as soon as 2027 or perhaps sometime this decade. The active conflicts share one very impo",
@@ -337,6 +757,36 @@
 "grp": "fringe",
 "pub": "2026-12-09T06:00:00+00:00",
 "seen": "2026-12-09T10:12:22.362014+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/political/barred-watching-americans-state-departments-disinformation-office-kept-watching-them",
+"title": "Barred From Watching Americans, State Department's 'Disinformation' Office Kept Watching Them Anyway",
+"desc": "Barred From Watching Americans, State Department's 'Disinformation' Office Kept Watching Them Anyway Authored by Dan Frieth and Cindy Harper via Reclaim The Net , The US State Department's Global Engagement Center (GEC) told Twitter in March 2021 that its rules barred it from monitoring Americans online. \"Our authorities, which are stringently enforced, prohibit monitoring, collecting, or analyzin",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T12:20:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/political/government-just-handed-brand-new-apartments-uks-richest-area-migrants",
+"title": "The Government Just Handed Brand-New Apartments In UK's Richest Area To Migrants...",
+"desc": "The Government Just Handed Brand-New Apartments In UK's Richest Area To Migrants... Authored by Steve Watson via Modernity , In a Cotswolds town once named the UK's best place to live, the Home Office has moved to place asylum seekers into 44 newly renovated one-bedroom flats that local renters had already lined up to take. The block at Tricorn House in Stroud sat derelict for years before renovat",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T10:00:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
+"day": "2026-12-09"
+},
+{
+"link": "https://www.zerohedge.com/political/mamdani-wants-8-billion-more-nycs-rich-pushing-their-muni-yields-11",
+"title": "Mamdani Wants $8 Billion More From NYC's Rich, Pushing Their Muni Yields To 11%",
+"desc": "Mamdani Wants $8 Billion More From NYC's Rich, Pushing Their Muni Yields To 11% Zohran Mamdani is back with the bill. Nothing quite like a Hollywood actress lecturing us about taxing the rich. Mayor Mamdani’s “Tax the Rich” rally is off to quite a start. pic.twitter.com/hkojsMubXc — Stu Smith (@thestustustudio) December 9, 2026 On Tuesday, New York City's mayor asked for more than $8 billion a yea",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-09T12:50:00+00:00",
+"seen": "2026-12-09T14:08:44.739904+00:00",
 "day": "2026-12-09"
 },
 {
