@@ -1,0 +1,292 @@
+[
+{
+"link": "https://dailysceptic.org/2026/12/10/four-years-of-russia-sanctions-have-backfired-on-europe/",
+"title": "Four Years of Russia Sanctions Have Backfired on Europe",
+"desc": "The EU's sanctions on Russia following its invasion of Ukraine were supposed to lead to Putin's downfall. Four years later, it's Europe economies that are floundering, says Tilak Doshi – just as he predicted they would. The post Four Years of Russia Sanctions Have Backfired on Europe appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-10T07:00:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://dailysceptic.org/2026/12/10/why-a-bbc-tax-wont-work-even-for-the-bbc/",
+"title": "Why a BBC Tax Won’t Work – Even for the BBC",
+"desc": "Andy Burnham's plan for a BBC poll tax is a massive vote loser, with 70% of the public opposed. But a BBC tax would also be bad for the BBC, says Andrew Hunt. The post Why a BBC Tax Won’t Work – Even for the BBC appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-10T09:00:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
+"title": "AstroNav Puts RP2350 in the Nose of a Rocket",
+"desc": "Back in the old days of model rocketry, the most advanced piece of tech you might cram into the nosecone of your build would be a camera — and if …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-10T09:00:19+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+"title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+"desc": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-10T07:27:01+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+"title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+"desc": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-10T06:41:22+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+"title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+"desc": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-10T06:25:53+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+"title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+"desc": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-10T06:20:08+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+"title": "Microsoft confirms Bluetooth issues after December Windows updates",
+"desc": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-10T08:40:20+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+"title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+"desc": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-10T09:44:22+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+"title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+"desc": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-10T07:35:31+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+"title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+"desc": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-10T08:01:11+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.foxnews.com/politics/trump-named-honorary-fbi-special-agent-quantico-graduation-ceremony",
+"title": "Trump to be named honorary FBI special agent at Quantico graduation ceremony",
+"desc": "President Donald Trump will be named an honorary FBI special agent at Quantico, joining past honorees like George W. Bush and Shaquille O'Neal.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-10T06:31:41+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.globalresearch.ca/author/joseph-h-chung",
+"title": "Prof. Joseph Chung’s Analyses",
+"desc": "… The post Prof. Joseph Chung’s Analyses appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-10T06:49:40+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.globalresearch.ca/no-child-left-to-learn/5903263",
+"title": "Palestine. No Child Left to Learn. The Strategy to Destroy Education, The Assault on “The Right to Learn, Remember and Rebuild”",
+"desc": "Author’s Note: This essay, first published by GR in October 2025, examines the destruction of Palestinian education as a deliberate strategy — not the byproduct of war, but a sustained assault on the right to learn, remember, and rebuild . … The post Palestine. No Child Left to Learn. The Strategy to Destroy Education, The Assault on “The Right to Learn, Remember and Rebuild” appeared first on Glo",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-10T06:50:17+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.globalresearch.ca/there-was-no-pandemic-dr-denis-rancourt/5824976",
+"title": "There Was No Pandemic. Dr. Denis Rancourt",
+"desc": "[This analysis by Prof. Denis Rancourt was first published on June 22, 2023.] *** This is radical. The essay is based on my May 17, 2023 testimony for the National Citizens Inquiry (NCI) in Ottawa, Canada, my 894-page book of … The post There Was No Pandemic. Dr. Denis Rancourt appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-10T06:50:53+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-09-apple-app-store-hosted-italian-spyware-months.html",
+"title": "Apple App Store Hosted Italian Spyware for Six Months, Researchers Say",
+"desc": "(NaturalNews) A spyware application built by an Italian surveillance vendor remained available in Apple's App Store for approximately six months, disguised as a cel...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-09-house-panel-accuses-cia-downplaying-havana-syndrome.html",
+"title": "House Panel Accuses CIA of Downplaying Havana Syndrome Brain Injuries",
+"desc": "(NaturalNews) The Republican-led House Intelligence Committee (HIC) on Tuesday, Dec. 8, released a declassified report accusing the Central Intelligence Agency (CIA...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-09-review-fish-consumption-may-protect-against-depression.html",
+"title": "Review suggests fish consumption may protect against depression",
+"desc": "(NaturalNews) A new review of 22 studies involving over 171,000 participants found that fish consumption is consistently linked to a lower risk of depression, w...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-09-study-grape-consumption-alters-skin-gene-activity.html",
+"title": "Small Study: Grape Consumption Alters Skin Gene Activity, Lowers Sun Damage Marker",
+"desc": "(NaturalNews) Eating the equivalent of three servings of grapes daily for two weeks was associated with shifts in skin gene activity tied to the skin's structural d...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.technocracy.news/miss-a-payment-apple-will-freeze-your-iphone-apps/",
+"title": "Miss A Payment? Apple Will Freeze Your iPhone Apps",
+"desc": "Technocrats are normalizing the practice of shutting you down of you miss a payment. Apple is testing this in South Africa and if successful, it will spread worldwide. When your life consists of user subscriptions based on monthly payments, just imagine what you happen to you if you miss a paycheck.",
+"src": "Technocracy News",
+"grp": "fringe",
+"pub": "2026-12-10T04:33:16+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
+"title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
+"desc": "More hacks roil nation after Woolworths closed web stores and told people to shop with DoorDash … which got attacked",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-10T02:21:12+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
+"title": "E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit",
+"desc": "Make sure you don’t have your business accounts ping an individual employee",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-10T10:01:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+"title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+"desc": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-10T08:00:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/energy/macron-unveils-plans-8-new-nuclear-reactors-france",
+"title": "Macron Unveils Plans For 8 New Nuclear Reactors In France",
+"desc": "Macron Unveils Plans For 8 New Nuclear Reactors In France Authored by Owen Evans via The Epoch Times , French President Emmanuel Macron has unveiled the locations for eight new nuclear reactors expected to enter service through 2050. The Gravelines nuclear power plant in Gravelines, France, on July 29, 2025. Photo by Sameer Al-Doumy/AFP In a Dec.8 video released on X following a meeting of France'",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-10T08:30:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/frances-welfare-state-different-age",
+"title": "France's Welfare State Is For A Different Age",
+"desc": "France's Welfare State Is For A Different Age Authored by Mani Basharzad via The Epoch Times , Alexis de Tocqueville once described France as \"[t]he most brilliant and most dangerous nation in Europe.\" In economic policy, it is the latter. Custom image by FEE France's welfare state was built around a demographic and fiscal bargain that no longer holds. In 1960, France had 5.4 working-age people fo",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-10T10:00:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/wtf-they-want-me-dead-korybko-added-ukraines-kill-list-after-zelensky-aide-publicly",
+"title": "'WTF, They Want Me Dead': Korybko Added To Ukraine's 'Kill List' After Zelensky Aide Publicly Mocked Him",
+"desc": "'WTF, They Want Me Dead': Korybko Added To Ukraine's 'Kill List' After Zelensky Aide Publicly Mocked Him Authored by Andrew Korybko via Substack , WTF: Ukraine Wants To Kill Me For Critiquing Russian Officials, Foreign Policy, & Even The SMO?! Here's the very long story about how I just got placed on Ukraine's unofficial kill list in spite of my well-intentioned heterodox views that long ago got m",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-10T07:00:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/military/inside-payload-bay-chinas-secret-spaceplane",
+"title": "Inside The Payload Bay Of China's Secret Spaceplane",
+"desc": "Inside The Payload Bay Of China's Secret Spaceplane Satellite imagery and intelligence provider Vantor, formerly Maxar Intelligence, launched its AI-powered \"Space Sentry\" platform alongside previously never-before-seen imagery of inside China's most secret spaceplane. Vantor satellites captured China's spaceplane in orbit on November 23 and November 30. The images show the spaceplane's payload ba",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-10T06:00:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/military/rise-supersoldiers-ukraine-troops-test-us-made-exoskeletons",
+"title": "The Rise Of \"Supersoldiers\": Ukraine Troops Test US-Made Exoskeletons",
+"desc": "The Rise Of \"Supersoldiers\": Ukraine Troops Test US-Made Exoskeletons The proliferation of Group 1-3 drones across Ukraine's battlefield, alongside rapid hyper advances in robotics and increasingly automated kill chains , points to a major shift in warfare over the last several years. The \" Skynet \" scenario we have warned about for more than a decade is finally taking shape, as unmanned systems a",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-10T09:15:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/political/face-scans-log-uks-own-analysis-puts-social-media-bans-cost-high-ps10-billion",
+"title": "Face Scans To Log On? UK's Own Analysis Puts Social Media Ban's Cost As High As £10 Billion",
+"desc": "Face Scans To Log On? UK's Own Analysis Puts Social Media Ban's Cost As High As £10 Billion Britain's ban on social media accounts for under-16s could cost as much as £10.1 billion (more than $13 billion) over its first ten years, according to the government's own impact assessment , which puts the central estimate at £6.3 billion and does not put a pound figure on a single benefit . The 61-page a",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-10T07:45:00+00:00",
+"seen": "2026-12-10T10:20:51.263811+00:00",
+"day": "2026-12-10"
+}
+]
