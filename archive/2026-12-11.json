@@ -1,5 +1,35 @@
 [
 {
+"link": "https://activistpost.com/ranked-the-best-and-worst-countries-for-taxes-in-2026/",
+"title": "Ranked: The Best and Worst Countries for Taxes in 2026",
+"desc": "How 38 Countries Compare on Tax Competitiveness Key Takeaways: Tax systems can shape investment, business decisions, and economic activity. Some countries favor simpler rules and investment incentives, while others have more complex tax structures. The Tax Foundation’s 2026 International Tax Competitiveness Index evaluates 38 OECD countries using more than 40 […] The post Ranked: The Best and Wors",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-11T10:56:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://activistpost.com/sleep-deprivation-the-war-on-our-sleeping/",
+"title": "Sleep Deprivation the War on Our Sleeping",
+"desc": "Sleep deprivation: “The weaponization of our EMFs, medicines, air, food and water supplies, weather, media… -As pretty much everything has been weaponized, why wouldn’t there be a weaponization and war on our sleeping??” So many people are complaining that they are constantly having trouble sleeping. It’s become an epidemic and […] The post Sleep Deprivation the War on Our Sleeping appeared first ",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-11T14:02:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://dailysceptic.org/2026/12/11/burnham-in-talks-over-bringing-islamic-state-militants-back-to-britain/",
+"title": "Burnham in Talks Over Bringing Islamic State Militants Back to Britain",
+"desc": "Andy Burnham's Government has held talks with Iraq over the return of British Islamic State militants to the UK to serve their jail sentences – and likely ultimately be released onto Britain's streets. The post Burnham in Talks Over Bringing Islamic State Militants Back to Britain appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-11T11:19:03+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
 "link": "https://dailysceptic.org/2026/12/11/one-lord-a-libelling/",
 "title": "One Lord-a-Libelling",
 "desc": "It's a bit rich for Lord Mark Petterson – who has made millions from offshore wind – to accuse the Global Warming Policy Foundation of being a mouthpiece of the Kremlin, says Ben Pile. The post One Lord-a-Libelling appeared first on The Daily Sceptic .",
@@ -7,6 +37,16 @@
 "grp": "fringe",
 "pub": "2026-12-11T09:00:00+00:00",
 "seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://dailysceptic.org/2026/12/11/the-great-lie-that-gas-sets-the-price-of-electricity-destroyed-by-former-head-of-energy-at-treasury/",
+"title": "The Great Lie That Gas Sets the Price of Electricity Destroyed by Former Head of Energy at Treasury",
+"desc": "One of the great political lies behind Net Zero – that the price of gas sets the cost of electricity – has been blown out of the water by new research from a former Treasury energy chief, says Chris Morrison. The post The Great Lie That Gas Sets the Price of Electricity Destroyed by Former Head of Energy at Treasury appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-11T13:00:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
 "day": "2026-12-11"
 },
 {
@@ -30,6 +70,16 @@
 "day": "2026-12-11"
 },
 {
+"link": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/",
+"title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
+"desc": "The VR world may have largely moved to camera-based tracking, but the original SteamVR “Lighthouse” base stations are still in widespread use. [YusufOzmen01]’s openhouse driver and firmware brings new features …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-11T12:00:48+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
 "link": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
 "title": "Who Says a Raspberry Pi Can’t Run DOS!",
 "desc": "Ever since the first Raspberry Pi appeared in 2012, people have been using them to run emulators. Even the original Pi could emulate a 1990s PC very slowly, we remember …read more",
@@ -37,6 +87,16 @@
 "grp": "cyber",
 "pub": "2026-12-11T09:00:11+00:00",
 "seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+"title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+"desc": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a ne",
+"src": "Krebs on Security",
+"grp": "cyber",
+"pub": "2026-12-11T13:07:34+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
 "day": "2026-12-11"
 },
 {
@@ -50,6 +110,16 @@
 "day": "2026-12-11"
 },
 {
+"link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+"title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+"desc": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T12:00:03+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
 "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
 "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
 "desc": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
@@ -60,6 +130,16 @@
 "day": "2026-12-11"
 },
 {
+"link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+"title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+"desc": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T13:37:18+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
 "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
 "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
 "desc": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
@@ -67,6 +147,26 @@
 "grp": "cyber",
 "pub": "2026-12-11T06:35:13+00:00",
 "seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+"title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+"desc": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T12:40:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+"title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+"desc": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T09:19:37+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
 "day": "2026-12-11"
 },
 {
@@ -100,6 +200,16 @@
 "day": "2026-12-11"
 },
 {
+"link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+"title": "GitHub says hackers breached 4,300 internal repos in May incident",
+"desc": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-11T10:58:58+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
 "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
 "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
 "desc": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
@@ -107,6 +217,26 @@
 "grp": "cyber",
 "pub": "2026-12-11T07:04:46+00:00",
 "seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.foxnews.com/outkick-sports/ex-navy-star-landon-robinson-explains-what-makes-army-navy-rivalry-so-beautiful",
+"title": "Ex-Navy star Landon Robinson explains what makes the Army-Navy rivalry 'so beautiful'",
+"desc": "Ex-Navy star Landon Robinson played in multiple renditions of Army-Navy, and told OutKick in a recent interview what makes the unique rivalry so special.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-11T12:58:29+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.foxnews.com/outkick-sports/major-league-baseball-mlb-players-association-meet-first-time-after-lockout-no-progress",
+"title": "Major League Baseball, MLB Players Association meet for first time after lockout, and no progress | Ian Miller",
+"desc": "Major League Baseball's lockout meeting brought little progress, with owners' 154-game season and best-of-seven division series ideas rejected by players.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-11T12:17:38+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
 "day": "2026-12-11"
 },
 {
@@ -120,6 +250,36 @@
 "day": "2026-12-11"
 },
 {
+"link": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company",
+"title": "Cyberattack disrupts major financial company",
+"desc": "Principal Financial Group's cyberattack has blocked retirement accounts for over a week, and its earlier customer data assurance has quietly disappeared.",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-11T10:43:49+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.foxnews.com/tech/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
+"title": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
+"desc": "",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-11T13:52:51+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
+"title": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
+"desc": "",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-11T13:52:51+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
 "link": "https://www.globalresearch.ca/china-rise-fall-and-re-emergence-as-a-global-power-2/29644",
 "title": "China: Rise, Fall and Re-Emergence as a Global Power",
 "desc": "China ’s re-emergence as a world economic power raises important questions about what we can learn from its previous rise and fall and about the external and internal threats confronting this emerging economic superpower for the immediate future. The post China: Rise, Fall and Re-Emergence as a Global Power appeared first on Global Research .",
@@ -127,6 +287,16 @@
 "grp": "fringe",
 "pub": "2026-12-11T06:48:29+00:00",
 "seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.globalresearch.ca/human-rights-day-international-activists-world-call-end-siege-cuba/5948196",
+"title": "On Human Rights Day, International Activists around the World Call for an End to the Siege on Cuba!",
+"desc": "On December 10 th , 2026 in commemoration of International Human Rights Day, the Resist U.S.-Led War Movement and the International League of Peoples’ Struggle (Latin America and the Caribbean) call for a Global Week of Action on January 1 … The post On Human Rights Day, International Activists around the World Call for an End to the Siege on Cuba! appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-11T12:45:15+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
 "day": "2026-12-11"
 },
 {
@@ -180,6 +350,156 @@
 "day": "2026-12-11"
 },
 {
+"link": "https://www.shtfplan.com/headline-news/in-the-next-60-days-please-protect-your-capital",
+"title": "In The Next 60 Days: Please, Protect Your Capital!",
+"desc": "In a time of economic uncertainty, it's crucial to protect your capital. As markets fluctuate between optimism and fear, holding cash and being selective about investments can provide freedom to act when opportunities arise. The potential for America's revival is real, but patience is key during this transitional phase.",
+"src": "SHTF Plan",
+"grp": "prep",
+"pub": "2026-12-08T15:01:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.shtfplan.com/headline-news/ive-been-waiting-for-this-kind-of-panic",
+"title": "I’ve Been Waiting for This Kind of Panic",
+"desc": "The author reflects on the panic in today's financial markets, drawing parallels to the historical siege of Bastogne. While acknowledging risks, they argue against the notion that the entire economic landscape is doomed, emphasizing the importance of strategic patience and selective investment.",
+"src": "SHTF Plan",
+"grp": "prep",
+"pub": "2026-12-06T14:55:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.shtfplan.com/headline-news/more-tightening-higher-rates",
+"title": "MORE TIGHTENING! HIGHER RATES!",
+"desc": "The Federal Reserve's recent rate hike raises questions about the economy's future. While productivity is increasing, concerns over inflation persist. Investors are urged to remain patient and selective, as a potential economic transformation may be on the horizon, despite current market challenges.",
+"src": "SHTF Plan",
+"grp": "prep",
+"pub": "2026-12-10T15:08:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.shtfplan.com/headline-news/time-devours-every-lie-december-9th-shocks-wall-street",
+"title": "Time Devours Every Lie: December 9th Shocks Wall Street!",
+"desc": "The newsletter discusses the inevitability of time in judging political and economic promises. It highlights challenges facing America, including industrial sovereignty, national security, and technological leadership, while warning against shortcuts that neglect necessary sacrifices. The upcoming Federal Reserve meeting on December 9th may bring unexpected shifts in market expectations.",
+"src": "SHTF Plan",
+"grp": "prep",
+"pub": "2026-12-03T14:45:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.snopes.com/collections/white-house-christmas-claims/",
+"title": "8 claims we've fact-checked about Christmas at the White House",
+"desc": "We've stopped these rumors about Christmas at 1600 Pennsylvania Avenue from snowballing out of control.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-11T11:00:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.snopes.com/fact-check/sarah-ransome-trump-tapes/",
+"title": "Did Epstein accuser Sarah Ransome say she has tapes that would force Trump to resign?",
+"desc": "Ransome reportedly said in 2019 she made up allegations of having footage of three men, not including Trump, to protect herself against Epstein.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-11T12:00:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.snopes.com/fact-check/sudafed-pe-ineffective/",
+"title": "Sudafed: How to pick the kind that works",
+"desc": "The FDA proposed removing the phenylephrine (PE) brand of Sudafed from shelves in 2024 after an agency review found it didn't function as advertised.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-11T14:00:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.survivopedia.com/the-neighbor-you-dont-like-is-still-your-neighbor/",
+"title": "The Neighbor You Don’t Like Is Still Your Neighbor",
+"desc": "There is a man up the road whose political signs irritate you, whose dogs bark long after dark, and whose burn pile seems to make smoke only when your laundry is on the line. You have lived near each other for eleven years, exchanged maybe twenty words, and formed strong opinions without a real conversation. […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-11T10:19:59+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.survivopedia.com/the-preparedness-arguments-that-will-never-be-settled/",
+"title": "The Preparedness Arguments That Will Never Be Settled",
+"desc": "If you want to start a fight among preppers you do not need politics or religion. Ask whether it is better to bug in or bug out, then stand back. Within a minute somebody raises population density, somebody else mentions his remote property, and a third man explains why both of them are finished when […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-11T10:13:02+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/34-year-old-american-tourist-allegedly-slits-20/",
+"title": "34-Year-Old American Tourist Slits College Student’s Throat Inside a Bar in Unprovoked Attack in the Philippines — Claims He Had Been “Fighting” for the U.S. Government and Was Asked by an Asset to “Kill Someone”",
+"desc": "A horrific and apparently unprovoked killing in the Philippines has left a grieving family demanding justice as authorities investigate a 34-year-old American tourist’s possible ties to the United States military. The post 34-Year-Old American Tourist Slits College Student’s Throat Inside a Bar in Unprovoked Attack in the Philippines — Claims He Had Been “Fighting” for the U.S. Government and Was ",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T13:45:53+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/famous-film-director-quentin-tarantino-says-hollywood-can/",
+"title": "Famous Film Director Quentin Tarantino Says Hollywood Can No Longer Find ‘Real Men’ to Star in the Type of Movies They Used to Make (VIDEO)",
+"desc": "Quentin Tarantino, the director of iconic American movies like Reservoir Dogs and Pulp Fiction, recently appeared on a podcast and made some interesting points about the struggles Hollywood faces today in filmmaking. The post Famous Film Director Quentin Tarantino Says Hollywood Can No Longer Find ‘Real Men’ to Star in the Type of Movies They Used to Make (VIDEO) appeared first on The Gateway Pund",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T13:00:03+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/late-nidal-hasan-politics-selective-mercy/",
+"title": "The Late Nidal Hasan and the Politics of Selective Mercy",
+"desc": "Guest post by Jeannie DeAngelis Why is the left so quick to invert the moral distinction between innocence and guilt after a blameworthy individual is rewarded with just recompense for their poor choices? The post The Late Nidal Hasan and the Politics of Selective Mercy appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T13:15:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/watch-michigan-assistant-attorney-general-melts-down-courtroom/",
+"title": "WATCH: Michigan Assistant Attorney General Melts Down in Courtroom, Screams at Judge and Refuses to Let Bailiff Take Her Into Custody",
+"desc": "A Michigan assistant attorney general is under investigation after an extraordinary courtroom meltdown in which she shouted at a judge, repeatedly refused to comply with a bailiff’s instructions, and initially resisted being taken into custody. The post WATCH: Michigan Assistant Attorney General Melts Down in Courtroom, Screams at Judge and Refuses to Let Bailiff Take Her Into Custody appeared fir",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T13:30:47+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+"title": "GAIA-X needs a product, a price, and a support desk. Fast",
+"desc": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-11T10:15:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+"title": "VIP passports exposed by Swiss cheese border security",
+"desc": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-11T14:01:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
 "link": "https://www.zerohedge.com/crypto/leftist-french-lawmakers-want-jail-privacy-coin-users-money-launderers",
 "title": "Leftist French Lawmakers Want To Jail Privacy-Coin Users, Like Money-Launderers...",
 "desc": "Leftist French Lawmakers Want To Jail Privacy-Coin Users, Like Money-Launderers... A bloc of 26 left-wing French lawmakers wants using a privacy coin like Monero or Zcash, or a crypto mixer, to become a crime in its own right, punishable by five years in prison and a €375,000 fine , the same sentence French law sets for money laundering itself. The bill , filed in the National Assembly on Dec. 8 b",
@@ -187,6 +507,16 @@
 "grp": "fringe",
 "pub": "2026-12-11T07:45:00+00:00",
 "seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/energy/brent-plunges-below-85-ai-selloff-fuels-global-growth-fears",
+"title": "Brent Plunges Below $85 As Political Shifts In US And Israel Fuel De-Escalation Hopes",
+"desc": "Brent Plunges Below $85 As Political Shifts In US And Israel Fuel De-Escalation Hopes Brent crude futures tumbled in Asia and into Europe, sinking below $85 a barrel around 6 a.m. NYC time, with the global oil benchmark reaching its lowest level since mid-August as hopes for a de-escalation in the conflict involving Iran , plus expectations of another 50 bps of Federal Reserve tightening next year",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T12:25:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
 "day": "2026-12-11"
 },
 {
@@ -210,6 +540,46 @@
 "day": "2026-12-11"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/stupefy-victims-uk-uncovers-100s-online-networks-where-men-share-footage-drugged-women",
+"title": "\"Stupefy Victims\": UK Uncovers 100s Of Online Networks Where Men Share Footage Of Drugged Women Being Raped",
+"desc": "\"Stupefy Victims\": UK Uncovers 100s Of Online Networks Where Men Share Footage Of Drugged Women Being Raped Authored by Chris Summers via The Epoch Times , The UK's National Crime Agency (NCA) said on Tuesday that it had identified hundreds of online networks where men discuss drugging and sexually assaulting women and share images of abuse . \"Likeminded individuals from around the world are congr",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T12:00:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/markets/europe-clinches-digital-euro-deal-eur3000-cap-mandatory-acceptance-and-2029-launch-thats",
+"title": "Europe Clinches Digital Euro Deal: A €3,000 Cap, Mandatory Acceptance, And A 2029 Launch That's Already Slipping",
+"desc": "Europe Clinches Digital Euro Deal: A €3,000 Cap, Mandatory Acceptance, And A 2029 Launch That's Already Slipping It took three and a half years, eight rounds of trilogue talks and one last all-nighter in Brussels, but Europe finally has a deal on its central bank digital currency. In the small hours of Thursday, negotiators for the European Parliament and EU governments reached a political agreeme",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T10:45:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/markets/mi6-chief-quotes-prophet-muhammad-hadith-arabic-doha-forum",
+"title": "MI6 Chief Quotes Prophet Muhammad Hadith In Arabic At Doha Forum",
+"desc": "MI6 Chief Quotes Prophet Muhammad Hadith In Arabic At Doha Forum Authored by Steve Watson via Modernity.news , Britain's top spy chose Qatar as the stage for a rare public address and opened by quoting an Arabic hadith of Prophet Muhammad on truth-telling. Blaise Metreweli, the first woman to lead MI6, delivered the remarks on December 5 at the 24th Doha Forum under the theme \"redefining global tr",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T11:30:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/markets/no-longer-impregnable-how-chip-dollar-could-turn-greenback",
+"title": "'No Longer Impregnable': How The Chip-Dollar Could Turn On The Greenback",
+"desc": "'No Longer Impregnable': How The Chip-Dollar Could Turn On The Greenback Authored by Guan Yi Low via Bond Vigilantes , The US dollar has remained remarkably resilient despite persistent macroeconomic headwinds that would typically weigh on the currency. The US current account deficit reached $458.6 billion in the first half of 2026, equivalent to around 2.9% of GDP. Yet external balances are only ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T12:55:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
 "link": "https://www.zerohedge.com/markets/trumps-tariff-wall-could-outlast-his-presidency-hsbc-maps-whats-next-trade",
 "title": "Trump's Tariff Wall Could Outlast His Presidency: HSBC Maps What's Next For Trade",
 "desc": "Trump's Tariff Wall Could Outlast His Presidency: HSBC Maps What's Next For Trade HSBC economists Shanella Rajanayagam and Prachi Mathur hosted a discussion with Duke University international business law professor Tim Meyer on the outlook for US trade policy , focusing on what incoming Democratic control of Congress means for tariffs. Following the Supreme Court's February decision striking down ",
@@ -217,6 +587,36 @@
 "grp": "fringe",
 "pub": "2026-12-11T09:15:00+00:00",
 "seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/markets/us-natgas-surges-cold-forecasts-squeeze-most-bearish-positioning-covid",
+"title": "US NatGas Surges As Cold Forecasts Squeeze Most Bearish Positioning Since COVID",
+"desc": "US NatGas Surges As Cold Forecasts Squeeze Most Bearish Positioning Since COVID US natural gas futures soared above the $4/MMBtu level on Thursday , extending several days of gains, but prices this morning have pared back some of those gains. Colder Lower 48 forecasts and strong LNG exports are tightening the domestic supply picture and have caught heavily short money managers off guard , which cu",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T13:10:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/political/biden-presidential-library-drama-erupts-chosen-host-says-find-another-site",
+"title": "Biden Presidential Library Drama Erupts As Chosen Host Says Find Another Site",
+"desc": "Biden Presidential Library Drama Erupts As Chosen Host Says Find Another Site Former President Joe Biden's presidential library foundation has found itself in a very public fight with the historic Wilmington library it chose as the project's home. Joe Biden, 2022. (Mandel Ngan/Getty) On Wednesday, the Joe and Jill Biden Presidential Library Foundation accused the Wilmington Institute Free Library ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T12:10:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/political/watch-dana-white-phoned-obama-apologize-fighters-michelle-man-jab",
+"title": "Watch: Dana White Phoned Obama To Apologize For Fighter's Michelle 'Man' Jab",
+"desc": "Watch: Dana White Phoned Obama To Apologize For Fighter's Michelle 'Man' Jab UFC President Dana White says he called Barack Obama to apologize after heavyweight Josh Hokit called Michelle Obama a man on the White House lawn, and the former president didn't let him off easy. Pressed by Piers Morgan on Wednesday about what Obama actually told him, White wouldn't say. \"It wasn't one of those calls wh",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T12:40:00+00:00",
+"seen": "2026-12-11T14:02:32.690928+00:00",
 "day": "2026-12-11"
 },
 {
