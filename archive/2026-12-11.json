@@ -1,0 +1,232 @@
+[
+{
+"link": "https://dailysceptic.org/2026/12/11/one-lord-a-libelling/",
+"title": "One Lord-a-Libelling",
+"desc": "It's a bit rich for Lord Mark Petterson – who has made millions from offshore wind – to accuse the Global Warming Policy Foundation of being a mouthpiece of the Kremlin, says Ben Pile. The post One Lord-a-Libelling appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-11T09:00:00+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://dailysceptic.org/2026/12/11/the-sceptic-episode-108-the-zizians-a-silicon-valley-trans-death-cult-linked-to-six-murders-plus-why-the-mainstream-media-wont-touch-the-story/",
+"title": "The Sceptic | Episode 108: The Zizians, a Silicon Valley “Trans Death Cult” Linked to Six Murders. Plus: Why the Mainstream Media Won’t Touch the Story",
+"desc": "In Episode 108 of the Sceptic: Steven Tucker on the Zizians, a Silicon Valley \"trans death cult\" linked to six murders. Plus: why the mainstream media won't touch the story. The post The Sceptic | Episode 108: The Zizians, a Silicon Valley “Trans Death Cult” Linked to Six Murders. Plus: Why the Mainstream Media Won’t Touch the Story appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-11T07:00:00+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://hackaday.com/2026/12/10/drink-carton-clock-shows-everyone-a-trashy-time/",
+"title": "Drink Carton Clock Shows Everyone a Trashy Time",
+"desc": "[Niklas Roy] pulled off something pretty wild with his Carton Clock. Despite being made primarily from empty drink cartons, it’s a fully-functioning pendulum clock with working hour, minute, and second …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-11T06:00:33+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
+"title": "Who Says a Raspberry Pi Can’t Run DOS!",
+"desc": "Ever since the first Raspberry Pi appeared in 2012, people have been using them to run emulators. Even the original Pi could emulate a 1990s PC very slowly, we remember …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-11T09:00:11+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+"title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+"desc": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T07:06:30+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+"title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+"desc": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T08:13:21+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+"title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+"desc": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T06:35:13+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+"title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+"desc": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T07:19:57+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+"title": "Microsoft confirms Windows Hello issues after December updates",
+"desc": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-11T08:23:15+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+"title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+"desc": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-11T09:34:17+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+"title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+"desc": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-11T07:04:46+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.foxnews.com/politics/trump-bestowed-honorary-fbi-special-agent-title-national-academy-graduation",
+"title": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
+"desc": "FBI Director Kash Patel presented President Trump with a framed badge and plaque at Quantico, declaring him \"Special Agent Donald J. Trump\" before graduates.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-11T07:16:43+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.globalresearch.ca/china-rise-fall-and-re-emergence-as-a-global-power-2/29644",
+"title": "China: Rise, Fall and Re-Emergence as a Global Power",
+"desc": "China ’s re-emergence as a world economic power raises important questions about what we can learn from its previous rise and fall and about the external and internal threats confronting this emerging economic superpower for the immediate future. The post China: Rise, Fall and Re-Emergence as a Global Power appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-11T06:48:29+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.globalresearch.ca/the-formation-of-nato-world-war-ii-did-not-end-it-was-reconfigured-directed-eastwards/5854676",
+"title": "The Formation of NATO: World War II did not End, It was Reconfigured, Directed Eastwards",
+"desc": "[This interview with CRG Research Associate Rick Rozoff was first published in April 2024.] *** Rick Rozoff is a renowned author and geopolitical analyst, actively involved in opposing war, militarism and interventionism for over fifty years. He manages the Anti-Bellum … The post The Formation of NATO: World War II did not End, It was Reconfigured, Directed Eastwards appeared first on Global Resea",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-11T06:55:00+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-10-household-bug-sprays-linked-to-deadly-lung-disease-landmark-study-warns.html",
+"title": "Household bug sprays linked to deadly lung disease, landmark study warns",
+"desc": "(NaturalNews) First large-scale U.S. study connects household pesticide use to increased respiratory mortality risk. Insect repellents containing DEET linked...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-10-josh-hawley-proposes-moratorium-data-centers-nationwide.html",
+"title": "Sen. Josh Hawley Proposes 1-Year Moratorium on Data Centers Nationwide",
+"desc": "(NaturalNews) Sen. Josh Hawley (R-Missouri) is set to introduce a bill imposing a one-year nationwide ban on constructing or upgrading large artificial intelligence...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-10-lawmakers-introduce-bill-to-increase-faa-funding.html",
+"title": "Lawmakers Introduce Bill to Increase FAA Funding Amid Air Safety Concerns",
+"desc": "(NaturalNews) Members of Congress late Tuesday, Dec. 8, proposed allocating $12.5 billion in new funding for the Federal Aviation Administration to modernize the ag...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-10-sleep-mood-drugs-higher-fall-odds-older-people.html",
+"title": "Review of 121 Studies Links Common Sleep and Mood Drugs to Higher Fall Odds in Older Adults",
+"desc": "(NaturalNews) A review published in BMC Medicine that pooled 121 studies on older adults and drugs that act on the brain found that sleeping pills, antidepressants,...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/crypto/leftist-french-lawmakers-want-jail-privacy-coin-users-money-launderers",
+"title": "Leftist French Lawmakers Want To Jail Privacy-Coin Users, Like Money-Launderers...",
+"desc": "Leftist French Lawmakers Want To Jail Privacy-Coin Users, Like Money-Launderers... A bloc of 26 left-wing French lawmakers wants using a privacy coin like Monero or Zcash, or a crypto mixer, to become a crime in its own right, punishable by five years in prison and a €375,000 fine , the same sentence French law sets for money laundering itself. The bill , filed in the National Assembly on Dec. 8 b",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T07:45:00+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/canadas-spy-catcher-leaked-country-x-then-lied-his-bosses",
+"title": "Canada's Spy-Catcher Leaked To 'Country X', Then Lied To His Bosses",
+"desc": "Canada's Spy-Catcher Leaked To 'Country X', Then Lied To His Bosses A senior Canadian military counterintelligence operative accused of passing secrets to a foreign intelligence contact pleaded guilty on Wednesday to three lesser charges , after the espionage counts against him were dropped. Master Warrant Officer Matthew Robar, 44, entered the pleas under the National Defence Act at his court mar",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T06:00:00+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/former-british-diplomat-lavrov-just-exposed-europes-fatal-contradiction",
+"title": "Former British Diplomat: Lavrov Just Exposed Europe's Fatal Contradiction",
+"desc": "Former British Diplomat: Lavrov Just Exposed Europe's Fatal Contradiction Authored by Alastair Crooke via The Ron Paul Institute , Russian FM Sergei Lavrov has posted one of the most crucial foreign policy texts of recent years . He published it in Vedomosti , a leading influential Russian journal, on November 30, 2026. It is a carefully worked piece; a model of clear expression. Lavrov enumerates",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T07:00:00+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/markets/trumps-tariff-wall-could-outlast-his-presidency-hsbc-maps-whats-next-trade",
+"title": "Trump's Tariff Wall Could Outlast His Presidency: HSBC Maps What's Next For Trade",
+"desc": "Trump's Tariff Wall Could Outlast His Presidency: HSBC Maps What's Next For Trade HSBC economists Shanella Rajanayagam and Prachi Mathur hosted a discussion with Duke University international business law professor Tim Meyer on the outlook for US trade policy , focusing on what incoming Democratic control of Congress means for tariffs. Following the Supreme Court's February decision striking down ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T09:15:00+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+},
+{
+"link": "https://www.zerohedge.com/political/young-girls-face-compulsory-hijabs-taxpayer-funded-uk-primary-schools",
+"title": "Young Girls Face Compulsory Hijabs In Taxpayer-Funded UK Primary Schools",
+"desc": "Young Girls Face Compulsory Hijabs In Taxpayer-Funded UK Primary Schools Authored by Steve Watson via Modernity , Multiple state-funded Islamic schools continue listing headscarves as required uniform for female pupils, some from age five, months after Education Secretary Lucy Powell declared the practice unacceptable. The pattern first drew national attention when Barnet Hill Academy in north Lon",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T08:30:00+00:00",
+"seen": "2026-12-11T10:04:12.208852+00:00",
+"day": "2026-12-11"
+}
+]
