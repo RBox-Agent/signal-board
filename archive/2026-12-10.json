@@ -220,6 +220,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/",
+"title": "Interfacing with Neurons Using an Artificial Post-Synaptic Neuron",
+"desc": "Interfacing electronics with biological neurons is not that easy due to how much of a divide there is between both worlds, yet with some ingenuity it’s possible to do so. …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-11T03:00:25+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era/",
 "title": "Roman Space Telescope Opens Eyes, Starts New Era",
 "desc": "On Monday NASA released the first images taken by the Nancy Grace Roman Space Telescope, the space agency’s latest deep-space observatory. Even though the telescope technically hasn’t finished its commissioning …read more",
@@ -437,6 +447,16 @@
 "grp": "cyber",
 "pub": "2026-12-10T10:45:54+00:00",
 "seen": "2026-12-10T14:15:15.912447+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+"title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+"desc": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-11T05:03:54+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -780,6 +800,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.foxnews.com/outkick-sports/nbas-gambling-problem-spirals-former-player-ed-davis-pleads-guilty-rigging-props",
+"title": "NBA's gambling problem spirals as former player Ed Davis pleads guilty to rigging props",
+"desc": "Ed Davis flipped his plea to guilty in the NBA betting scandal one day after ex-teammate Malik Beasley, admitting he leaked prop bet info as a loan shark.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-11T03:01:44+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.foxnews.com/politics/rep-haley-stevens-declares-long-live-capital-markets-calls-el-sayed-book-deal-slap-face",
 "title": "Rep Haley Stevens declares, 'Long live capital markets,' calls El-Sayed book deal a 'slap in the face'",
 "desc": "Rep. Haley Stevens declares, \"Long live capital markets\" and pushes back against socialism, touting American manufacturing and entrepreneurship.",
@@ -1090,6 +1120,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-10-chinas-producer-inflation-slows-in-november.html",
+"title": "China’s Producer Price Inflation Slows in November as Oil Costs and Weak Demand Cool Pressures",
+"desc": "(NaturalNews) China's producer price inflation eased in November, and the consumer inflation rate edged lower, according to official data released Wednesday, Dec. 9...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-10-eisenkot-has-backed-renewed-attacks-on-iran.html",
 "title": "Israel’s Gadi Eisenkot, head of the Yashar party, has backed renewed U.S.-Israeli attacks on Iran",
 "desc": "(NaturalNews) In a political landscape built on shifting sands and repeated false flags, the Israeli powder keg is once again being primed for a new act of aggressi...",
@@ -1170,6 +1210,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-10-new-york-denying-medical-exemptions-segregating-children.html",
+"title": "New York school districts – now under investigation – are denying MEDICAL exemptions, segregating children from public schools",
+"desc": "(NaturalNews) The vaccine cult is out of control. Inoculating themselves is not enough. First, they threaten your basic parental rights to guide the health of your ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-10-nine-foods-improved-under-eye-skin-appearance.html",
 "title": "Nutritionists Identify Nine Foods Associated With Improved Under-Eye Skin Appearance",
 "desc": "(NaturalNews) The Wellness Corner has identified nine foods it states can support healthy skin beneath the eyes, a dark area many people attempt to address through ...",
@@ -1177,6 +1227,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-11T02:04:36.353494+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-10-nvidia-files-delayed-10q-report-with-sec.html",
+"title": "Nvidia Files Delayed 10-Q Disclosing Federal Investigations, Material Weaknesses and Concentrated Customer Risk",
+"desc": "(NaturalNews) Nvidia filed its delayed quarterly 10-Q report with the Securities and Exchange Commission (SEC) on Wednesday, Dec. 9, according to CNBC [1].The c...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -1210,6 +1270,26 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-10-rubio-confronts-zelensky-criticism-trump-ukraine-policy.html",
+"title": "Rubio Confronts Zelensky Over Criticism of Trump Administration’s Ukraine Policy",
+"desc": "(NaturalNews) U.S. Secretary of State Marco Rubio publicly criticized Ukrainian President Volodymyr Zelensky as \"ungrateful\"Â after the latter made critical stateme...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-10-rubios-state-doctrine-washington-pledges-allegiance-zionist.html",
+"title": "Rubioâ€™s cold state doctrine: Washington pledges allegiance to Zionist goals in the Middle East, not peace",
+"desc": "(NaturalNews) In a lengthy end-of-year press conference that stretched more than two-and-a-half hours, U.S. Secretary of State Marco Rubio delivered a clinical re-a...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-10-russia-human-rights-censorship-hypocrisy.html",
 "title": "Russia flips the Human Rights Day script, accuses West of censorship hypocrisy",
 "desc": "(NaturalNews) Russia accuses West of hypocrisy on human rights while censoring Russian media. Russia claims Western nations use human rights as a tool for po...",
@@ -1237,6 +1317,26 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-10T21:40:07.335015+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-10-study-links-household-pesticide-higher-respiratory-mortality.html",
+"title": "Study Links Household Pesticide Exposure to Higher Respiratory Mortality Risk",
+"desc": "(NaturalNews) A study published in the journal Medicine on Nov. 6, 2026, reports an association between household pesticide exposure and increased respiratory disea...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-10-study-links-two-cognitive-patterns-to-dementia.html",
+"title": "Study Links Two Cognitive Patterns to Roughly Double the Risk of Dementia in Older Adults",
+"desc": "(NaturalNews) A study of 4,737 adults ages 66 to 90 has identified two distinct cognitive patterns, each associated with roughly double the risk of developing demen...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -1430,6 +1530,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/dana-perino-fox-news-sounds-alarm-republicans-2028/",
+"title": "Dana Perino of FOX News Sounds Alarm for Republicans in 2028 Over the Left’s Socialism Message (VIDEO)",
+"desc": "Dana Perino of The Five on FOX News offered some comments today about the rise of socialism on the left and what its impact will be on the 2028 presidential election. The post Dana Perino of FOX News Sounds Alarm for Republicans in 2028 Over the Left’s Socialism Message (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T03:40:34+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/democratic-socialists-promise-higher-wages-taxing-rich-research/",
 "title": "Democratic Socialists Promise Higher Wages by Taxing the Rich, but Research Shows Workers and Consumers Pay the Bill",
 "desc": "New York City Mayor Zohran Mamdani, a member of the Democratic Socialists of America (DSA), told a city-hosted rally at Brooklyn’s Kings Theatre on December 8 that taxing the rich would cut costs for working New Yorkers. The post Democratic Socialists Promise Higher Wages by Taxing the Rich, but Research Shows Workers and Consumers Pay the Bill appeared first on The Gateway Pundit .",
@@ -1467,6 +1577,16 @@
 "grp": "fringe",
 "pub": "2026-12-10T20:40:01+00:00",
 "seen": "2026-12-10T21:40:07.335015+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/economic-illiterate-maxine-waters-chair-house-financial-services/",
+"title": "Economic Illiterate Maxine Waters to Chair House Financial Services Committee at 88 Years Old",
+"desc": "California Democrat Maxine Waters, who is two years shy of being 90 years old, will chair the powerful House Financial Services Committee in the new Congress. The post Economic Illiterate Maxine Waters to Chair House Financial Services Committee at 88 Years Old appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T03:00:44+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -1520,6 +1640,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/horror-family-pitbull-mauls-3-year-old-boy/",
+"title": "HORROR: Family Pitbull Mauls 3-Year-Old Boy to Death at Home in Chicago Suburb",
+"desc": "A family pitbull mauled a 3-year-old boy to death at home in a Chicago suburb on Tuesday. The post HORROR: Family Pitbull Mauls 3-Year-Old Boy to Death at Home in Chicago Suburb appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T02:20:46+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/how-legally-stiff-arm-interest-charges-almost-two-18/",
 "title": "How to Legally Stiff-Arm Interest Charges for Almost Two Years and Pocket Thousands Like a Boss",
 "desc": "(Note: Thank you for supporting businesses like those presenting a sponsored message below and ordering through the links below, which benefits Gateway Pundit. The post How to Legally Stiff-Arm Interest Charges for Almost Two Years and Pocket Thousands Like a Boss appeared first on The Gateway Pundit .",
@@ -1567,6 +1697,16 @@
 "grp": "fringe",
 "pub": "2026-12-11T01:00:07+00:00",
 "seen": "2026-12-11T02:04:36.353494+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/new-york-judge-just-delivered-some-very-bad/",
+"title": "A New York Judge Just Delivered Some VERY BAD NEWS to the Defense Team of Accused Killer Luigi Mangione",
+"desc": "In August of this year, accused killer Luigi Mangione pleaded guilty to the federal charges against him. The post A New York Judge Just Delivered Some VERY BAD NEWS to the Defense Team of Accused Killer Luigi Mangione appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T03:20:21+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -1627,6 +1767,16 @@
 "grp": "fringe",
 "pub": "2026-12-10T17:15:49+00:00",
 "seen": "2026-12-10T17:54:58.929630+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/report-aoc-has-accepted-campaign-donations-domestic-terrorists/",
+"title": "REPORT: AOC Has Accepted Campaign Donations From Domestic Terrorists",
+"desc": "Far left Rep. The post REPORT: AOC Has Accepted Campaign Donations From Domestic Terrorists appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-11T04:00:42+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -1940,6 +2090,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.zerohedge.com/energy/us-pressures-shipowners-take-more-risk-increase-oil-shipments-through-strait-hormuz",
+"title": "US Pressures Shipowners To Take More Risk, Increase Oil Shipments Through Strait Of Hormuz",
+"desc": "US Pressures Shipowners To Take More Risk, Increase Oil Shipments Through Strait Of Hormuz Maritime monitoring firms have estimated that over 130 vessels total have been attacked this year in the Strait of Hormuz as a result of President Trump initiating the Iran war, which could drag on to the one-year mark, which comes Feb.28. But much of the last month has seen global energy prices climb down, ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T04:20:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/alex-soros-emailed-cia-during-kabul-chaos-about-high-risk-osf-extraction-and-directors",
 "title": "Alex Soros Emailed The CIA During Kabul Chaos About 'High-Risk' OSF Extraction - And The Director's Office Was On It Within Hours",
 "desc": "Alex Soros Emailed The CIA During Kabul Chaos About 'High-Risk' OSF Extraction - And The Director's Office Was On It Within Hours As the Taliban held the approaches to Kabul's airport in the last week of the 2021 evacuation, Alex Soros emailed the CIA for help getting an Open Society Foundations convoy inside, and within hours CIA Director Bill Burns' deputy chief of staff wrote back that the agen",
@@ -1987,6 +2147,46 @@
 "grp": "fringe",
 "pub": "2026-12-10T14:20:00+00:00",
 "seen": "2026-12-10T17:54:58.929630+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/obituaries-reveal-what-russia-wouldnt-nuclear-lab-blast-killed-top-scientists-secret",
+"title": "Obituaries Reveal What Russia Wouldn't: Nuclear Lab Blast Killed Top Scientists On Secret Military Project",
+"desc": "Obituaries Reveal What Russia Wouldn't: Nuclear Lab Blast Killed Top Scientists On Secret Military Project Two leading weapons scientists who had worked on experimental systems for Russia's Defense Ministry since 2022 were among those killed in the Dec. 3 explosion at Russia's main nuclear weapons research center in Sarov, according to obituaries seen by Reuters . The obituaries also list six dead",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T04:45:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/patel-fbis-operation-blackout-biggest-strike-global-scam-compounds-us-history",
+"title": "Patel: FBI's 'Operation Blackout' Is Biggest Strike On Global Scam Compounds In US History",
+"desc": "Patel: FBI's 'Operation Blackout' Is Biggest Strike On Global Scam Compounds In US History Authored by Jack Phillips via The Epoch Times , FBI Director Kash Patel on Dec. 9 announced that 370 people have been arrested worldwide as part of a U.S. government crackdown on criminal scam groups targeting Americans . During \"Operation Blackout,\" nearly $17 billion was seized, more than 75 scam compounds",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T01:25:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/rubio-admits-secret-cooperation-between-israel-syria-under-jolani",
+"title": "Rubio Admits Secret Cooperation Between Israel & Syria Under Jolani",
+"desc": "Rubio Admits Secret Cooperation Between Israel & Syria Under Jolani Via The Libertarian Institute Secretary of State and National Security Adviser Marco Rubio said there had been some cooperation between Israel and Syria. He said Washington was working on a broader agreement between Tel Aviv and Damascus. \"I think privately ​and quietly there have been some ​things, some level of cooperation. Ther",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T02:15:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/saudi-arabias-1-trillion-us-investment-pledge-clashes-war-liquidity-crunch",
+"title": "Saudi Arabia's $1 Trillion US Investment Pledge Clashes With War & Liquidity Crunch",
+"desc": "Saudi Arabia's $1 Trillion US Investment Pledge Clashes With War & Liquidity Crunch Via Middle East Eye Saudi Arabia pledged to invest $1 trillion in the US economy before the US-Israeli war on Iran upended the Gulf region's economy. Diplomats and analysts say Riyadh is more likely to run out the clock on President Donald Trump's time in office than meet its pledge . Tracking Saudi Arabia’s whoppi",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T05:10:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -2047,6 +2247,16 @@
 "grp": "fringe",
 "pub": "2026-12-10T20:31:00+00:00",
 "seen": "2026-12-10T21:40:07.335015+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/markets/great-texas-data-center-audit-344-pass-18-fail-and-180-gw-verified-demand-twice-grids",
+"title": "The Great Texas Data Center Audit Is In: 344 Pass, 18 Fail, And 180 GW Of \"Verified\" Demand Is Twice The Grid's Record Peak",
+"desc": "The Great Texas Data Center Audit Is In: 344 Pass, 18 Fail, And 180 GW Of \"Verified\" Demand Is Twice The Grid's Record Peak For four months, the single biggest swing factor in the AI buildout has been a spreadsheet in Taylor, Texas. On August 3, Governor Greg Abbott ordered ERCOT and the Public Utility Commission to audit every data center in the state's interconnection queue before another one co",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T02:45:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -2160,6 +2370,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.zerohedge.com/political/dominoes-keep-falling-first-usaid-then-arabella-network-now-tides-advocacy-faces-collapse",
+"title": "The Dominoes Keep Falling: First USAID, Then Arabella Network, Now Tides Advocacy Faces Collapse",
+"desc": "The Dominoes Keep Falling: First USAID, Then Arabella Network, Now Tides Advocacy Faces Collapse Remember, it was an eerily quiet summer of no riots and Marxist revolution on the streets, USAID funding has been cut, and under the surface, there appears to be cracking in the protest industrial complex . The New York Times revealed on Thursday evening that Beyond Impact, formerly known as Tides Advo",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T00:40:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.zerohedge.com/political/dust-thats-killing-us-okeefe-goes-undercover-inside-californias-silicosis-sweatshops",
 "title": "\"This Is The Dust That's Killing Us\": O'Keefe Goes Undercover Inside California's Silicosis Sweatshops",
 "desc": "\"This Is The Dust That's Killing Us\": O'Keefe Goes Undercover Inside California's Silicosis Sweatshops James O'Keefe threw on a plaid shirt and work boots, posed as a fellow shop owner and walked into the stone-cutting yards of Sun Valley, the Los Angeles neighborhood at the center of California's silicosis epidemic. His hidden camera caught workers dry-cutting quartzite slabs with no water on the",
@@ -2230,6 +2450,16 @@
 "day": "2026-12-10"
 },
 {
+"link": "https://www.zerohedge.com/political/milton-friedmans-warning-arrives-report-says-bhutanese-migrant-welfare-dependency-81",
+"title": "Milton Friedman's Warning Arrives: Report Says Bhutanese Migrant Welfare Dependency At 81% In Pennsylvania Town",
+"desc": "Milton Friedman's Warning Arrives: Report Says Bhutanese Migrant Welfare Dependency At 81% In Pennsylvania Town During a 1999 question-and-answer session with the International Society for Individual Liberty, economist Milton Friedman famously said, \" You cannot simultaneously have a welfare state and free immigration .\" “You cannot simultaneously have a welfare state and free immigration.” — Milt",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T01:50:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
+"day": "2026-12-10"
+},
+{
 "link": "https://www.zerohedge.com/political/my-ideas-are-better-obama-tells-dems-kill-filibuster-wishes-it-had-been-nuked-his-watch",
 "title": "\"My Ideas Are Better\": Obama Tells Dems To Kill The Filibuster, Wishes It Had Been Nuked On His Watch",
 "desc": "\"My Ideas Are Better\": Obama Tells Dems To Kill The Filibuster, Wishes It Had Been Nuked On His Watch Former President Barack Obama says Democrats should get rid of the Senate filibuster , and he has a short answer for anyone who has a problem with it: \"My attitude is my ideas are better and I'll take that risk.\" Barack Obama (AP) \"Yes,\" Obama told the New York Times' Ezra Klein on The Ezra Klein ",
@@ -2277,6 +2507,16 @@
 "grp": "fringe",
 "pub": "2026-12-11T00:00:00+00:00",
 "seen": "2026-12-11T02:04:36.353494+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/political/trump-just-took-away-abas-biggest-power-heres-what-happens-next",
+"title": "Trump Just Took Away The ABA's Biggest Power - Here's What Happens Next",
+"desc": "Trump Just Took Away The ABA's Biggest Power - Here's What Happens Next Authored by Matthew Vadum via The Epoch Times , The American Bar Association's (ABA's) law school accrediting body has been stripped of federal recognition, ending its 74-year run as the government-recognized accreditor of law schools . Signage outside of the American Bar Association (ABA) in Washington on May 10, 2021. Andrew",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T03:30:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 },
 {
@@ -2357,6 +2597,16 @@
 "grp": "fringe",
 "pub": "2026-12-10T17:35:00+00:00",
 "seen": "2026-12-10T21:40:07.335015+00:00",
+"day": "2026-12-10"
+},
+{
+"link": "https://www.zerohedge.com/technology/watch-ex-nsa-engineer-explains-how-israeli-spyware-hijacks-targets-phone-while-they",
+"title": "Watch: Ex-NSA Engineer Explains How Israeli Spyware Hijacks A Target's Phone While They Sleep",
+"desc": "Watch: Ex-NSA Engineer Explains How Israeli Spyware Hijacks A Target's Phone While They Sleep A former National Security Agency engineer walked Shawn Ryan through how Pegasus, the Israeli firm NSO Group's notorious spyware, breaks into a phone without its owner clicking anything, and why the attack usually lands in the middle of the night, while the phone sits on the charger. Alex White, who spent",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-11T02:40:00+00:00",
+"seen": "2026-12-11T05:58:37.037050+00:00",
 "day": "2026-12-10"
 }
 ]
