@@ -1,5 +1,25 @@
 [
 {
+"link": "https://activistpost.com/is-the-bottom-in-sight-for-gold-lets-check-some-unusual-stats/",
+"title": "Is The Bottom In Sight For Gold? Let’s Check Some Unusual Stats",
+"desc": "Even in the midst of this brutal precious metals smackdown, two things are virtually guaranteed: BUT that doesn’t preclude lower prices in the meantime. So where is this cycle’s bottom? Let’s consult some unusual stats for an answer: A New Twist On Seasonality Biggest Buyers Are Bargain Hunting Central Banks […] The post Is The Bottom In Sight For Gold? Let’s Check Some Unusual Stats appeared firs",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-12T11:00:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://dailysceptic.org/2026/12/12/bbc-hounding-vulnerable-pensioners-over-tv-licences/",
+"title": "BBC “Hounding” Vulnerable Pensioners Over TV Licences",
+"desc": "TV licence fee enforcers are still routinely prosecuting disabled and hard-up pensioners despite the BBC pledging to halt charges against the most vulnerable. The post BBC “Hounding” Vulnerable Pensioners Over TV Licences appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-12T13:00:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
 "link": "https://dailysceptic.org/2026/12/12/bbc-refuses-to-play-touched-by-the-bbc-protest-song/",
 "title": "BBC Refuses to Play ‘Touched by the BBC’ Protest Song",
 "desc": "The BBC has refused to play an AI-generated anti-BBC song, 'Touched by the BBC', on Radio 1’s The Official Chart show, calling it \"tasteless\", despite the song being predicted to reach number 20. The post BBC Refuses to Play ‘Touched by the BBC’ Protest Song appeared first on The Daily Sceptic .",
@@ -7,6 +27,16 @@
 "grp": "fringe",
 "pub": "2026-12-12T09:00:00+00:00",
 "seen": "2026-12-12T09:45:13.398485+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://dailysceptic.org/2026/12/12/its-time-to-be-honest-about-teaching-shakespeare/",
+"title": "It’s Time to Be Honest About Teaching Shakespeare",
+"desc": "We continue to teach Shakespeare to schoolchildren who are now so cut adrift from the culture that unlocks it that it makes no sense, says Alexander Norman. It's become a fig leaf for plummeting educational standards. The post It’s Time to Be Honest About Teaching Shakespeare appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-12T11:00:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
 "day": "2026-12-12"
 },
 {
@@ -30,6 +60,16 @@
 "day": "2026-12-12"
 },
 {
+"link": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/",
+"title": "A Dreamy Underwater World, in a 97 kB HTML File",
+"desc": "[Noniv]’s Abyssal Garden is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn’t need any sort of installation and runs …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-12T12:00:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
 "link": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/",
 "title": "Scanning Film Negatives Starts With Tight Color Control",
 "desc": "In theory, digitizing film negatives is simple: just snap a high-resolution digital picture. In practice it’s a lot more complex, as evidenced by the high cost of commercial film scanners. …read more",
@@ -37,6 +77,76 @@
 "grp": "cyber",
 "pub": "2026-12-12T09:00:21+00:00",
 "seen": "2026-12-12T09:45:13.398485+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+"title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+"desc": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-12T10:53:27+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+"title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+"desc": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-12T11:48:35+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+"title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+"desc": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-12T09:44:28+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+"title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+"desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-12T10:10:06+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations",
+"title": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
+"desc": "Progressive Rep. Ro Khanna backs a stock trading ban for officials while defending his family trust's trades flagged in a Georgetown University analysis.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-12T12:00:27+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+"title": "How AI could affect your holiday return refunds",
+"desc": "Happy Returns CEO David Sobie reveals how AI and robots inspect holiday returns, flagging fraud like empty boxes while humans make the final refund call.",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-12T12:39:16+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.foxnews.com/us/decorated-military-career-accused-murderer-husband-charged-arkansas-socialite-death",
+"title": "From decorated military career to accused murderer: Who is the husband charged in Arkansas socialite's death?",
+"desc": "Garry Odom, 71, faces first-degree murder charges in Linda Beall's death after the couple attended a holiday charity gala in Garland County, Arkansas.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-12T11:00:09+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
 "day": "2026-12-12"
 },
 {
@@ -90,6 +200,56 @@
 "day": "2026-12-12"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/ask-dr-gold-can-changing-your-diet-calm/",
+"title": "Ask Dr. Gold: Can Changing Your Diet Calm Seizures and Relieve Chronic Constipation?",
+"desc": "Every week, the GoldCare HealthDesk receives questions from readers looking for answers about their health. The post Ask Dr. Gold: Can Changing Your Diet Calm Seizures and Relieve Chronic Constipation? appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-12T13:00:12+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/december-12th-is-feast-our-lady-guadalupe-have/",
+"title": "December 12th Is the Feast of Our Lady of Guadalupe – Have You Ever Heard About the Miracles Behind This Incredible Story?",
+"desc": "Our Lady of Guadalupe is the patron saint of Mexico. The post December 12th Is the Feast of Our Lady of Guadalupe – Have You Ever Heard About the Miracles Behind This Incredible Story? appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-12T13:30:57+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/hochul-begs-3-billion-childcare-trump-saves-3/",
+"title": "As Hochul Begs for $3 Billion for More Child Care, Trump Saves $3 Billion and Opens 100k New Child Care Slots",
+"desc": "New York Gov. The post As Hochul Begs for $3 Billion for More Child Care, Trump Saves $3 Billion and Opens 100k New Child Care Slots appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-12T13:15:06+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+"title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+"desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-12T13:00:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.zerohedge.com/food/another-food-disaster-world-lab-tests-show-fiber-optic-microparticles-detected-ukrainian-flour",
+"title": "Another Food Disaster For The World: Lab Tests Show Fiber-Optic Microparticles Detected In Ukrainian Flour",
+"desc": "Another Food Disaster For The World: Lab Tests Show Fiber-Optic Microparticles Detected In Ukrainian Flour Ukraine, known as \"Europe's breadbasket,\" exports wheat to countries across Africa, Asia, the Middle East, and Europe . But nearly five years into Russia's full-scale invasion, reports of fiber-optic microparticles in flour made from wheat grown on the frontline are raising alarms about a tai",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-12T10:45:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/putin-just-hinted-two-very-significant-compromises",
 "title": "Putin Just Hinted At Two Very Significant Compromises",
 "desc": "Putin Just Hinted At Two Very Significant Compromises Authored by Andrew Korybko via Substack , He seemed to suggest pursuing Russia's claims to the rest of the disputed regions through political means instead of military ones upon obtaining full control over Donbass in parallel with scaling back his security guarantee requests of the West pertaining to the post-war European security architecture.",
@@ -97,6 +257,16 @@
 "grp": "fringe",
 "pub": "2026-12-12T06:00:00+00:00",
 "seen": "2026-12-12T09:45:13.398485+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/top-polish-media-reported-article-5-isnt-ironclad-many-thought",
+"title": "Top Polish Media Reported That Article 5 Isn't As Ironclad As Many Thought",
+"desc": "Top Polish Media Reported That Article 5 Isn't As Ironclad As Many Thought Authored by Andrew Korybko via Substack , Poland and the Baltic States would obviously dislike discovering that Article 5 isn't as ironclad as they thought if that's truly the case, but that might be precisely what's needed to bring them to the table with Russia, thus functioning as an indirect form of coercion in getting t",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-12T10:00:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
 "day": "2026-12-12"
 },
 {
@@ -117,6 +287,26 @@
 "grp": "fringe",
 "pub": "2026-12-12T08:30:00+00:00",
 "seen": "2026-12-12T09:45:13.398485+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.zerohedge.com/markets/europes-beijing-pilgrimage-three-envoys-four-days-go-looking-seat-table-and-smaller-bill",
+"title": "Europe's Beijing Pilgrimage: Three Envoys In Four Days Go Looking For A Seat At The Table (And A Smaller Bill)",
+"desc": "Europe's Beijing Pilgrimage: Three Envoys In Four Days Go Looking For A Seat At The Table (And A Smaller Bill) For most of 2026, Europe's China policy fit on a sticky note: complain about the trade deficit, threaten tariffs, repeat. This week Europe added a step: get on a plane to Beijing. In the space of four days, Germany's foreign minister Johann Wadephul held talks in Beijing on Monday, Poland",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-12T09:15:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
+"day": "2026-12-12"
+},
+{
+"link": "https://www.zerohedge.com/political/immigrant-groups-sue-stop-irs-asking-taxpayers-if-theyre-us-citizens",
+"title": "Immigrant Groups Sue To Stop IRS From Asking Taxpayers If They're US Citizens",
+"desc": "Immigrant Groups Sue To Stop IRS From Asking Taxpayers If They're US Citizens Authored by AG News Staff via American Greatness , Four immigrant advocacy and tax assistance organizations have filed suit against the IRS and the Treasury Department in an effort to strip a new citizenship question from next year's personal income tax forms, Politico reported. The plaintiffs are the League of United La",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-12T11:30:00+00:00",
+"seen": "2026-12-12T13:44:06.767090+00:00",
 "day": "2026-12-12"
 },
 {
