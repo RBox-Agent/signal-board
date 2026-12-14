@@ -1,0 +1,192 @@
+[
+{
+"link": "https://dailysceptic.org/2026/12/14/bob-ward-defends-the-indefensible/",
+"title": "Bob Ward Defends the Indefensible",
+"desc": "The BBC has a long track record in publishing misleading and often untruthful stories about climate change, says Paul Homewood. Millions see them, but few ever see the retractions and corrections. The post Bob Ward Defends the Indefensible appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-14T07:00:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://dailysceptic.org/2026/12/14/hong-kong-another-few-turns-of-the-beijing-screw/",
+"title": "Hong Kong: Another Few Turns of the Beijing Screw",
+"desc": "Like knowing someone with a terminal illness, each time John MacNab visits Hong Kong the symptoms of Beijing’s ever-tightening grip grow worse, the place changes and there seem to be no treatment options. The post Hong Kong: Another Few Turns of the Beijing Screw appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-14T09:02:07+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/",
+"title": "RP2040 Fills in For Webcam",
+"desc": "Video calls and meetings have become commonplace these days for many of us. But unless you’re the one leading the discussion or presenting something, your visual representation is usually limited …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-14T09:00:49+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://michelchossudovsky.substack.com/p/hiroshima-nagasaki-dress-rehearsal-doomsday-blueprint-wipe-soviet-union-off-map",
+"title": "The Hiroshima-Nagasaki “Dress Rehearsal”: Oppenheimer and the U.S. War Department’s Secret September 15, 1945 “Doomsday Word War III Blueprint” to “Wipe the Soviet Union Off the Map”",
+"desc": "… The post The Hiroshima-Nagasaki “Dress Rehearsal”: Oppenheimer and the U.S. War Department’s Secret September 15, 1945 “Doomsday Word War III Blueprint” to “Wipe the Soviet Union Off the Map” appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-14T08:15:28+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+"title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+"desc": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-14T07:57:25+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+"title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+"desc": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-14T10:03:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+"title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+"desc": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-14T09:28:23+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+"title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+"desc": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-14T07:48:35+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+"title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+"desc": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-14T08:44:29+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+"title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+"desc": "A Gansu province earthquake has rescue crews racing through sub-freezing cold as 41 people remain trapped beneath collapsed buildings in northwest China.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-14T10:15:09+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.globalresearch.ca/selected-articles-trump-wants-send-cuban-leaders-turkiye/5948462",
+"title": "Selected Articles: Trump Wants to Send Cuban Leaders to Türkiye",
+"desc": "Trump Wants to Send Cuban Leaders to Türkiye By Kurt Nimmo , December 13, 2026 On December 11, Trump offered to send Cuban President Miguel Díaz-Canel and Raúl Castro to Türkiye, according to The New York Times . It is … The post Selected Articles: Trump Wants to Send Cuban Leaders to Türkiye appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-14T07:45:28+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.survivopedia.com/the-last-working-week-before-christmas/",
+"title": "The Last Working Week Before Christmas",
+"desc": "There is a point in December when everything takes twice as long as it did the week before. Contractors stop answering their phones, the pharmacy cuts its hours, deliveries slip, the mechanic is booked solid, and the hardware store is closing as you pull into the lot. This year the calendar makes it worse than […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-14T10:25:59+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+"title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+"desc": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-14T06:29:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+"title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+"desc": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-14T10:00:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/energy/russias-largest-lng-producer-turns-china-ahead-eu-import-ban",
+"title": "Russia's Largest LNG Producer Turns To China Ahead Of EU Import Ban",
+"desc": "Russia's Largest LNG Producer Turns To China Ahead Of EU Import Ban Authored by Irina Slav via OilPrice.com , Novatek, Russia's largest LNG producer, is in talks with Chinese companies for redirecting gas flows east from west after the European Union imposes a ban on purchases of Russian liquefied gas from January 1st. That's according to a Bloomberg report from earlier today, which cited unnamed ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-14T07:00:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/nothing-organic-about-it-germanys-woke-industrial-complex-stages-40-city-protests",
+"title": "Nothing Organic About It: Germany's Woke-Industrial Complex Stages 40-City Protests After AfD's Historic Win",
+"desc": "Nothing Organic About It: Germany's Woke-Industrial Complex Stages 40-City Protests After AfD's Historic Win Germany's left took to the streets on Saturday, days after the Alternative for Germany (AfD) won its first state government, with protests in more than 40 cities demanding proceedings to ban the party outright. Organizers at Campact claimed about 130,000 marchers nationwide, but in Berlin, ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-14T08:30:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/military/germany-building-satellites-can-disrupt-other-satellites-and-they-fly-2028",
+"title": "Germany Is Building Satellites That Can Disrupt Other Satellites... And They Fly By 2028",
+"desc": "Germany Is Building Satellites That Can Disrupt Other Satellites... And They Fly By 2028 Germany has ordered its first satellites built to get close to other spacecraft and, if it comes to it, interfere with them. Berlin's defense and research ministries on Dec. 10 awarded contracts to two Berlin startups, Berlin Space Technologies and Reflex Aerospace, to each build one \"inspector\" satellite and ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-14T06:00:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/political/giuffres-unheard-tapes-describe-sex-act-andrew-epsteins-dungeon-when-she-was-17",
+"title": "Giuffre's Unheard Tapes Describe Sex Act On Andrew In Epstein's \"Dungeon\" When She Was 17",
+"desc": "Giuffre's Unheard Tapes Describe Sex Act On Andrew In Epstein's \"Dungeon\" When She Was 17 Virginia Giuffre described, in graphic detail, performing a sex act on Andrew Mountbatten-Windsor inside a room at Jeffrey Epstein's Manhattan townhouse that she called \"the dungeon,\" when she was 17, in 2011 interview tapes that have never been heard publicly before. The recordings are from Giuffre's intervi",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-14T09:15:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/political/uk-pensioner-69-charged-watching-murder-she-wrote-non-bbc-channel",
+"title": "UK Pensioner, 69, Charged For Watching 'Murder, She Wrote' On A Non-BBC Channel",
+"desc": "UK Pensioner, 69, Charged For Watching 'Murder, She Wrote' On A Non-BBC Channel A 69-year-old pensioner who told TV Licensing officers she had been hospitalized after a nervous breakdown, and could barely afford the fee on her small pension, was interviewed under caution in her own home and charged in September with \"unlicensed TV use\" for watching Murder, She Wrote on a non-BBC Freeview channel .",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-14T07:45:00+00:00",
+"seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+}
+]
