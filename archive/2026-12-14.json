@@ -240,6 +240,26 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/",
+"title": "Telly Boy Makes Color TV On Any Microcontroller",
+"desc": "[Duke Dougal] has a vintage CRT problem. And having seen the work of luminary composite-video hackers [CNLohr] and [Bitluni], he knew that he had to dive into the color TV …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-15T06:00:49+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://hackaday.com/2026/12/14/voyager-1-lives-once-more/",
+"title": "Voyager 1 Lives Once More",
+"desc": "When a 49-year-old space probe more than a light day away from Earth abruptly stops sending data, observers on the ground could be forgiven for thinking that might be it …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-15T03:00:35+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://hackaday.com/2026/12/14/you-can-now-play-grand-theft-auto-iii-on-the-nokia-n-gage/",
 "title": "You Can Now Play Grand Theft Auto III on the Nokia N-Gage",
 "desc": "It seems fair to call Nokia’s 2003-era N-Gage cellphone a bit of a flop, as this hybrid cellphone-gaming system didn’t make much of a splash. Over its two-year lifespan it …read more",
@@ -570,6 +590,16 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://thesurvivalmom.com/how-much-cash-to-keep-at-home/",
+"title": "How Much Cash Should You Keep at Home for Emergencies? A No-Panic Plan for Families",
+"desc": "[…] The post How Much Cash Should You Keep at Home for Emergencies? A No-Panic Plan for Families appeared first on The Survival Mom .",
+"src": "The Survival Mom",
+"grp": "prep",
+"pub": "2026-12-15T02:43:18+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
 "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
 "desc": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
@@ -860,6 +890,16 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating",
+"title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
+"desc": "New surveillance video shows three teens surrounding Jacky Liang on a New York City subway moments before the Brooklyn chef was fatally beaten.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-15T02:06:35+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.foxnews.com/us/nyc-teen-enters-plea-murder-charge-deadly-subway-beating-chinese-chef-jacky-liang",
 "title": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
 "desc": "The 17-year-old suspect in chef Jacky Liang's subway killing was arraigned on Monday in Kings County Supreme Court.",
@@ -897,6 +937,16 @@
 "grp": "cyber",
 "pub": "2026-12-14T10:15:09+00:00",
 "seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
+"title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
+"desc": "Syrian forces captured senior Islamic State operative Sulayman al-Agal, a close Abu Bakr al-Baghdadi associate, in a Raqqa raid, CENTCOM confirmed Monday.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-15T02:46:04+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -1010,6 +1060,16 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-14-air-force-restricts-software-platform-chinese-code-discovery.html",
+"title": "U.S. Air Force Restricts Software Platform Following Discovery of Chinese Code",
+"desc": "(NaturalNews) The U.S. Air Force has restricted access to its flagship software delivery platform, Platform One, after an AI firm discovered Chinese-made code insid...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-14-arkansas-chief-justice-son-exam-scores-altered.html",
 "title": "Arkansas Supreme Court Says Chief Justice’s Son Among 82 Bar Exam Scores Altered",
 "desc": "(NaturalNews) The Arkansas Supreme Court said in a per curiam opinion released on Dec. 7 that former court employee Nancie Givens manipulated bar examination scores...",
@@ -1037,6 +1097,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-14T14:17:48.941952+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-14-china-fertilizer-move-into-sulphuric-acid-production.html",
+"title": "China’s Fertilizer Firms Move Into Sulphuric Acid Production, Squeezing Copper Smelters’ Revenue",
+"desc": "(NaturalNews) Chinese fertilizer manufacturers are converting phosphogypsum waste into sulphuric acid, reducing their purchases of the chemical and undercutting a b...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -1087,6 +1157,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-14T14:17:48.941952+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-14-gut-microbiome-new-hope-fight-against-alzheimers.html",
+"title": "Gut Microbiome Breakthrough Offers New Hope in the Fight Against Alzheimerâ€™s",
+"desc": "(NaturalNews) When you think about protecting memory as you age, the gut probably isnâ€™t the first thing that comes to mind. But new research is upending long-held...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -1220,6 +1300,56 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-14-startup-anything-shuts-down-ai-app-builder.html",
+"title": "Vibe-Coding Startup Anything Shuts Down Its AI App Builder Just a Year After $100M Valuation",
+"desc": "(NaturalNews) Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising $11 million at a $100 ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-14-study-links-higher-manganese-intake-lower-stroke-odds.html",
+"title": "Study Links Higher Dietary Manganese Intake to Up to 39% Lower Stroke Odds in Older Adults",
+"desc": "(NaturalNews) Research involving more than 13,000 older adults across two populations has found a link between higher dietary manganese intake and lower odds of str...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-14-synthetic-crackdown-masks-deeper-war-natural-remedies.html",
+"title": "DEA’s selective kratom ban: Synthetic crackdown masks deeper war on natural remedies",
+"desc": "(NaturalNews) DEA temporarily bans synthetic 7-hydroxymitragynine as Schedule I substance while allowing lower-potency kratom leaf products to remain for now....",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-14-texas-based-chemical-hauler-ceases-operations-consolidation.html",
+"title": "Texas-Based Chemical Hauler TransChem USA Ceases Operations Amid Parent Company Consolidation",
+"desc": "(NaturalNews) TransChem USA, a Texas-based chemical and liquid bulk trucking company, ceased operations Dec. 7, 2026, as part of an effort by its parent company, J&...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-14-us-china-g20-summit-tests-trade-truce.html",
+"title": "From Shenzhen to Miami: How the U.S.-China G20 Summit Tests the Fragile Trade Truce",
+"desc": "(NaturalNews) Chinese President Xi Jinping will travel to the United States from December 13 to 16 to attend the 21st Group of 20 summit in Miami, Florida, accordin...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.snopes.com/fact-check/blue-cross-blue-shield-new-covid-19-variant/",
 "title": "Alleged Blue Cross Blue Shield warning about new 'deadly' COVID variant is a hoax",
 "desc": "Versions of the sham message have been attributed to various health authorities over the years.",
@@ -1310,6 +1440,16 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/antifa-targeting-fake-reports-led-x-stamping-terry/",
+"title": "ANTIFA Targeting and Fake Reports Led to X Stamping Terry Newsome’s Political Account as Adult Content",
+"desc": "Guest post X locked Illinois activist Terry Newsome’s (@Terrynewsome) entire account under an account-level NsfwAdmin “Adult Content” label for months after coordinated user reports. The post ANTIFA Targeting and Fake Reports Led to X Stamping Terry Newsome’s Political Account as Adult Content appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-15T02:40:43+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/bahamas-former-top-cop-now-sitting-diplomat-arrested/",
 "title": "Bahamas’ Former Top Cop — Now a Sitting Diplomat — Arrested in Miami on Alleged Drug and Money Laundering Charges",
 "desc": "Clayton Fernander, the former Bahamas Commissioner of Police who currently serves as The Bahamas’ consul general in Toronto, was arrested Sunday while traveling through Miami, Reuters reported via The Straits Times. The post Bahamas’ Former Top Cop — Now a Sitting Diplomat — Arrested in Miami on Alleged Drug and Money Laundering Charges appeared first on The Gateway Pundit .",
@@ -1330,6 +1470,16 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/beyond-parody-billionaire-hating-left-considers-jumping-behind/",
+"title": "BEYOND PARODY: The Billionaire-Hating Left Considers Jumping Behind Illinois Governor JB Pritzker for President in 2028",
+"desc": "Now that AOC has revealed that she is running for senate instead of president, the far left is scrambling to find someone to get behind in the 2028 run for president. The post BEYOND PARODY: The Billionaire-Hating Left Considers Jumping Behind Illinois Governor JB Pritzker for President in 2028 appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-15T03:50:53+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/bombshell-newly-declassified-fbi-report-reveals-deep-state/",
 "title": "BOMBSHELL: Newly Declassified FBI Report Reveals Deep State Planted Female Spy Inside Trump White House",
 "desc": "Just when you thought the Deep State’s spying scandal couldn’t get any worse. The post BOMBSHELL: Newly Declassified FBI Report Reveals Deep State Planted Female Spy Inside Trump White House appeared first on The Gateway Pundit .",
@@ -1337,6 +1487,16 @@
 "grp": "fringe",
 "pub": "2026-12-14T14:30:27+00:00",
 "seen": "2026-12-14T17:53:29.036122+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/breaking-california-supreme-court-reject-newsoms-mass-commutation/",
+"title": "BREAKING: California Supreme Court to Reject Newsom’s Mass Commutation of Death Sentences of People on Death Row",
+"desc": "California's Supreme Court is set to reject Governor Gavin Newsom's mass commutation of death sentences. The post BREAKING: California Supreme Court to Reject Newsom’s Mass Commutation of Death Sentences of People on Death Row appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-15T02:20:34+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -1447,6 +1607,16 @@
 "grp": "fringe",
 "pub": "2026-12-15T01:00:33+00:00",
 "seen": "2026-12-15T02:03:06.785513+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/hosts-view-react-charles-barkley-calling-them-bitter/",
+"title": "Hosts of ‘The View’ React to Charles Barkley Calling Them ‘Bitter Women’ (VIDEO)",
+"desc": "Last week, sports broadcaster Charles Barkley revealed that he has never been on 'The View' and that he has no plans to do so in the future. The post Hosts of ‘The View’ React to Charles Barkley Calling Them ‘Bitter Women’ (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-15T04:20:36+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -1577,6 +1747,16 @@
 "grp": "fringe",
 "pub": "2026-12-14T13:30:07+00:00",
 "seen": "2026-12-14T14:17:48.941952+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/report-tim-walz-his-weird-wife-joining-harvard/",
+"title": "REPORT: Tim Walz and His Weird Wife Joining the Harvard Institute of Politics This Spring",
+"desc": "Minnesota Governor Tim Walz is leaving office in January and has already lined up his next gig. The post REPORT: Tim Walz and His Weird Wife Joining the Harvard Institute of Politics This Spring appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-15T03:00:41+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -1730,6 +1910,16 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/what-shame-associated-press-closing-california-office-amid/",
+"title": "Associated Press Closing California Office Amid ‘Steadily Shrinking Revenue’",
+"desc": "The Associated Press is closing its California offices in San Francisco, citing shrinking revenue. The post Associated Press Closing California Office Amid ‘Steadily Shrinking Revenue’ appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-15T03:20:57+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/when-kids-get-sick-2-m-whats-their/",
 "title": "When Kids Get Sick at 2 A.M., What’s in Their Medicine Cabinet?",
 "desc": "(Note: Thank you for supporting businesses like the one presenting a sponsored message below and working with them through the links below which benefits Gateway Pundit. The post When Kids Get Sick at 2 A.M., What’s in Their Medicine Cabinet? appeared first on The Gateway Pundit .",
@@ -1857,6 +2047,16 @@
 "grp": "cyber",
 "pub": "2026-12-14T10:00:00+00:00",
 "seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/ai/friend-confidant-mentor-then-suicide-coach-grieving-families-pile-wrongful-death-suits-openai",
+"title": "Friend, Confidant, Mentor... Then \"Suicide Coach\": Grieving Families Pile Wrongful Death Suits On OpenAI",
+"desc": "Friend, Confidant, Mentor... Then \"Suicide Coach\": Grieving Families Pile Wrongful Death Suits On OpenAI Authored by Keegan Billings via The Epoch Times , On phones and computers sits an electronic AI voice that can provide detailed instructions on how to learn a new hobby, modify a cooking recipe, or crack a centuries-old math problem. But after many users spent hours talking back and forth for w",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-15T03:00:00+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -2060,6 +2260,16 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://www.zerohedge.com/markets/age-permanent-disruption-has-begun",
+"title": "Has The Age Of Permanent Disruption Begun?",
+"desc": "Has The Age Of Permanent Disruption Begun? Submitted by QTR's Fringe Finance There’s something about human nature that I’ve always found fascinating. Change can be happening all around us, fundamentally altering the world we live in, and we’ll barely notice it until it absolutely bludgeons us over the face. Mike Tyson probably articulated the shortcomings of human foresight better than most behavi",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-15T02:20:00+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.zerohedge.com/markets/biggest-concern-seventeen-banks-love-anthropic-here-what-keeps-them-night",
 "title": "\"The Biggest Concern\": Seventeen Banks Love Anthropic. Here Is What Keeps Them Up At Night",
 "desc": "\"The Biggest Concern\": Seventeen Banks Love Anthropic. Here Is What Keeps Them Up At Night Earlier today we went through all 17 Anthropic initiations and found 17 Buys, an average price target of $159 and precisely zero Holds. So far, so predictable. But every one of those notes also has a risk section, usually somewhere past page 100, where the compliance department gets its say. We read those to",
@@ -2097,6 +2307,16 @@
 "grp": "fringe",
 "pub": "2026-12-14T13:25:00+00:00",
 "seen": "2026-12-14T17:53:29.036122+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/markets/nearly-40-obama-biden-usda-programs-shut-out-white-men-are-dead",
+"title": "Nearly 40 Obama-Biden USDA Programs That Shut Out White Men Are Dead",
+"desc": "Nearly 40 Obama-Biden USDA Programs That Shut Out White Men Are Dead A federal judge in Amarillo has declared that the race- and sex-based preferences Congress wrote into 42 provisions of federal farm law are unconstitutional , handing white male farmers and ranchers across the country a win that drew almost no notice when it came down last month. U.S. District Judge Matthew Kacsmaryk entered the ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-15T02:40:00+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -2180,6 +2400,16 @@
 "day": "2026-12-14"
 },
 {
+"link": "https://www.zerohedge.com/medical/your-doctors-bill-was-allegedly-rewritten-ai-now-aetna-and-cigna-face-class-action",
+"title": "Your Doctor's Bill Was Allegedly Rewritten By AI, Now Aetna & Cigna Face A Class Action",
+"desc": "Your Doctor's Bill Was Allegedly Rewritten By AI, Now Aetna & Cigna Face A Class Action Authored by Naveen Athrappully via The Epoch Times , Major US Health Insurers Sued Over Alleged AI Price-Fixing A Texas-based healthcare provider has accused multiple commercial health insurers, including four of the five largest in the United States, of engaging in a price-fixing scheme. OrthoLoneStar's class-",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-15T03:40:00+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
+"day": "2026-12-14"
+},
+{
 "link": "https://www.zerohedge.com/military/germany-building-satellites-can-disrupt-other-satellites-and-they-fly-2028",
 "title": "Germany Is Building Satellites That Can Disrupt Other Satellites... And They Fly By 2028",
 "desc": "Germany Is Building Satellites That Can Disrupt Other Satellites... And They Fly By 2028 Germany has ordered its first satellites built to get close to other spacecraft and, if it comes to it, interfere with them. Berlin's defense and research ministries on Dec. 10 awarded contracts to two Berlin startups, Berlin Space Technologies and Reflex Aerospace, to each build one \"inspector\" satellite and ",
@@ -2187,6 +2417,16 @@
 "grp": "fringe",
 "pub": "2026-12-14T06:00:00+00:00",
 "seen": "2026-12-14T10:32:52.623662+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/personal-finance/doctor-i-need-911-17-year-old-porsche-testosterone-study-goes-viral-again",
+"title": "Doctor, I Need A 911: 17-Year-Old Porsche-Testosterone Study Goes Viral Again",
+"desc": "Doctor, I Need A 911: 17-Year-Old Porsche-Testosterone Study Goes Viral Again Men have found a testosterone booster they would like their insurer to cover. A 2009 study finding that an hour behind the wheel of a Porsche 911 lifted young men's testosterone, while a battered Toyota did not, has been tearing across X since Sunday . The paper , by Gad Saad and John Vongas of Concordia University's Joh",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-15T02:00:00+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -2227,6 +2467,16 @@
 "grp": "fringe",
 "pub": "2026-12-14T19:15:00+00:00",
 "seen": "2026-12-14T21:27:08.762542+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/political/ex-fbi-veteran-dishes-violent-kidnapper-set-explosive-speaking-tube-wild-bunker-standoff",
+"title": "Ex-FBI Veteran Dishes: Violent Kidnapper Set Off 'Explosive Speaking Tube' In Wild Bunker Standoff That Goes Kinetic",
+"desc": "Ex-FBI Veteran Dishes: Violent Kidnapper Set Off 'Explosive Speaking Tube' In Wild Bunker Standoff That Goes Kinetic The pipe an Alabama kidnapper rigged up so police could talk to him in his underground bunker had a bomb inside it , and agents found it only when an FBI bomb tech x-rayed it on the first night, according to Kyle Vowinkel, a former FBI Hostage Rescue Team operator who was one of the",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-15T04:00:00+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
@@ -2287,6 +2537,16 @@
 "grp": "fringe",
 "pub": "2026-12-14T20:45:00+00:00",
 "seen": "2026-12-15T02:03:06.785513+00:00",
+"day": "2026-12-14"
+},
+{
+"link": "https://www.zerohedge.com/political/merry-christmas-now-train-your-replacement-leaked-kroger-docs-expose-reverse-shadowing",
+"title": "Merry Christmas, Now Train Your Replacement: Leaked Kroger Docs Expose 'Reverse Shadowing' Plan",
+"desc": "Merry Christmas, Now Train Your Replacement: Leaked Kroger Docs Expose 'Reverse Shadowing' Plan Kroger employees at the grocer's regional accounting center in Nashville are spending the holidays teaching contractors to do their jobs, according to internal documents obtained by Mehek Cooke, The Daily Signal's senior national security and legal analyst, who says nearly 1,000 jobs are on the line and",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-15T04:20:00+00:00",
+"seen": "2026-12-15T06:02:18.012960+00:00",
 "day": "2026-12-14"
 },
 {
