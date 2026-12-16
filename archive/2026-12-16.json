@@ -1,0 +1,292 @@
+[
+{
+"link": "https://dailysceptic.org/2026/12/16/this-attempt-to-refute-reforms-anti-net-zero-policy-repeats-the-usual-green-lies/",
+"title": "This Attempt to Refute Reform’s Anti-Net Zero Policy Repeats the Usual Green Lies",
+"desc": "A well-funded Oxford-based outfit called Aurora Energy Research has produced a report that attempts to refute Reform's anti-Net Zero policy agenda. But it repeats the usual renewables lies, says Ben Pile. The post This Attempt to Refute Reform’s Anti-Net Zero Policy Repeats the Usual Green Lies appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-16T07:00:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
+"title": "Take a Sip Coaster Gently Reminds You to Hydrate",
+"desc": "One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-16T06:00:42+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
+"title": "Pull The Chain, Stop the Train? Not So Fast",
+"desc": "If you were on British Rail during the right era, you may remember the slogan “Pull the Chain, Stop the Train” as it pertained to the passenger alarm system. The …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-16T09:00:28+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+"title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+"desc": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-16T06:26:32+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+"title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+"desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-16T05:46:48+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+"title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+"desc": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-16T07:14:09+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+"title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+"desc": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-16T08:29:14+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+"title": "Insurance giant MetLife discloses breach of groups benefits portals",
+"desc": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-16T07:19:18+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+"title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+"desc": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-15T16:18:25+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
+"title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
+"desc": "President Donald Trump touted $625 billion in new G20 trade deals at the Miami summit, linking U.S. market access to tariffs, AI and Ukraine.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-16T09:00:23+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.globalresearch.ca/chinas-message-to-donald-what-do-you-want-from-us/5701954",
+"title": "China’s Message to Donald: What Do You Want from Us?",
+"desc": "[Among Global Research’s most popular articles in 2020. Translated from Chinese for Global Research; first published in January 2020] Enough is enough. Enough hypocrisy for this one world. What do you want from us, anyway? What Do You Really Want … The post China’s Message to Donald: What Do You Want from Us? appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-16T06:33:31+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.globalresearch.ca/how-billionaires-become-billionaires/5612125",
+"title": "How Billionaires Become Billionaires",
+"desc": "America has the greatest inequalities, highest mortality rate, most regressive taxes, and largest public subsidies for bankers and billionaires of any developed capitalist country. One of the most likely sources of billionaire wealth is through tax evasion in all of its guises and forms. The post How Billionaires Become Billionaires appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-16T06:38:41+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.globalresearch.ca/remembering-the-never-ending-war-during-the-time-we-should-never-forget/5729403",
+"title": "Remembering “The Never Ending War” During the Time “We Should Never Forget”",
+"desc": "[This episode from the Global Research News Hour was first published on GR in November 2020.] “As I talked to him, I could not but think of Joan of Arc. He is distinctly a mystic. Hewel was telling me that … The post Remembering “The Never Ending War” During the Time “We Should Never Forget” appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-16T06:37:09+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-15-mearsheimer-diesen-western-role-in-ukraines-destruction.html",
+"title": "Mearsheimer and Diesen Discuss Western Role in Ukraine’s Destruction and Prospects for a Frozen Conflict",
+"desc": "(NaturalNews) John Mearsheimer appeared on Glenn Diesen's podcast on Dec. 9, 2026, to discuss how Ukrainians will view their relationship with the West after the sh...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-15-pakistan-warning-to-west-cross-border-strikes-intensify.html",
+"title": "25 Militant Groups in Afghanistan: Pakistanâ€™s Dire Warning to the West as Cross-Border Strikes Intensify",
+"desc": "(NaturalNews) Pakistan's interior minister told a visiting senior U.S. official on Friday that 25 militant groups were operating in neighboring Afghanistan and warn...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-15-research-creatine-metabolic-support-impaired-folate-processing.html",
+"title": "New Research Explores Creatine as Metabolic Support for Impaired Folate Processing",
+"desc": "(NaturalNews) About half the population carries at least one variant in the MTHFR gene, according to published estimates. The MTHFR gene plays a role in folate meta...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-15-review-gentle-exercise-eases-pain-intense-workouts.html",
+"title": "Review of 2,700 Trials Finds Gentle Exercise Eases Pain More Than Intense Workouts",
+"desc": "(NaturalNews) A large review published in Pain Reports has found that gentle exercise reduced pain more than vigorous programs across multiple conditions, according...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-15-russia-rebukes-merzs-clinical-case-critique-of-putin.html",
+"title": "Russia rebukes Merz’s “clinical case” critique of Putinâ€™s G20 address",
+"desc": "(NaturalNews) Russian Foreign Ministry spokesperson Maria Zakharova labeled German Chancellor Friedrich Merzâ€™s criticism of Vladimir Putinâ€™s video-link G20 ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+"title": "Some RIPE Atlas location reports have been off the map for years",
+"desc": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-16T06:13:40+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+"title": "Security through obscurity is over: All software must now be open source",
+"desc": "Until we adopt radical transparency, the security beatings will continue",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-16T08:32:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/iran-forges-new-african-bloc-confront-western-interference",
+"title": "Iran Forges New African Bloc To Confront Western 'Interference'",
+"desc": "Iran Forges New African Bloc To Confront Western 'Interference' Via The Cradle Tehran announced a new partnership with Burkina Faso, Niger, and Mali – collectively known as the Alliance of Sahel States (AES) – after their first joint talks in Niamey on Monday. The partnership aims to deepen military and economic cooperation in opposition to western interference and unilateral sanctions. “Today in ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T04:20:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/morocco-finally-appoints-ambassador-israel-six-years-after-signing-abraham-accords",
+"title": "Morocco Finally Appoints Ambassador To Israel Six Years After Signing Abraham Accords",
+"desc": "Morocco Finally Appoints Ambassador To Israel Six Years After Signing Abraham Accords It was nearly six years ago that Morocco signed on to the US-backed Abraham Accords, becoming the third Arab and regional nation to normalize ties with Israel. But Morocco and Israel still drifted for over half-a-decade without appointing ambassadors , despite the historic agreement. Monday finally saw Morocco's ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T06:30:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/nepotism-lecture-backfires-french-mayor-who-scolded-kushner-hired-his-own-wife-chief",
+"title": "Nepotism Lecture Backfires: French Mayor Who Scolded Kushner Hired His Own Wife As Chief Of Staff",
+"desc": "Nepotism Lecture Backfires: French Mayor Who Scolded Kushner Hired His Own Wife As Chief Of Staff Authored by Etienne Fauchaire via The Epoch Times , Jean-Luc Moudenc, the Toulouse mayor who refused to meet with U.S. Ambassador Charles Kushner, is drawing criticism over his interactions with Chinese officials despite Beijing's repression of freedoms. A center-right independent who has led the sout",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T07:15:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/putin-lays-out-two-legal-demands-ukraine-prerequisites-peace",
+"title": "Putin Lays Out Two Legal Demands Of Ukraine As Prerequisites For Peace",
+"desc": "Putin Lays Out Two Legal Demands Of Ukraine As Prerequisites For Peace Authored by Andrew Korybko via Substack , The Ukrainian aspect of Putin's G20 address was intended to generate a discussion among the Western leaders there about creative diplomatic solutions to the conflict, which first require resolving the questions about Zelensky's legitimacy and that of his country's constitutional court. ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T05:45:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/political/loudly-confronted-intimidated-german-elementary-school-being-terrorized-its-pupils",
+"title": "\"Loudly Confronted, Intimidated\": This German Elementary School Is Being Terrorized By Its Pupils' Parents",
+"desc": "\"Loudly Confronted, Intimidated\": This German Elementary School Is Being Terrorized By Its Pupils' Parents Authored by Remix News Staff via Remix News , For over a year, the Carl-Benz Elementary School in Stuttgart's Hallschlag district has struggled with a group of roughly 30 parents whose actions have repeatedly disrupted the school on a daily basis , created fear among children and staff, and e",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T08:40:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/political/woke-producer-who-ruined-star-trek-finally-leaving-franchise",
+"title": "Woke Producer Who Ruined Star Trek Is Finally Leaving The Franchise",
+"desc": "Woke Producer Who Ruined Star Trek Is Finally Leaving The Franchise Science fiction is often presented with subtle commentary on the world of today, but it is not meant to be an exact reflection of the world of today. People who do not understand this distinction should never be allowed to write or produce science fiction media. If you're not creative enough to imagine a world without today's poli",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T05:00:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/science/no-innocent-explanation-500-peer-reviewed-papers-were-just-faked-numbers-posing-data",
+"title": "'No Innocent Explanation': 500 'Peer-Reviewed' Papers Were Just Fake Numbers Posing As Data",
+"desc": "'No Innocent Explanation': 500 'Peer-Reviewed' Papers Were Just Fake Numbers Posing As Data Hundreds of published, peer-reviewed studies contain \"data\" that no one ever measured. Instead, the numbers came straight out of the random number generators built into everyday research software, according to research-integrity startup Blacklight, which scanned the underlying data of more than a million pa",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T04:40:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/technology/bt-boss-shelves-starlink-broadband-she-admits-so-far-ahead-brussels-boxes-out-musk",
+"title": "BT Boss Shelves Starlink Broadband She Admits Is \"So Far Ahead\" As Brussels Tries To Box-Out Musk",
+"desc": "BT Boss Shelves Starlink Broadband She Admits Is \"So Far Ahead\" As Brussels Tries To Box-Out Musk EU telecom ministers agreed on Dec. 1 to split the bloc's 2 GHz mobile-satellite band into thirds: one for a government operator under European control, one for a new European entrant, and only one open to everyone else, Elon Musk's Starlink included. The catch is that no European satellite company ca",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T08:00:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+},
+{
+"link": "https://www.zerohedge.com/technology/satellite-images-expose-chinas-desert-drone-lab-home-monster-malan",
+"title": "Satellite Images Expose China's Desert Drone Lab, Home Of The 'Monster Of Malan'",
+"desc": "Satellite Images Expose China's Desert Drone Lab, Home Of The 'Monster Of Malan' China is expanding what amounts to a laboratory for drone warfare at a remote air base on the edge of the desert in China's Xinjiang region, where satellite images show an array of uncrewed aircraft, including a giant flying wing nicknamed the \"Monster of Malan,\" according to a Wall Street Journal analysis. A satellit",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-16T04:00:00+00:00",
+"seen": "2026-12-16T09:16:37.264706+00:00",
+"day": "2026-12-16"
+}
+]
