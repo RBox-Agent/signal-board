@@ -1,0 +1,242 @@
+[
+{
+"link": "https://dailysceptic.org/2026/12/17/christmas-for-the-3-8-million-working-poor/",
+"title": "Christmas for the 3.8 Million Working Poor",
+"desc": "For Britain's 3.8 million working people living in poverty – wages squeezed by mass immigration and ever-rising taxes – there's little to be merry about at Christmas, says Mary Gilleece. The post Christmas for the 3.8 Million Working Poor appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-17T09:00:00+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://dailysceptic.org/2026/12/17/the-wheels-are-coming-off-the-net-zero-bus-and-ed-miliband-is-being-chucked-under-it/",
+"title": "The Wheels Are Coming Off the Net Zero Bus – and Ed Miliband is Being Chucked Under It",
+"desc": "In an extraordinary week in the world of climate policy, major problems at Britain's renewables-heavy power grid have left the wheels coming off the Net Zero bus – and Ed Miliband being chucked under it, says Ben Pile. The post The Wheels Are Coming Off the Net Zero Bus – and Ed Miliband is Being Chucked Under It appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-17T07:00:00+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
+"title": "WiFi Detector Uses Vintage Analog Dial",
+"desc": "Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? Then you might like this project from [Evan Howard], [Jordan Chopski], …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-17T06:00:22+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
+"title": "A Bluetooth Bridge For Google Stadia Controllers",
+"desc": "Google is notorious for bailing on products which aren’t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-17T09:00:19+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://makisw.substack.com/p/alberta-premier-danielle-smith-rcmp?utm_source=post-email-title&publication_id=1385328&post_id=229603571&utm_campaign=email-post-title&isFreemail=true&r=6fupxd&triedRedirect=true&utm_medium=email",
+"title": "Alberta Premier Danielle Smith RCMP Arrest Watch",
+"desc": "… The post Alberta Premier Danielle Smith RCMP Arrest Watch appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-17T07:45:12+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+"title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+"desc": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-17T07:14:15+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+"title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+"desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-17T08:01:26+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+"title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+"desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-17T05:16:22+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.foxnews.com/us/dhs-urges-georgia-officials-honor-ice-detainer-illegal-immigrant-accused-nursing-home-arson",
+"title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
+"desc": "The Department of Homeland Security is urging Georgia officials to honor an ICE detainer for Mario Escobado-Gonzalez, who is accused of setting a nursing home on fire.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-17T05:11:34+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown",
+"title": "FBI targets violent repeat offenders in NYC subway system with new federal crackdown",
+"desc": "FBI Director Kash Patel says \"Operation Safe Passage\" will send federal prosecutors into the New York City subway system to crush violent crime.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-17T07:53:33+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+"title": "Japanâ€™s new $50 Billion long range missile deal puts North Korea, China, and Russia on high alert",
+"desc": "(NaturalNews) In a dramatic break from its post-war pacifist constitution, Japan is finalizing a $50 billion long-range weapons buildup that has already drawn nucle...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-16-president-trump-rejects-global-ai-regulatory-framework.html",
+"title": "Trump Rejects Global AI Regulatory Framework at G20 Summit in Miami as Leaders Warn of Imminent Risk",
+"desc": "(NaturalNews) President Donald Trump told world leaders on Tuesday, Dec. 15, that the U.S. would not accept any broad international regulatory regime over artificia...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-16-survey-average-men-testosterone-higher-2021-2023.html",
+"title": "Federal Survey Data Show U.S. Men’s Average Testosterone Higher in 2021-2023 Than a Decade Prior",
+"desc": "(NaturalNews) Average testosterone among U.S. men was approximately 33 nanograms per deciliter (ng/dL) higher in 2021â€“2023 compared to the combined 2011â€“2016 av...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-16-ten-natural-healing-ingredients-for-your-bathwater.html",
+"title": "Ten Natural Ingredients Documented for Bath Use Spanning Skin Care, Muscle Relief, and Detoxification",
+"desc": "(NaturalNews) The practice of adding botanicals and minerals to bathwater has been documented in ancient cultures that used bathing for both physical and spiritual ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-16-work-related-stress-poor-sleep-older-workers.html",
+"title": "Work-Related Stress Identified as Key Predictor of Poor Sleep Quality in Older Workers, University of Edinburgh Study Finds",
+"desc": "(NaturalNews) A University of Edinburgh study found that work-related stress is one of the strongest predictors of poor sleep quality in adults over 50, even when p...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/just-trump-vetoes-epstein-files-transparency-act-ii/",
+"title": "JUST IN: Trump Vetoes Epstein Files Transparency Act II – Nancy Mace Vows Veto Override, Says “We Are Not the Party of Rapists” (VIDEO)",
+"desc": "President Trump vetoed the Epstein Files Transparency Act II shortly before midnight on Wednesday. Some lawmakers are already vowing to override Trump's veto. The post JUST IN: Trump Vetoes Epstein Files Transparency Act II – Nancy Mace Vows Veto Override, Says “We Are Not the Party of Rapists” (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T05:30:18+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+"title": "Redis recovering after attackers creamed creds, boosted backups",
+"desc": "Database outfit confident this didn’t escalate to a supply chain attack",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-17T03:56:04+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/neocons-are-panicking-and-lavrov-just-hinted-reason",
+"title": "The Neocons Are Panicking, And Lavrov Just Hinted At The Reason",
+"desc": "The Neocons Are Panicking, And Lavrov Just Hinted At The Reason Authored by Andrew Korybko via Substack , He confirmed Russia's belief in the US' sincerity in ending the Ukrainian Conflict through a negotiated settlement as well as its belief that some progress has already been achieved on reforming the post-war security architecture. Russian Foreign Minister Sergey Lavrov's Q&A session on the sid",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T05:00:00+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/unprecedented-provocation-von-der-leyen-now-paid-eur44000-month-after-big-raise",
+"title": "'An Unprecedented Provocation': Von Der Leyen Is Now Paid €44,000 A Month After Big Raise",
+"desc": "'An Unprecedented Provocation': Von Der Leyen Is Now Paid €44,000 A Month After Big Raise Authored by Remix News Staff via Remix News , European Commission President Ursula von der Leyen's basic monthly salary is climbing to €37,331 after a 4.1 percent automatic adjustment for European Union staff, with allowances pushing her total package past €44,000. While the raise is automatic and applies to ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T07:00:00+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/well-be-reined-spies-behind-legoland-feared-leak-it-just-happened",
+"title": "\"We'll Be Reined In\": Spies Behind 'Legoland' Feared A Leak. It Just Happened...",
+"desc": "\"We'll Be Reined In\": Spies Behind 'Legoland' Feared A Leak. It Just Happened... Intelligence agencies from several northern European countries have spent about two years running a secret network that hacks and sabotages the infrastructure Russia uses to fight in Ukraine , Dutch daily de Volkskrant reported Tuesday, after the Dutch defense ministry went to court to keep parts of the story out of p",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T07:45:00+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/medical/swiss-hospitals-answer-crack-addiction-more-cocaine",
+"title": "Swiss Hospital's Answer To Crack Addiction: More Cocaine",
+"desc": "Swiss Hospital's Answer To Crack Addiction: More Cocaine Geneva's public hospitals will start prescribing pharmaceutical cocaine, inhaled from a specially fitted e-cigarette, to people with severe crack addiction early next year , in what Swiss officials bill as the first program of its kind in the world. Geneva's government says it is a pilot project for addicts that conventional treatment has fa",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T06:00:00+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/political/finland-now-lets-state-read-your-messages-without-suspecting-you-anything",
+"title": "Finland Now Lets The State Read Your Messages Without Suspecting You Of Anything",
+"desc": "Finland Now Lets The State Read Your Messages Without Suspecting You Of Anything Authored by Ken Macon via Reclaim The Net , Finland changes its constitution to permit home bugging and private message interception. Finland's parliament has voted to let the state bug homes and intercept private messages without suspecting anyone of a crime. A total of 172 MPs voted in favor, while 21 opposed the bi",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T08:30:00+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/political/they-have-epstein-yips-trump-vetoes-epstein-files-act-ii-minutes-midnight",
+"title": "\"They Have The Epstein Yips\": Trump Vetoes Epstein Files Act II Minutes Before Midnight",
+"desc": "\"They Have The Epstein Yips\": Trump Vetoes Epstein Files Act II Minutes Before Midnight President Trump vetoed the Epstein Files Transparency Act II late Wednesday, minutes before it would have become law without his signature, rejecting a bill that passed the House 419-4 and cleared the Senate without a single objection . The House clerk read the veto message on the floor shortly before midnight.",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T05:32:13+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/political/will-americas-record-low-crime-rate-be-ruined-democrats-2027",
+"title": "Will America's Record Low Crime Rate Be Ruined By Democrats In 2027?",
+"desc": "Will America's Record Low Crime Rate Be Ruined By Democrats In 2027? From the end of 2020 to 2023, the US experienced a sharp increase in national crime rates. Homicides, for example, shot up by 30% from 2020 to 2022. The triggers for this event are hotly debated, but three major factors are the most likely culprits: The BLM and far-left riots, leading to widespread rioting, looting and even murde",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T04:30:00+00:00",
+"seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+}
+]
