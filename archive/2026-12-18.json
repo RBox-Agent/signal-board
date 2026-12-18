@@ -1,0 +1,222 @@
+[
+{
+"link": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
+"title": "Tearing Down Defunct Mining Hardware",
+"desc": "Rowan Energy was a startup with an oddball pitch—it would measure the solar output of individual houses, and reward the owners with cryptocurrency in turn. The company is now defunct, …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-18T06:00:14+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/",
+"title": "Fresh Baked Apple Pi Brings Back Hackintosh",
+"desc": "Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of “Hackintosh” enthusiasts trying to run Curputino’s operating system on PC hardware. That’s …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-18T09:00:01+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+"title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+"desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T06:04:58+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+"title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+"desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T05:21:43+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+"title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+"desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T05:18:19+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+"title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+"desc": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T06:00:54+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+"title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+"desc": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T05:21:26+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thenewamerican.com/us/politics/foreign-policy/biden-dhs-didnt-vet-afghan-refugees-imported-after-military-withdrawal/",
+"title": "Biden DHS Didn’t Vet Afghan Refugees Imported After Military Withdrawal",
+"desc": "The inspector general of the Department of Homeland Security (DHS) has confirmed a five-year-old report that President Joe Biden ordered the importation of unvetted Afghans into the United States ... The post Biden DHS Didn’t Vet Afghan Refugees Imported After Military Withdrawal appeared first on The New American .",
+"src": "The New American",
+"grp": "fringe",
+"pub": "2026-12-17T22:20:26+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thenewamerican.com/us/politics/why-did-trump-fight-a-bill-he-was-sure-to-lose/",
+"title": "Why Did Trump Fight So Hard to Kill a Bill That Couldn’t Fail?",
+"desc": "There is no shortage of theories as to why Trump, a man obsessed with his legacy, would sacrifice it to sink a bill that couldn’t fail to pass. ... The post Why Did Trump Fight So Hard to Kill a Bill That Couldn’t Fail? appeared first on The New American .",
+"src": "The New American",
+"grp": "fringe",
+"pub": "2026-12-17T23:57:02+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thenewamerican.com/us/report-big-banks-debanked-customers-for-political-and-religious-views-even-debanked-trump/",
+"title": "Report: Big Banks Debanked Customers for Political and Religious Views, Even Debanked Trump",
+"desc": "A report accuses major banks and financial institutions of “debanking” customers because of their political and religious beliefs. ... The post Report: Big Banks Debanked Customers for Political and Religious Views, Even Debanked Trump appeared first on The New American .",
+"src": "The New American",
+"grp": "fringe",
+"pub": "2026-12-18T00:02:59+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thenewamerican.com/world-news/europe/meet-the-new-european-central-bank-president-hes-worse-than-the-old-one/",
+"title": "Meet the New European Central Bank President. He’s Worse Than the Old One.",
+"desc": "On December 16, European leaders appointed Pablo Hernández de Cos as the next president of the European Central Bank. ... The post Meet the New European Central Bank President. He’s Worse Than the Old One. appeared first on The New American .",
+"src": "The New American",
+"grp": "fringe",
+"pub": "2026-12-17T22:30:42+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+"title": "1Password links November security breach to fake job interview",
+"desc": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-18T08:13:51+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+"title": "Three critical VMware vulns allow attackers to execute code on the host",
+"desc": "One’s a VM escape made possibly by a virtual SVGA device",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-18T06:11:16+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/ai/ai-and-apocalyptic-threat-dumb-people-digital-power",
+"title": "Forget Terminators: The Real AI Singularity Makes Dumb People Dangerous",
+"desc": "Forget Terminators: The Real AI Singularity Makes Dumb People Dangerous Authored by Brandon Smith via Alt-Market.us AI And The Apocalyptic Threat Of Dumb People With Digital Power When tech futurists and globalist institutions pontificate about the rise of the \"4th Industrial Revolution\" and the \"Great Reset\", the media focus tends to wander to the concept of AI \"singularity\" and the replacement o",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T04:30:00+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/crypto/stablecoin-payments-soar-45-banks-scramble-copy-cryptos-best-idea-hsbcs-2027-outlook",
+"title": "Stablecoin Payments Soar 45% As Banks Scramble To Copy Crypto's Best Idea: HSBC's 2027 Outlook",
+"desc": "Stablecoin Payments Soar 45% As Banks Scramble To Copy Crypto's Best Idea: HSBC's 2027 Outlook Crypto prices had a miserable 2026. Crypto's most useful invention had a terrific one. While bitcoin was losing 63% from its peak , people and companies used stablecoins to make an estimated $482 billion of real-economy payments in the first nine months of the year, up 45% . They did it with little chang",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T01:00:00+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/energy/death-coal-has-been-greatly-exaggerated-demand-hits-new-record-high",
+"title": "Death Of Coal Has Been Greatly Exaggerated As Demand Hits New Record High",
+"desc": "Death Of Coal Has Been Greatly Exaggerated As Demand Hits New Record High The International Energy Agency's latest Coal 2026 report, published earlier today, shows that the death of coal has been greatly exaggerated and that the energy shock sparked by \"Operation Epic Fury\" earlier this year has forced governments worldwide to prioritize energy security and fire up mothballed coal-fired power plan",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T07:45:00+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/eisenkot-welcomes-israeli-settlement-expanse-plans-west-bank",
+"title": "Eisenkot Welcomes Israeli Settlement Expansion Plans In West Bank",
+"desc": "Eisenkot Welcomes Israeli Settlement Expansion Plans In West Bank It should come as no surprise that the new Israeli government is likely to be same as the old . Israel's new Prime Minister Gadi Eisenkot is signaling continuity with Benamin Netanyahu on the issue of settlement expansion, having welcomed plans to build thousands of new homes on Israeli settlements in the West Bank . Despite US and ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T05:00:00+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/uk-poland-tried-undermine-talks-russia-accusing-it-cyberattacks",
+"title": "The UK & Poland Tried To Undermine Talks With Russia By Accusing It Of Cyberattacks",
+"desc": "The UK & Poland Tried To Undermine Talks With Russia By Accusing It Of Cyberattacks Authored by Andrew Korybko via Substack , The most that they might succeed in doing is legitimizing their refusal to compromise with Russia on military-strategic issues in the minds of their counterparts who'll then work around them. The UK and Poland accused Russia of cyberattacks over the summer and last December",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T05:40:00+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/markets/boj-raises-rates-highest-31-years-it-delivers-most-hikes-year-1989-and-yen-barely-moves",
+"title": "BOJ Raises Rates To Highest In 31 Years, As It Delivers Most Hikes In A Year Since 1989... And Yen Barely Moves",
+"desc": "BOJ Raises Rates To Highest In 31 Years, As It Delivers Most Hikes In A Year Since 1989... And Yen Barely Moves After a hike by the Fed last week, a surprise hold by the BoE today, and an expected hike by the ECB also today, moments ago the Bank of Japan did not disappoint and made it three out of four for the December rate hike tally. As almost everyone expected, the BOJ raised its policy rate by",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T04:50:58+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/military/human-shields-amnesy-says-pentagon-put-civilian-lives-risk-moving-troops-hotels-during",
+"title": "Human Shields? Amnesty Says Pentagon 'Put Civilian Lives At Risk' By Moving Troops To Hotels During Iran War",
+"desc": "Human Shields? Amnesty Says Pentagon 'Put Civilian Lives At Risk' By Moving Troops To Hotels During Iran War Amnesty International has issued a new report alleging that the Pentagon put civilian lives at risk in US-allied Middle East countries by moving US personnel to hotels in densly populated areas during the opening weeks of Operation Epic Fury and amid Iran's significant retaliation. As bases",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T06:20:00+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/political/did-netflix-just-wokify-cs-lewis-christian-narnia-series",
+"title": "Did Netflix Just Wokify C.S. Lewis' Christian \"Narnia\" Series?",
+"desc": "Did Netflix Just Wokify C.S. Lewis' Christian \"Narnia\" Series? They never learn. After an endless string of woke failures in the television streaming sphere and losing out on the acquisition of Warner Bros., Netflix has been desperate for a significant win. Their solution is to try what they have already tried a thousand times over the past decade: Co-opt a beloved classic franchise and gay it up.",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T04:00:00+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/political/spains-vox-calls-remigrating-foreigners-welfare-even-those-legal-residence",
+"title": "Spain's Vox Calls For Remigrating Foreigners On Welfare, Even Those With Legal Residence",
+"desc": "Spain's Vox Calls For Remigrating Foreigners On Welfare, Even Those With Legal Residence Authored by Remix News Staff via Remix News , The Spanish Vox party's economic spokesperson, José María Figaredo, stated in an Antena 3 interview that the party's remigration plan includes foreigners who \"systematically live off public benefits.\" The comment potentially pushes the number of affected migrants i",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T07:00:00+00:00",
+"seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+}
+]
