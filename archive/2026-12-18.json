@@ -1,5 +1,45 @@
 [
 {
+"link": "https://activistpost.com/if-we-dont-change-the-incentives-ai-will-race-ahead-in-the-worst-ways/",
+"title": "If We Don’t Change the Incentives, AI Will Race Ahead In the Worst Ways",
+"desc": "This structural change is in the human realm, not the digital realm, and it requires reconstructing a moral foundation lost to our worship of self-interest and greed. Let’s start with an account of AI’s real-world uses from a longtime reader: “Relating to your posts about AI devouring immense quantities of […] The post If We Don’t Change the Incentives, AI Will Race Ahead In the Worst Ways appeare",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-18T11:02:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://dailysceptic.org/2026/12/18/cop31-didnt-work-so-now-lets-do-climate-clubs/",
+"title": "COP31 Didn’t Work, So Now Let’s Do Climate Clubs",
+"desc": "With the collapse of COP31, 'coalitions of the willing' have become the hot new proposal to keep the climate show on the road. Tilak Doshi looks at one Cambridge scheme to explain why all such efforts are doomed. The post COP31 Didn’t Work, So Now Let’s Do Climate Clubs appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-18T09:00:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://dailysceptic.org/2026/12/18/the-russian-sanctions-disaster-that-is-destroying-europe-the-sceptic-ep-109/",
+"title": "The Russian Sanctions Disaster That is Destroying Europe | The Sceptic Ep.109",
+"desc": "In Episode 109 of the Sceptic: Dr Tilak Doshi on how sanctions have failed to cripple Russia and why Net Zero and the stand-off with Moscow are pushing Britain and Europe towards economic ruin. The post The Russian Sanctions Disaster That is Destroying Europe | The Sceptic Ep.109 appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-18T11:12:56+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://fullfact.org/crime/video-shows-police-arrest-violent-disorder-not-social-media-post/",
+"title": "Video shows police arresting woman for violent disorder, not post about PM",
+"desc": "A miscaptioned video claims to show police officers raiding a house over a social media post about the Prime Minister, but it is actually old footage of an arrest for violent disorder.",
+"src": "Full Fact",
+"grp": "fact",
+"pub": "2026-12-18T12:33:04+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
 "link": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
 "title": "Tearing Down Defunct Mining Hardware",
 "desc": "Rowan Energy was a startup with an oddball pitch—it would measure the solar output of individual houses, and reward the owners with cryptocurrency in turn. The company is now defunct, …read more",
@@ -20,6 +60,26 @@
 "day": "2026-12-18"
 },
 {
+"link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+"title": "Line Follower Uses Reinforcement Learning",
+"desc": "Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-18T12:00:28+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://leadstories.com/hoax-alert/2026/12/fact-check-germany-cash-withdrawal-limit-christmas-borsen-zeitung.html",
+"title": "Fact Check: NO Börsen-Zeitung Report About German Banks Restricting Cash Withdrawals Starting December 20 -- Impostor Website",
+"desc": "Did German financial newspaper Börsen-Zeitung publish a story or video about a possible €200 cash withdrawal limit at several German banks during the Christmas period? No, that's not true: The story appeared on a fake website that imitated the branding...",
+"src": "Lead Stories",
+"grp": "fact",
+"pub": "2026-12-18T09:55:06+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
 "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
 "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
 "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
@@ -27,6 +87,36 @@
 "grp": "cyber",
 "pub": "2026-12-18T06:04:58+00:00",
 "seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+"title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+"desc": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T11:13:35+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+"title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+"desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T08:56:08+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+"title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+"desc": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T12:02:23+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
 "day": "2026-12-18"
 },
 {
@@ -60,6 +150,16 @@
 "day": "2026-12-18"
 },
 {
+"link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+"title": "How to Prove Your AI Guardrails Stop Real Attacks",
+"desc": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T11:25:19+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
 "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
 "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
 "desc": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
@@ -67,6 +167,16 @@
 "grp": "cyber",
 "pub": "2026-12-18T05:21:26+00:00",
 "seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+"title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+"desc": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-18T11:37:38+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
 "day": "2026-12-18"
 },
 {
@@ -120,6 +230,176 @@
 "day": "2026-12-18"
 },
 {
+"link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+"title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+"desc": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-18T11:24:48+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+"title": "Deloitte data breach exposed info of nearly 390,000 employees",
+"desc": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-18T10:20:40+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+"title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+"desc": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-18T09:16:32+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.foxnews.com/opinion/small-towns-dont-need-rescuing-need-washington-leave-them-alone",
+"title": "Small towns don’t need rescuing. They need Washington to leave them alone",
+"desc": "A new USDA report finds fewer rural Americans working than 25 years ago, as mill closures in Louisiana and Arkansas deepen the crisis in small towns.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-18T10:00:43+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
+"title": "Republicans erupt after farm bill leaves out ban on Chinese farmland purchases",
+"desc": "The new farm bill omits a federal China farmland ban, but Sen. John Thune says it gives the Trump administration regulatory teeth through CFIUS oversight.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-18T10:00:07+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas",
+"title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
+"desc": "Amazon is expanding its drone delivery service across the country, allowing more shoppers to have last-minute gifts and everyday essentials delivered within minutes.",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-18T10:33:40+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-17-bitcoin-holders-move-30b-from-quantum-vulnerable-addresses.html",
+"title": "Bitcoin Holders Move $30B From Quantum-Vulnerable Addresses After NSA Warning",
+"desc": "(NaturalNews) Bitcoin holders moved more than $30 billion in BTC out of addresses with exposed public keys between Dec. 3 and Dec. 10, 2026, according to blockchain...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-17-earlier-bedtime-linked-greater-weight-reduction-prediabetics.html",
+"title": "Earlier Bedtime Linked to Greater Weight Loss in Adults With Prediabetes, Study Finds",
+"desc": "(NaturalNews) Falling asleep earlier was associated with greater weight loss in adults diagnosed with prediabetes, according to an analysis of data from a randomize...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-17-first-year-gut-microbiome-window-child-cognitive-future.html",
+"title": "The first-year gut microbiome: A window into a child’s cognitive future",
+"desc": "(NaturalNews) Washington University study of 187 children links 4-month-old gut bacteria to language skills at age 3. Babies whose gut microbes had fewer gen...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-17-massachusetts-bill-age-verification-social-media-users.html",
+"title": "Massachusetts Governor to Sign Bill Requiring Age Verification for Social Media Users",
+"desc": "(NaturalNews) Massachusetts Governor Maura Healey announced Monday, Dec. 15, that she will sign Senate Bill 3315 into law this week. The legislation requires every ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-17-peak-quantum-develops-superconducting-chips-error-protection.html",
+"title": "German Startup Peak Quantum Develops Superconducting Chips With Built-In Error Protection for Quantum Computing",
+"desc": "(NaturalNews) Peak Quantum, a spin-off of the Technical University of Munich (TUM) and the Walther-MeiÃŸner-Institute, is developing superconducting quantum process...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.snopes.com/fact-check/trump-g20-leader-reviews/",
+"title": "Was Trump 'furious' after G20 leaders left his Miami resort 1-star reviews on Tripadvisor? Here's the truth",
+"desc": "The rumor spread after the president faced criticism for hosting the summit at a venue he owns.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-18T12:00:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.survivopedia.com/15-questions-about-the-emp-vault-every-prepper-should-know-the-answers-to/",
+"title": "15 Questions About The EMP Vault Every Prepper Should Know The Answers To",
+"desc": "In preparedness there is no such thing as a dumb question. Some people here have been at it twenty years and others started this week. Every one of us began somewhere. We have had a lot of honest questions about the EMP Vault lately. Some wanted technical detail and some came from people who had […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-18T11:41:42+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.survivopedia.com/the-relative-who-laughed-at-your-prepping-is-at-the-door/",
+"title": "The Relative Who Laughed At Your Prepping Is At The Door",
+"desc": "You remember what he said at Thanksgiving three years ago. He looked at the shelves in your basement, laughed at how much food you had stored, and asked whether you were expecting the end of the world. You kept preparing, and he kept believing there was nothing to prepare for. Now the grocery shelves are […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-18T11:45:29+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/cause-nearly-500-mph-learjet-crash-released-ntsb/",
+"title": "Cause of Nearly 500 MPH Learjet Crash Released as NTSB Reveals Pilots Received Multiple Warnings Before the End – Official Prelim Report",
+"desc": "A Learjet that crashed last month in Florida, killing all nine people aboard, flew into bad weather despite being warned of what was coming, according to a preliminary report from the national Transportation Safety Board. The post Cause of Nearly 500 MPH Learjet Crash Released as NTSB Reveals Pilots Received Multiple Warnings Before the End – Official Prelim Report appeared first on The Gateway Pu",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-18T13:00:07+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+"title": "Blue Badge holders' personal details exposed in parking supplier breach",
+"desc": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-18T09:30:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+"title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+"desc": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-18T11:45:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
 "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
 "title": "Three critical VMware vulns allow attackers to execute code on the host",
 "desc": "One’s a VM escape made possibly by a virtual SVGA device",
@@ -137,6 +417,16 @@
 "grp": "fringe",
 "pub": "2026-12-18T04:30:00+00:00",
 "seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/ai/palantir-ceo-alex-karp-reveals-theres-one-ai-risk-so-alarming-ceos-compare-it-venereal-disease",
+"title": "Palantir CEO Alex Karp Reveals There's One AI Risk So Alarming That CEOs Compare It To A \"Venereal Disease\"",
+"desc": "Palantir CEO Alex Karp Reveals There's One AI Risk So Alarming That CEOs Compare It To A \"Venereal Disease\" Corporate America's AI spending spree may come with a nasty side effect that few executives bargained for. Palantir CEO Alex Karp served up a characteristically colorful assessment of the growing frustration among corporate executives during an interview with Citi's Leon Kalvaria, warning th",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T10:45:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
 "day": "2026-12-18"
 },
 {
@@ -170,6 +460,16 @@
 "day": "2026-12-18"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/germanys-1st-afd-state-premier-announces-remigration-office",
+"title": "Left Has \"No Argument Other Than Invoking Nazism,\" AfD Says After \"1933\" Heckle At First AfD Premier",
+"desc": "Left Has \"No Argument Other Than Invoking Nazism,\" AfD Says After \"1933\" Heckle At First AfD Premier Authored by Etienne Fauchaire via The Epoch Times , Ulrich Siegmund - the first Alternative for Germany (AfD) politician to lead a German state - announced plans on Dec. 15 to create a \"remigration\" office in Saxony-Anhalt . Ulrich Siegmund, top candidate for the Alternative for Germany Party, leav",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T08:30:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/uk-poland-tried-undermine-talks-russia-accusing-it-cyberattacks",
 "title": "The UK & Poland Tried To Undermine Talks With Russia By Accusing It Of Cyberattacks",
 "desc": "The UK & Poland Tried To Undermine Talks With Russia By Accusing It Of Cyberattacks Authored by Andrew Korybko via Substack , The most that they might succeed in doing is legitimizing their refusal to compromise with Russia on military-strategic issues in the minds of their counterparts who'll then work around them. The UK and Poland accused Russia of cyberattacks over the summer and last December",
@@ -177,6 +477,16 @@
 "grp": "fringe",
 "pub": "2026-12-18T05:40:00+00:00",
 "seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/ukraine-hammers-kerch-bridge-crimea-again-five-or-six-strikes",
+"title": "Ukraine Hammers Kerch Bridge In Crimea Again With 'Five Or Six Strikes'",
+"desc": "Ukraine Hammers Kerch Bridge In Crimea Again With 'Five Or Six Strikes' Ukrainian forces have attacked the strategic Kerch Bridge linking Russia to Crimea yet again , with The Associated Press confirming based on Russian official statements that all rail traffic across has been suspeneded for hours . Sergey Aksyonov, Russian governor of Crimea, announced Friday, \"The enemy once again attacked the ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T12:45:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
 "day": "2026-12-18"
 },
 {
@@ -200,6 +510,16 @@
 "day": "2026-12-18"
 },
 {
+"link": "https://www.zerohedge.com/political/britain-abandons-carbon-capture-boondoggle-redirects-26-billion-low-income-housing",
+"title": "Britain Abandons Carbon Capture Boondoggle, Redirects $26 Billion To Low-Income Housing",
+"desc": "Britain Abandons Carbon Capture Boondoggle, Redirects $26 Billion To Low-Income Housing Authored by Julianne Geiger via OilPrice.com , Britain is pulling £20 billion ($26 billion) in planned funding from carbon capture projects and redirecting it to public housing, reversing a major part of its energy policy just two years after committing billions to make the country a global leader in the techno",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T12:30:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
 "link": "https://www.zerohedge.com/political/did-netflix-just-wokify-cs-lewis-christian-narnia-series",
 "title": "Did Netflix Just Wokify C.S. Lewis' Christian \"Narnia\" Series?",
 "desc": "Did Netflix Just Wokify C.S. Lewis' Christian \"Narnia\" Series? They never learn. After an endless string of woke failures in the television streaming sphere and losing out on the acquisition of Warner Bros., Netflix has been desperate for a significant win. Their solution is to try what they have already tried a thousand times over the past decade: Co-opt a beloved classic franchise and gay it up.",
@@ -207,6 +527,46 @@
 "grp": "fringe",
 "pub": "2026-12-18T04:00:00+00:00",
 "seen": "2026-12-18T09:06:25.703664+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/political/illegal-alien-wedged-chimney-claims-big-brown-animal-chased-him-it-was-cat",
+"title": "Illegal Alien Wedged In Chimney Claims \"Big, Brown Animal\" Chased Him... It Was A Cat",
+"desc": "Illegal Alien Wedged In Chimney Claims \"Big, Brown Animal\" Chased Him... It Was A Cat Authored by Steve Watson via Modernity , A Mexican national who entered illegally in 2016 and was released under the Obama Administration got wedged halfway down a family's chimney in Santa Clara County in the early hours of December 8. Deputies and firefighters had to haul him out with ropes after he climbed ont",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T11:55:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/political/mamdani-hands-big-labor-union-major-win-over-amazon-setting-stage-2028-general-strike",
+"title": "Mamdani Hands Big Labor Union Major Win Over Amazon, But Is This Setting The Stage For 2028 General Strike",
+"desc": "Mamdani Hands Big Labor Union Major Win Over Amazon, But Is This Setting The Stage For 2028 General Strike Socialist New York City Mayor Zohran Mamdani's crusade against capitalism scored a major victory Thursday evening after the City Council approved the Delivery Protection Act by a 41-8 vote . The legislation could jeopardize thousands of jobs in Amazon's last-mile delivery network and drive up",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T12:15:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/political/only-sex-lesson-never-happened-woke-school-slaps-sex-warning-virgin-birth",
+"title": "The Only Sex In This Lesson Never Happened... Woke School Slaps Sex Warning On Virgin Birth",
+"desc": "The Only Sex In This Lesson Never Happened... Woke School Slaps Sex Warning On Virgin Birth A free, government-funded online lesson teaching 12- and 13-year-olds about the birth of Jesus opened with an on-screen alert warning of the \"depiction or discussion of sexual content\" and telling viewers that \"adult supervision is required.\" Conservative MP Sir Alec Shelbrooke called the warning \"deranged,",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T09:15:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
+"day": "2026-12-18"
+},
+{
+"link": "https://www.zerohedge.com/political/police-force-now-tells-officers-using-their-authority-can-be-triggering",
+"title": "This Police Force Now Tells Officers Using Their Authority Can Be \"Triggering\"",
+"desc": "This Police Force Now Tells Officers Using Their Authority Can Be \"Triggering\" Authored by Steve Watson via Modernity , Two-Tier Britain: Cops Told Their Own Authority Is \"Triggering\" To Minorities British police have been instructed that raising their voices or exercising authority when dealing with minority communities can be \"triggering.\" The guidance, reported by The Telegraph, urges officers ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T10:00:00+00:00",
+"seen": "2026-12-18T13:16:24.524448+00:00",
 "day": "2026-12-18"
 },
 {
