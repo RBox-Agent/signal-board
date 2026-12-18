@@ -40,6 +40,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://activistpost.com/how-to-build-your-own-battery-bank-a-diy-goal-zero-jackery-style-power-station-for-a-fraction-of-the-cost/",
+"title": "How to Build Your Own Battery Bank: A DIY Goal Zero / Jackery-Style Power Station for a Fraction of the Cost",
+"desc": "1,280Wh LiFePO4 rated storage 1,000W Pure sine wave inverter Solar + AC Charging inputs $700–$900 Core components (estimate) One of the problems I have with a lot of the portable power stations being marketed to preppers is what happens when something breaks. A Jackery or Goal Zero unit is pretty […] The post How to Build Your Own Battery Bank: A DIY Goal Zero / Jackery-Style Power Station for a F",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-17T23:00:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://activistpost.com/toxic-legacy-how-glyphosate-may-harm-your-health/",
 "title": "‘Toxic Legacy’ — How Glyphosate May Harm Your Health",
 "desc": "Story at-a-glance Glyphosate is a very efficient metal chelator. This, in turn, may disrupt your gut microbes by making minerals unavailable to them. Your gut microbes need those minerals, as their enzymes depend on them for proper functioning Stepanie Seneff, Ph.D., and coauthor Anthony Samsel reported a strong correlation between […] The post ‘Toxic Legacy’ — How Glyphosate May Harm Your Health ",
@@ -130,6 +140,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://dailysceptic.org/2026/12/18/news-round-up-2100/",
+"title": "News Round-Up",
+"desc": "A summary of the most interesting stories in the past 24 hours that challenge the prevailing orthodoxy about the 'climate emergency', public health 'crises' and the supposed moral defects of Western civilisation. The post News Round-Up appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-18T01:08:57+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://fullfact.org/europe/video-madrid-camp-clearance-ai-not-post-election/",
 "title": "AI video of Madrid protest camp clearance wrongly linked to Spain’s election result",
 "desc": "A clip with claims it showed a migrant camp being cleared after Spain’s election is an AI video of a housing protest camp clearance that happened weeks before the vote.",
@@ -167,6 +187,26 @@
 "grp": "cyber",
 "pub": "2026-12-17T09:00:19+00:00",
 "seen": "2026-12-17T09:07:47.568576+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
+"title": "A Versatile Keyboard Firmware Written In Rust",
+"desc": "A keyboard isn’t too hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-18T00:00:32+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
+"title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
+"desc": "Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we’ve been watching with great interest the projects it enables. This …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-17T21:00:32+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -230,6 +270,26 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-5-year-old-boy-destroying-100000-dollar-lego-taj-mahal-masterpiece-it-is-ai-generated.html",
+"title": "Fact Check: FAKE Video Shows 5-Year-Old Boy Destroying $100,000 LEGO Taj Mahal Masterpiece -- It Is AI-Generated",
+"desc": "Does a real video show a young boy destroying a LEGO Taj Mahal model worth $100,000? No, that's not true: The fake clip appeared on TikTok in June 2026 with an AI disclaimer. However, some of the B-roll footage is...",
+"src": "Lead Stories",
+"grp": "fact",
+"pub": "2026-12-17T22:35:04+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-elon-musk-threatening-macron-over-disrespectful-attitude-toward-trump-and-demanding-apology.html",
+"title": "Fact Check: FAKE Video Shows Elon Musk Threatening Macron Over 'Disrespectful Attitude' Toward Trump and Demanding Apology",
+"desc": "Does a real video show Elon Musk threatening French President Emmanuel Macron over a \"disrespectful attitude\" toward President Donald Trump and demanding an apology? No, that's not true: Lead Stories found no reports from established news outlets confirming that Musk...",
+"src": "Lead Stories",
+"grp": "fact",
+"pub": "2026-12-17T22:55:14+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://leadstories.com/hoax-alert/2026/12/fact-check-michelle-obama-was-not-ordered-to-repay-grant-for-maintaining-white-house-vegetable-garden.html",
 "title": "Fact Check: Michelle Obama Was NOT 'Ordered To Repay' $1.2 Million Grant For White House Vegetable Garden -- It Is Satire",
 "desc": "Was former first lady Michelle Obama \"ordered to repay\" a $1.2 million grant for maintaining the White House vegetable garden? No, that's not true: That was a made-up story. It originated from a network of pages with satire disclaimers....",
@@ -237,6 +297,16 @@
 "grp": "fact",
 "pub": "2026-12-17T18:39:11+00:00",
 "seen": "2026-12-17T20:56:42.562883+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://leadstories.com/hoax-alert/2026/12/fact-check-no-evidence-over-6-million-avengers-doomsday-tickets-refunded-in-last-24-hours-marvel-movie-predicted-to-shatter-box-office-records.html",
+"title": "Fact Check: NO Evidence Over 6 Million Avengers: Doomsday Tickets Refunded in Last 24 Hours -- Marvel Movie Predicted to Shatter Box Office Records",
+"desc": "Have over 6 million \"Avengers: Doomsday\" tickets been refunded in the last 24 hours as the movie was set to open on Dec. 18, 2026? No, that's not true: There is no evidence over 6 million tickets have been refunded...",
+"src": "Lead Stories",
+"grp": "fact",
+"pub": "2026-12-17T23:22:46+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -620,6 +690,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.foxnews.com/health/common-sexual-health-problem-linked-future-cardiovascular-risk-research-finds",
+"title": "Common sexual health problem linked to future cardiovascular risk, research finds",
+"desc": "Erectile dysfunction may signal heart disease early, with American Heart Association flagging it as a risk enhancer for heart attacks and strokes.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-17T22:00:47+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.foxnews.com/media/fox-news-channel-announces-beefed-up-weekend-programming-slate-2027",
 "title": "Fox News Channel announces beefed up weekend programming slate for 2027",
 "desc": "Fox News Channel will launch \"Greg Gutfeld's Mysteries After Dark\" on Jan. 16 at 10 p.m. ET, exploring UFOs, consciousness and artificial intelligence.",
@@ -657,6 +737,16 @@
 "grp": "cyber",
 "pub": "2026-12-17T19:12:51+00:00",
 "seen": "2026-12-17T20:56:42.562883+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.foxnews.com/politics/fox-news-poll-voters-see-cyberattacks-greatest-threat-us-stability",
+"title": "Fox News Poll: Voters see cyberattacks as greatest threat to US stability",
+"desc": "Cyberattacks top voters' threat list in the Fox News Poll, with 77% calling them a major concern to U.S. stability, ahead of misinformation and Russia.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-17T23:00:05+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -750,6 +840,26 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang",
+"title": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
+"desc": "Former CIA Officer Matt Osborne says New York City subway riders should focus on \"awareness, not fear\" after a fatal Brooklyn platform beating.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-18T00:33:24+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.foxnews.com/us/illegal-immigrant-15-accused-killing-girl-days-before-her-christmas-birthday-chief-vows-justice",
+"title": "Illegal immigrant, 15, accused of killing girl days before her Christmas birthday as chief vows justice",
+"desc": "Eli Emmanuel Nunez Santana, 15, was denied bond as police cite video from 17 surveillance cameras and a journal in the Shelby Township murder case.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-17T22:32:48+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.foxnews.com/us/judge-accidentally-freed-hacker-months-before-plane-vanished-now-hes-out-us",
 "title": "Judge accidentally freed a hacker months before his plane vanished — now he's out of the US",
 "desc": "Andrew Mahn once hacked Motorola Solutions and tried passport fraud while on bail. Now the convicted hacker's plane vanished over New Hampshire.",
@@ -777,6 +887,16 @@
 "grp": "cyber",
 "pub": "2026-12-17T12:00:35+00:00",
 "seen": "2026-12-17T13:20:17.516849+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure",
+"title": "Pentagon poised to send hundreds of US troops to Guantánamo Bay amid rising Cuba pressure",
+"desc": "The Pentagon is sending hundreds of U.S. troops to Guantánamo Bay for training exercises as Donald Trump pressures Cuba's leadership, officials say.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-17T23:43:47+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -880,6 +1000,36 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-17-food-additives-packaging-contaminants-linked-to-cardiovascular-disease.html",
+"title": "Two French Studies Link Food Additives and Packaging Contaminants to Elevated Blood Pressure and Cardiovascular Disease",
+"desc": "(NaturalNews) Two studies conducted by French researchers and published in The Lancet Regional Health Europe on Dec. 7, 2026, reported that higher intake of food co...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-17-global-wildfire-carbon-emissions-fall-24-year-low.html",
+"title": "Global wildfire carbon emissions fall to 24-year low amid record regional fires",
+"desc": "(NaturalNews) Global fire emissions fell to their lowest level in the 24-year Copernicus Atmosphere Monitoring Service (CAMS) satellite dataset in 2026, according t...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-17-grocery-may-be-damaging-your-brains-blood-vessels.html",
+"title": "Your grocery cart may be damaging your brainâ€™s blood vessels",
+"desc": "(NaturalNews) A study of 8,783 Canadian adults ages 35-69 found those eating the most ultraprocessed foods had 40% higher odds of silent brain blood vessel inju...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-17-how-vagus-nerve-stimulation-eases-pain-and-depression.html",
 "title": "Scientists discover brain circuit that explains how vagus nerve stimulation eases pain and depression",
 "desc": "(NaturalNews) Researchers identified a specific brainstem circuit that explains how vagus nerve stimulation reduces both physical pain and its emotional effects...",
@@ -950,6 +1100,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-17-states-file-lawsuit-halt-development-ai-systems.html",
+"title": "Four States File Federal Lawsuit Seeking to Halt Development of Artificial Intelligence Systems",
+"desc": "(NaturalNews) Four state attorneys general (AGs) filed a lawsuit in federal court on Dec. 16, 2026, asking a judge to stop major U.S. technology companies from deve...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-17-swedish-study-links-antibiotic-use-gut-microbiome-changes.html",
 "title": "Swedish Study Links Antibiotic Use to Lasting Gut Microbiome Changes Up to Eight Years",
 "desc": "(NaturalNews) A study published in Nature Medicine analyzed data from 14,979 Swedish adults and found measurable differences in gut microbiome composition persistin...",
@@ -957,6 +1117,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-17T20:56:42.562883+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-17-tankers-hormuz-iran-chapter-strait.html",
+"title": "Four tankers burn near Hormuz as Iran declares a “new chapter” for the strait",
+"desc": "(NaturalNews) Iran says four oil tankers exploded near the Strait of Hormuz as it announced tighter control of maritime traffic. Maritime security sources sa...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1010,6 +1180,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.snopes.com/collections/epstein-files-trump-veto-true-rumors/",
+"title": "Epstein files: Facts behind 14 true claims",
+"desc": "After Congress overrode Trump’s veto of a bill forcing the release of more Epstein records, we revisited 14 rumors we’ve verified.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-17T21:06:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.snopes.com/fact-check/bill-gates-last-christmas/",
 "title": "Did Bill Gates share blog post saying enjoy 'last' Christmas 'as you know it'?",
 "desc": "We searched for any evidence of such a blog post from the Microsoft co-founder and analyzed the text for signs of AI.",
@@ -1030,6 +1210,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.snopes.com/fact-check/mamdani-tax-the-rich-rally/",
+"title": "No proof Mamdani paid protesters to attend 'Tax the Rich' rally",
+"desc": "A marketing company allegedly paid some people to hold up “branded signs” at the rally, but there was no proof Mamdani’s team was involved.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-17T23:57:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.snopes.com/fact-check/marine-corps-reserves-idf/",
 "title": "Will US Marine Reserves be automatically enrolled in IDF? Don't be fooled",
 "desc": "We spoke to the satirical, military-focused blog behind the post to determine the truth.",
@@ -1040,6 +1230,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.snopes.com/fact-check/supreme-court-affirm-oaths-bible/",
+"title": "Did US Supreme Court say oaths not taken on Bible violate 'so help me God' clause?",
+"desc": "The story spread as Sen.-elect Abdul El-Sayed reportedly said he planned to take his oath on the oldest Quran in Michigan.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-17T21:15:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.snopes.com/news/2026/12/17/indiana-governor-ice-schools/",
 "title": "Does Indiana law allow ICE into grade schools? What the legislation says",
 "desc": "Republican Gov. Mike Braun signed a law expanding the state’s rules for cooperating with immigration enforcement in March.",
@@ -1047,6 +1247,16 @@
 "grp": "fact",
 "pub": "2026-12-17T12:00:00+00:00",
 "seen": "2026-12-17T13:20:17.516849+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.snopes.com/news/2026/12/17/trump-epstein-files-fbi-agent/",
+"title": "Investigating claim Trump's name can be redacted from Epstein files as honorary FBI agent",
+"desc": "While there are exemptions to protect the identities of federal agents, it's unclear whether they shield honorary agents.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-17T21:25:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1080,6 +1290,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/abortion-advocate-james-talarico-who-claimed-god-is/",
+"title": "Abortion Advocate James Talarico, Who Claimed God Is “Non-Binary,” Meets with Globalist Pope Leo XIV at the Vatican – Invites Pontiff to Texas",
+"desc": "Well, isn’t this something? The post Abortion Advocate James Talarico, Who Claimed God Is “Non-Binary,” Meets with Globalist Pope Leo XIV at the Vatican – Invites Pontiff to Texas appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-18T00:00:17+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/amazon-warns-that-mamdani-backed-delivery-bill-would/",
 "title": "Amazon Warns That Mamdani-Backed Delivery Bill Would Cost Thousands of Jobs, Force Company to Leave the City",
 "desc": "New York City Mayor Zohran Mamdani has been doing battle with Amazon for months now. The post Amazon Warns That Mamdani-Backed Delivery Bill Would Cost Thousands of Jobs, Force Company to Leave the City appeared first on The Gateway Pundit .",
@@ -1090,6 +1310,26 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/arkansas-supreme-court-suspends-its-chief-justice-bar/",
+"title": "Arkansas Supreme Court Suspends its Chief Justice After Her Son Benefited From Bar Exam Rigging Scheme… Developing",
+"desc": "The Arkansas Supreme Court on Thursday suspended its Chief Justice over a bar exam rigging scandal. The post Arkansas Supreme Court Suspends its Chief Justice After Her Son Benefited From Bar Exam Rigging Scheme… Developing appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T23:40:44+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/banks-quietly-raised-rates-loyal-cardholders-this-overlooked-3/",
+"title": "Banks Quietly Raised Rates on Loyal Cardholders – This Overlooked Card Moves Your Balance to 0% Into 2028",
+"desc": "Note: The information provided here or in any related communications is for informational purposes only and should not be considered as financial advice. The post Banks Quietly Raised Rates on Loyal Cardholders – This Overlooked Card Moves Your Balance to 0% Into 2028 appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T22:00:50+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/breaking-house-votes-415-5-override-veto-epstein/",
 "title": "BREAKING: House Votes 415-5 to Override Veto of Epstein Files Transparency Act – Thune Says Senate Will Take Vote “as Soon as We Can”",
 "desc": "The House of Representatives on Thursday voted 415-5 to override Trump's veto of a second Epstein files bill, teeing up a Senate vote. The post BREAKING: House Votes 415-5 to Override Veto of Epstein Files Transparency Act – Thune Says Senate Will Take Vote “as Soon as We Can” appeared first on The Gateway Pundit .",
@@ -1097,6 +1337,16 @@
 "grp": "fringe",
 "pub": "2026-12-17T15:55:49+00:00",
 "seen": "2026-12-17T16:59:25.790867+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/breaking-judge-orders-release-orange-haired-15-year/",
+"title": "BREAKING: Orange-Haired Girl who Kneed Jacky Liang Before He Was Murdered Is Released from Custody – To Applause from Supporters in Court",
+"desc": "Law and order - New York City style A Brooklyn family court judge ordered the release of the orange-haired 15-year-old girl charged in connection with the fatal beating of Jacky Liang. The post BREAKING: Orange-Haired Girl who Kneed Jacky Liang Before He Was Murdered Is Released from Custody – To Applause from Supporters in Court appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T21:40:10+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1180,6 +1430,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/former-fulton-county-dominion-voting-technician-during-2020/",
+"title": "Former Fulton County Voting Technician During 2020 Election Indicted on Immigration Fraud Charges",
+"desc": "Former Fulton County election technician Oluwole Dominic Olomo has been indicted on three counts of immigration fraud. The post Former Fulton County Voting Technician During 2020 Election Indicted on Immigration Fraud Charges appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-18T00:20:26+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/he-lies-so-much-ease-adam-schiff-blocks/",
 "title": "He Lies with So Much Ease: Adam Schiff Blocks Bill that Bans Illegal Alien Truck Drivers on Our Highways – Says They Are “Lawfully” in the Country (VIDEO)",
 "desc": "On Wednesday, Shifty Senator Schiff blocked a unanimous consent request to pass the “Dalilah Law,” introduced by Senator Jim Banks (R-IN). The post He Lies with So Much Ease: Adam Schiff Blocks Bill that Bans Illegal Alien Truck Drivers on Our Highways – Says They Are “Lawfully” in the Country (VIDEO) appeared first on The Gateway Pundit .",
@@ -1187,6 +1447,16 @@
 "grp": "fringe",
 "pub": "2026-12-17T15:30:44+00:00",
 "seen": "2026-12-17T16:59:25.790867+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/here-we-go-again-crooked-hillary-clinton-claims/",
+"title": "HERE WE GO AGAIN! Crooked Hillary Clinton Claims Putin Has Compromising Videos of President Trump Going Back DECADES — After Her Own Campaign Funded the Discredited Steele Dossier",
+"desc": "Twice-failed presidential candidate and chief architect of the greatest political dirty trick in American history, Hillary Clinton, simply cannot stop embarrassing herself. The post HERE WE GO AGAIN! Crooked Hillary Clinton Claims Putin Has Compromising Videos of President Trump Going Back DECADES — After Her Own Campaign Funded the Discredited Steele Dossier appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T21:00:40+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1210,6 +1480,26 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/iran-hits-eight-tankers-day-as-suspected-houthi/",
+"title": "Iran Hits Eight Tankers in a Day as Suspected Houthi Strike Sinks Saudi-Linked Ship Off Djibouti",
+"desc": "Iran hit at least eight oil tankers across the Middle East in 24 hours, the most in a single day since the U.S.-Israeli war with Iran began in February, as a separate strike sank a Saudi-linked tanker in the Gulf of Aden. The post Iran Hits Eight Tankers in a Day as Suspected Houthi Strike Sinks Saudi-Linked Ship Off Djibouti appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-18T01:00:23+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/just-pirro-announces-arrests-five-people-pay-play/",
+"title": "JUST IN: Pirro Announces Arrests of Five People in “Pay-For-Play” Scheme to Sell Security Clearances (VIDEO)",
+"desc": "US Attorney for DC Jeanine Pirro on Thursday announced the arrests of five people in a \"pay-for-play\" scheme to sell security clearances. The post JUST IN: Pirro Announces Arrests of Five People in “Pay-For-Play” Scheme to Sell Security Clearances (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T23:00:21+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/just-trump-vetoes-epstein-files-transparency-act-ii/",
 "title": "JUST IN: Trump Vetoes Epstein Files Transparency Act II – Nancy Mace Vows Veto Override, Says “We Are Not the Party of Rapists” (VIDEO)",
 "desc": "President Trump vetoed the Epstein Files Transparency Act II shortly before midnight on Wednesday. Some lawmakers are already vowing to override Trump's veto. The post JUST IN: Trump Vetoes Epstein Files Transparency Act II – Nancy Mace Vows Veto Override, Says “We Are Not the Party of Rapists” (VIDEO) appeared first on The Gateway Pundit .",
@@ -1227,6 +1517,16 @@
 "grp": "fringe",
 "pub": "2026-12-17T20:00:32+00:00",
 "seen": "2026-12-17T20:56:42.562883+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/lol-new-york-times-forced-admit-trumps-immigration/",
+"title": "LOL: New York Times Forced to Admit Trump’s Immigration Crackdown Reversed Biden’s Invasion – U.S. Population Grew at Slowest Rate in History as More People Left Than Arrived for First Time Since the 1930s",
+"desc": "What a difference a president makes! The post LOL: New York Times Forced to Admit Trump’s Immigration Crackdown Reversed Biden’s Invasion – U.S. Population Grew at Slowest Rate in History as More People Left Than Arrived for First Time Since the 1930s appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T22:40:35+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1257,6 +1557,26 @@
 "grp": "fringe",
 "pub": "2026-12-17T19:20:12+00:00",
 "seen": "2026-12-17T20:56:42.562883+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/new-york-teacher-found-dead-prison-after-getting/",
+"title": "New York Teacher Found Dead in Prison After Getting Busted on Federal Child Porn Charges",
+"desc": "A wicked New Yorker accused of preying on the most vulnerable is no longer among the living. The post New York Teacher Found Dead in Prison After Getting Busted on Federal Child Porn Charges appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T23:20:31+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/nigeria-is-now-worlds-second-deadliest-conflict-zone/",
+"title": "Nigeria Is Now the World’s Second-Deadliest Conflict Zone After Ukraine: U.S. Arms Go to Abuja, Christian Villages Get None",
+"desc": "Liberals display Ukrainian flags in their social media bios, pressure Congress to send more money to Volodymyr Zelensky, and call President Trump a traitor for not doing more for Ukraine, a country the United States has no treaty obligation to defend. The post Nigeria Is Now the World’s Second-Deadliest Conflict Zone After Ukraine: U.S. Arms Go to Abuja, Christian Villages Get None appeared first ",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T21:20:53+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1307,6 +1627,16 @@
 "grp": "fringe",
 "pub": "2026-12-17T17:00:55+00:00",
 "seen": "2026-12-17T20:56:42.562883+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/socal-feds-descend-huntington-beach-mansion-arrest-pastor/",
+"title": "SoCal: Feds Descend on Huntington Beach Mansion, Arrest Pastor and Self-Proclaimed “New Age Moses” on Wire Fraud Charges (VIDEO)",
+"desc": "A self-proclaimed \"New Age Moses\" was arrested by the FBI very early Thursday morning in Huntington Beach, California. The post SoCal: Feds Descend on Huntington Beach Mansion, Arrest Pastor and Self-Proclaimed “New Age Moses” on Wire Fraud Charges (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-18T00:40:47+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1380,6 +1710,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/warnings-across-europe-that-beloved-christmas-markets-could/",
+"title": "Warnings Across Europe that Beloved Christmas Markets Could Become “Targets for Terrorist Attacks”",
+"desc": "Earlier this month, the UK's Foreign, Commonwealth & Development Office (FCDO) added a specific warning to the travel advice pages for roughly 43 European countries, including Germany, France, Poland, Spain, the Netherlands, Switzerland, Finland, and Czechia, warning that beloved Christmas markets and other festive events “could be targets for terrorist attacks.\" That warning was echoed by the U.S",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T22:20:06+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/watch-live-howard-lutnick-testifies-before-senate-banking/",
 "title": "WATCH LIVE: Howard Lutnick Testifies Before Senate Banking Committee – 9 AM ET",
 "desc": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee this morning on the Nvidia chip scandal and the diversion of chips to China. The post WATCH LIVE: Howard Lutnick Testifies Before Senate Banking Committee – 9 AM ET appeared first on The Gateway Pundit .",
@@ -1390,6 +1730,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/watch-live-senate-votes-override-trumps-epstein-files/",
+"title": "Watch Live: Senate Votes to Override Trump’s Epstein Files Transparency Act Veto as Trump Administration Plans to Fight in Court and More! The WAR Zone Podcast With Wayne Allyn Root Presented by The Gateway Pundit",
+"desc": "CLICK HERE TO WATCH RIGHT NOW! The post Watch Live: Senate Votes to Override Trump’s Epstein Files Transparency Act Veto as Trump Administration Plans to Fight in Court and More! The WAR Zone Podcast With Wayne Allyn Root Presented by The Gateway Pundit appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-17T21:29:21+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/wayne-root-this-simple-executive-order-president-trump/",
 "title": "WAYNE ROOT: This Simple Executive Order by President Trump Would Go a Long Way Towards Stopping Democrats From Stealing 2028 Presidential Election",
 "desc": "By Wayne Allyn Root Is there still anyone with a brain who disagrees with me that Democrats stole the 2026 midterms with millions of added phantom voters out of the blue (in a low-turnout non-presidential election)- and they were mostly illegal aliens, voting by mail-in ballot, without Voter ID or proof of citizenship? The post WAYNE ROOT: This Simple Executive Order by President Trump Would Go a ",
@@ -1397,6 +1747,36 @@
 "grp": "fringe",
 "pub": "2026-12-17T15:00:10+00:00",
 "seen": "2026-12-17T16:59:25.790867+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+"title": "Inception joins the ARTEX hacking party",
+"desc": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-17T22:28:50+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+"title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+"desc": "CVE-2026-131524 allows attackers to get root and run rampant",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-17T23:32:20+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+"title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+"desc": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-17T22:02:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1450,6 +1830,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+"title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+"desc": "Thumb movements spill secrets while shredded Epstein documents pieced back together",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-17T21:06:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
 "title": "Oracle squashes critical database bug that's been lurking since 2002",
 "desc": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
@@ -1480,6 +1870,26 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+"title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+"desc": "SPONSORED EXPLAINER: Closing the dual exposure window",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-18T01:00:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+"title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+"desc": "SPONSORED EXPLAINER: More threats, unified protection",
+"src": "The Register",
+"grp": "cyber",
+"pub": "2026-12-18T00:01:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
 "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
 "desc": "Now-patched vulnerabilities potentially exposed WeChat’s 1.4 billion users to a remote attack that new research ties to the spyware firm Candiru.",
@@ -1507,6 +1917,26 @@
 "grp": "fringe",
 "pub": "2026-12-17T16:50:00+00:00",
 "seen": "2026-12-17T20:56:42.562883+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/ai/machines-outnumber-humans-anthropic-and-theyve-discovered-middle-management",
+"title": "The Machines Outnumber The Humans At Anthropic, And They've Discovered Middle Management",
+"desc": "The Machines Outnumber The Humans At Anthropic, And They've Discovered Middle Management Authored by John Sexton via Hot Air , This is pretty interesting. One of the fears that people inside and outside the big AI companies have highlighted is something called recursive self-improvement (RSI). That's basically a fancy way of saying that things can accelerate very quickly when AI begins programming",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T22:20:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/ai/someone-was-shredding-papers-epsteins-island-days-around-his-death-chatgpt-just-rebuilt-them",
+"title": "Someone Was Shredding Papers On Epstein's Island In The Days Around His Death - ChatGPT Just Rebuilt Them",
+"desc": "Someone Was Shredding Papers On Epstein's Island In The Days Around His Death - ChatGPT Just Rebuilt Them Sometime between Aug. 6, 2019 and the FBI's arrival on Aug. 12, someone on Jeffrey Epstein's private island fed an attendance email into a shredder , a window that takes in Aug. 10, the day Epstein died in federal custody. That much comes from a new reconstruction of the shredded paper agents ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T22:40:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1590,6 +2020,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/second-hack-weeks-state-department-takes-some-systems-offline-amid-potential-security",
+"title": "Second Hack In Weeks? State Department Takes Some Systems Offline Amid \"Potential Security Incident\"",
+"desc": "Second Hack In Weeks? State Department Takes Some Systems Offline Amid \"Potential Security Incident\" Another day, another possible disruption to critical government systems. Reuters reported in the early afternoon that the US State Department took some of its systems offline after a \"potential security incident.\" The report was based on an internal memo the outlet obtained. The department's Cyber ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T20:05:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/sir-please-get-me-out-nato-unit-army-officer-who-begged-trump-allegedly-mailed-moscow",
 "title": "\"Sir, Please Get Me Out Of This NATO Unit\": Army Officer Who Begged Trump Allegedly Mailed Moscow A Spy Offer",
 "desc": "\"Sir, Please Get Me Out Of This NATO Unit\": Army Officer Who Begged Trump Allegedly Mailed Moscow A Spy Offer The US Army lieutenant colonel arrested in England last month on suspicion of spying for Russia was caught after he allegedly offered his services to Moscow in a letter he sent to the Russian Embassy in London through the Royal Mail , The Washington Post reported Thursday , citing US and B",
@@ -1627,6 +2067,26 @@
 "grp": "fringe",
 "pub": "2026-12-17T13:20:00+00:00",
 "seen": "2026-12-17T16:59:25.790867+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour",
+"title": "From Bank To Landlord: Nvidia Now Wants To Own The Chips, Rent Them To Its Customers... And Keep The First $5 An Hour",
+"desc": "From Bank To Landlord: Nvidia Now Wants To Own The Chips, Rent Them To Its Customers... And Keep The First $5 An Hour On Tuesday we learned that Nvidia gives Amazon 364 days to pay . On Thursday we learned what it has in mind for the customers who may not be able to pay at all: it will keep the chips, and they can send it the rent. *NVIDIA PROPOSES REVENUE SHARING TO CLOUD FIRMS FOR NEW CHIPS — ze",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T20:19:55+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/markets/bots-dont-need-chairs-iconic-office-furnisher-fumbles-slashes-outlook",
+"title": "Bots Don't Need Chairs - Iconic Office Furnisher Floored After Slashing Outlook",
+"desc": "Bots Don't Need Chairs - Iconic Office Furnisher Floored After Slashing Outlook A perfect storm of a frozen housing market, weakening corporate spending and AI-driven white-collar job loss is spelling trouble for one of America's most iconic manufacturers of premium office chairs and luxury home furnishings. Fresh off homebuilder Lennar's disastrous earnings report on Wednesday evening, another wa",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T20:50:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1710,6 +2170,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.zerohedge.com/markets/micron-slides-despite-record-quarter-and-another-36-billion-buybacks-beats-keep-getting",
+"title": "Micron Slides Despite Record Quarter And Another $36 Billion In Buybacks, As The Beats Keep Getting Smaller",
+"desc": "Micron Slides Despite Record Quarter And Another $36 Billion In Buybacks, As The Beats Keep Getting Smaller Update (6:30pm ET): The call is over, and we finally know who was buying. Micron has repurchased about $19 billion of its own stock since the CHIPS Act restrictions expired on Dec 9: some 25 million shares at an average of $765, in just seven trading days. By our math that was about 8% of ev",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T23:15:29+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.zerohedge.com/markets/stocks-bonds-sink-us-import-prices-unexpectedly-surge-record-ai-hardware-costs-spike",
 "title": "Stocks & Bonds Sink As US Import Prices Unexpectedly Surge On Record AI Hardware Costs Spike",
 "desc": "Stocks & Bonds Sink As US Import Prices Unexpectedly Surge On Record AI Hardware Costs Spike Oil was supposed to make this one easy. With energy prices tumbling in November, Wall Street expected US import prices to fall 0.4% on the month. Instead, they rose 0.8% , near the very top of a forecast range that ran from -1.2% to +0.9%, for a fourth straight monthly increase. That lifted the annual gain",
@@ -1730,6 +2200,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.zerohedge.com/personal-finance/first-step-fixing-stagnant-economy-admitting-we-have-one",
+"title": "The First Step To Fixing A Stagnant Economy Is Admitting We Have One",
+"desc": "The First Step To Fixing A Stagnant Economy Is Admitting We Have One Authored by Jeffrey A. Tucker via The Epoch Times , A Realistic Look At Economic Growth A strange feature of our times is the gap that separates economic experience on the ground from high-level economic data . The data is not great but it is respectable, showing rising output and income and nothing particularly alarming. You hea",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T00:00:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.zerohedge.com/personal-finance/first-they-cut-prices-now-theyve-stopped-building-housing-permits-crash-most-covid",
 "title": "First They Cut Prices, Now They've Stopped Building: Housing Permits Crash Most Since COVID",
 "desc": "First They Cut Prices, Now They've Stopped Building: Housing Permits Crash Most Since COVID Update (10:05am ET): We said the bar for pending home sales was on the floor. They limboed under it anyway. Contracts to buy existing homes unexpectedly fell another 0.6% in November , when Wall Street was hoping for no change. That drags the index down to 62.7, its third record low in a row , and leaves si",
@@ -1737,6 +2217,16 @@
 "grp": "fringe",
 "pub": "2026-12-17T14:35:00+00:00",
 "seen": "2026-12-17T16:59:25.790867+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/political/conservative-expert-claims-senate-republicans-would-convict-trump-if-impeached",
+"title": "Conservative Expert Claims Senate Republicans Would Convict Trump If Impeached",
+"desc": "Conservative Expert Claims Senate Republicans Would Convict Trump If Impeached Senate Republicans will be far more willing to join Democrats in convicting and removing President Donald Trump in 2027 than they were during his first term , claims Brandon J. Weichert, senior national security editor at National Security Journal. President Donald J. Trump delivers remarks at the UP.Summit technology s",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T23:40:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1760,6 +2250,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.zerohedge.com/political/dont-run-it-just-do-it-turley-exposes-democrats-silent-court-packing-plan",
+"title": "\"Don't Run On It, Just Do It\": Turley Exposes The Democrats' Silent Court-Packing Plan",
+"desc": "\"Don't Run On It, Just Do It\": Turley Exposes The Democrats' Silent Court-Packing Plan Authored by Jonathan Turley via JonathanTurley.org , What If They Packed A Court And No One Came? The Curious Senate Hearing On The Supreme Court In 1966, an anti-war article in McCall's asked, \"Suppose They Gave a War and No One Came?\" That humorous prospect seemed to materialize this week at a hearing on calls",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T23:00:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.zerohedge.com/political/finland-now-lets-state-read-your-messages-without-suspecting-you-anything",
 "title": "Finland Now Lets The State Read Your Messages Without Suspecting You Of Anything",
 "desc": "Finland Now Lets The State Read Your Messages Without Suspecting You Of Anything Authored by Ken Macon via Reclaim The Net , Finland changes its constitution to permit home bugging and private message interception. Finland's parliament has voted to let the state bug homes and intercept private messages without suspecting anyone of a crime. A total of 172 MPs voted in favor, while 21 opposed the bi",
@@ -1780,6 +2280,16 @@
 "day": "2026-12-17"
 },
 {
+"link": "https://www.zerohedge.com/political/james-howard-kunstler-predicts-antifa-and-blm-riots-after-trumps-fraud-reveal",
+"title": "Kunstler Predicts Antifa And BLM Riots After Trump's Fraud Reveal",
+"desc": "Kunstler Predicts Antifa And BLM Riots After Trump's Fraud Reveal Authored by Greg Hunter via USAWatchdog.com , Renowned author and journalist James Howard Kunstler (JHK) has done a deep dive on what he thinks President Trump will do after the massive voter fraud in the midterm elections. Harvard PhD Dr. Jerome Corsi says there is much proof that the 2026 midterm election was stolen in a big way b",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T00:40:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
 "link": "https://www.zerohedge.com/political/le-pen-warns-spectacular-injustice-top-court-puts-her-verdict-weeks-election",
 "title": "Le Pen Warns Of \"Spectacular Injustice\" As Top Court Puts Her Verdict Weeks Before Election",
 "desc": "Le Pen Warns Of \"Spectacular Injustice\" As Top Court Puts Her Verdict Weeks Before Election France's highest court on Wednesday refused to send Marine Le Pen's constitutional challenges to the Constitutional Council, closing off the one route that could have pushed a final ruling in her embezzlement case past next spring's presidential election. The Cour de cassation will now hear her appeal on Ma",
@@ -1787,6 +2297,36 @@
 "grp": "fringe",
 "pub": "2026-12-17T10:45:00+00:00",
 "seen": "2026-12-17T13:20:17.516849+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/political/mother-wins-settlement-after-daughter-taught-about-incest-bestiality-class",
+"title": "Mother Wins Settlement After Daughter Taught About Incest, Bestiality In Class",
+"desc": "Mother Wins Settlement After Daughter Taught About Incest, Bestiality In Class Authored by Crystal-Rose Jones via The Epoch Times , A South Australian mother has won compensation after her daughter was exposed to themes of bestiality and incest during a high school diversity class. The session was presented at the mental health clinic Headspace Berri in March 2024, where a group of Year 9 girls fr",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T21:40:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/political/only-baltimore-restaurant-fakes-food-truck-theft-christmas-marketing-stunt",
+"title": "Only In Baltimore: Restaurant Fakes Food Truck Theft For Christmas Marketing Stunt",
+"desc": "Only In Baltimore: Restaurant Fakes Food Truck Theft For Christmas Marketing Stunt One of the easiest ways to go viral on social media is to capitalize on a trending topic and ride the wave of online engagement. That's exactly what one Baltimore City restaurant attempted to do by exploiting the city's crime crisis in an online stunt that spectacularly backfired . Local outlet Fox Baltimore reports",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T22:00:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/political/rent-protesters-pocket-28-hour-outside-nyc-socialist-mayors-tax-rich-rally",
+"title": "'Rent-A-Protesters' Pocket $28 An Hour Outside NYC Socialist Mayor's \"Tax The Rich\" Rally",
+"desc": "'Rent-A-Protesters' Pocket $28 An Hour Outside NYC Socialist Mayor's \"Tax The Rich\" Rally An investigation by The Daily Wire found that a marketing company mobilized \"rent-a-protesters\" outside a \" Tax the Rich \" rally in the socialist-run New York City metro area , where they held signs and chanted about taxing prediction markets . The investigation focuses on Ignite Productions , a marketing age",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-17T19:50:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
@@ -1857,6 +2397,16 @@
 "grp": "fringe",
 "pub": "2026-12-17T16:35:00+00:00",
 "seen": "2026-12-17T16:59:25.790867+00:00",
+"day": "2026-12-17"
+},
+{
+"link": "https://www.zerohedge.com/science/860000-gene-therapy-dead-chinese-girl-and-retracted-nature-paper-never-mentioned-her",
+"title": "$860,000 Therapy, A Dead Chinese Girl Who Wasn't Dying, And A Nature Paper That Never Mentioned Her",
+"desc": "$860,000 Therapy, A Dead Chinese Girl Who Wasn't Dying, And A Nature Paper That Never Mentioned Her Nature has retracted a Chinese gene-editing study whose authors never told the journal that their therapy had already been given to a 6-year-old girl in Shanghai. She wasn't dying, her parents had paid $860,000 for the experimental treatment, and she died a week after getting it. Shanghai investigat",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-18T00:20:00+00:00",
+"seen": "2026-12-18T01:23:11.292483+00:00",
 "day": "2026-12-17"
 },
 {
