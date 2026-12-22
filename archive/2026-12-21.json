@@ -50,6 +50,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://activistpost.com/why-the-ai-bubble-will-implode-part-3-chinas-much-cheaper-token-threat/",
+"title": "Why the AI Bubble Will Implode: Part 3 China’s Much Cheaper Token Threat",
+"desc": "Expect the price of tokens to collapse from competition. Parts 1 and 2 Recap In Part 1: Credit Plumbing and Junk Bonds, we examined how Nvidia’s $118 billion guarantee loop and 16%–17% neocloud debt turned AI infrastructure into a dot-com and housing bubble hybrid. In Part 2: Anthropic’s $900B S-1 […] The post Why the AI Bubble Will Implode: Part 3 China’s Much Cheaper Token Threat appeared first ",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-22T02:21:00+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://corbettreport.substack.com/p/2026-the-year-of-the-storm",
 "title": "2026: The Year of the Storm",
 "desc": "… The post 2026: The Year of the Storm appeared first on Global Research .",
@@ -130,6 +140,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://dailysceptic.org/2026/12/22/news-round-up-2104/",
+"title": "News Round-Up",
+"desc": "A summary of the most interesting stories in the past 24 hours that challenge the prevailing orthodoxy about the 'climate emergency', public health 'crises' and the supposed moral defects of Western civilisation. The post News Round-Up appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-22T01:16:33+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://fullfact.org/health/coughing-helps-heart-attack-myth-repeat/",
 "title": "Myth that coughing hard can help during a heart attack recirculates online",
 "desc": "",
@@ -197,6 +217,16 @@
 "grp": "cyber",
 "pub": "2026-12-21T19:30:26+00:00",
 "seen": "2026-12-21T20:58:37.681448+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/",
+"title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
+"desc": "There are many ways to build flying drones, each with its own advantages and limitations. For [Adam Hajek] the goal was to make a light-weight, long-range and ideally very cheap …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-22T03:00:33+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -370,6 +400,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/",
+"title": "The Ethno-Nationalist Follies",
+"desc": "Okay, that’s enough of 2026 for me. In addition to all my personal travails—extended illness, major surgery, a conviction for anti-totalitarian tweeting, a new criminal indictment for publishing a book, etc.—now I have to sit here and watch as the German ethno-nationalists reenact the ethno-nationalist extravaganza that MAGA has staged for the past two years. …",
+"src": "Off-Guardian",
+"grp": "fringe",
+"pub": "2026-12-22T04:00:09+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://offgridsurvival.com/here-we-go-again-deadly-mers-coronavirus-detected-in-china-who-investigating-unexplained-infections/",
 "title": "Here We Go Again? Deadly MERS Coronavirus Detected in China, WHO Investigating Unexplained Infections",
 "desc": "Here We Go Again? Deadly MERS Coronavirus Detected in China, WHO Investigating Unexplained Infections Three cases of the deadly MERS coronavirus have been confirmed in China, leaving one person dead as the WHO investigates unexplained transmission. This Article Here We Go Again? Deadly MERS Coronavirus Detected in China, WHO Investigating Unexplained Infections is an original article from OFFGRID ",
@@ -380,6 +420,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+"title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+"desc": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-22T02:39:40+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
 "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
 "desc": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
@@ -387,6 +437,16 @@
 "grp": "cyber",
 "pub": "2026-12-21T12:21:36+00:00",
 "seen": "2026-12-21T13:27:00.162246+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+"title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+"desc": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-22T02:26:28+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -417,6 +477,16 @@
 "grp": "cyber",
 "pub": "2026-12-21T18:53:31+00:00",
 "seen": "2026-12-21T20:58:37.681448+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+"title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+"desc": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-22T02:28:11+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -740,6 +810,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
+"title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+"desc": "Anthropic's San Francisco-based AI giant revised Claude's constitution to seek dignity, love and meaning, igniting backlash over machine sentience.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-22T02:48:56+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
 "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
 "desc": "The House passed semiconductor legislation restricting China's access to advanced AI chips.",
@@ -960,6 +1040,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-21-anthropic-ai-generated-biology-conjectures-offers-grants.html",
+"title": "Anthropic Releases AI-Generated Biology Conjectures, Offers Up to $100 Million in Grants for Scientists to Test Them",
+"desc": "(NaturalNews) Anthropic released an open catalog of hundreds of potential discoveries generated by its AI model Claude and its in-house biologists on Thursday, and ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-21-britain-contacts-veterans-emergency-preparedness-across-europe.html",
 "title": "Britain Contacts 100,000 Veterans as Emergency Preparedness Expands Across Europe",
 "desc": "(NaturalNews) Britain's Ministry of Defense confirmed on Thursday, November 26, 2026, that it had contacted approximately 100,000 former military personnel as part ...",
@@ -990,6 +1080,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-21-epa-completes-fungicide-strategy-for-endagered-species-protection.html",
+"title": "EPA Completes Fungicide Strategy for Endangered Species Protection",
+"desc": "(NaturalNews) The U.S. Environmental Protection Agency released its final Fungicide Strategy on December 2, 2026, completing a trio of class-wide frameworks under t...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-21-eu-imposes-fine-tiktok-platform-design-dsa.html",
 "title": "EU Imposes Record â‚¬1.91 Billion Fine on TikTok Over Platform Design Under Digital Services Act",
 "desc": "(NaturalNews) The European Commission said in a press release that TikTok had breached the bloc's Digital Services Act (DSA), legislation that requires online platf...",
@@ -1007,6 +1107,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-21T20:58:37.681448+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-21-food-dye-yellow5-linked-gut-microbiome-changes.html",
+"title": "Study: Food Dye Yellow 5 Linked to Gut Microbiome Changes in Animal Model",
+"desc": "(NaturalNews) Researchers presented findings at the 2026 American Physiology Summit in Minneapolis showing that Yellow 5, a synthetic food dye also known as tartraz...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -1100,6 +1210,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-21-protein-not-enough-mineral-linked-stronger-muscles.html",
+"title": "Protein isn’t enough: The overlooked mineral tied to stronger muscles after 50",
+"desc": "(NaturalNews) Older adults with the highest magnesium intake had about half the odds of sarcopenia. The link between magnesium and sarcopenia remained strong...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-21-senate-passes-farm-bill-delaying-snap-cuts.html",
 "title": "Senate Passes $1.4 Trillion Farm Bill, Delaying SNAP Cuts to 2029 and Expanding E15 Fuel Sales",
 "desc": "(NaturalNews) The Senate voted 88-9 on Friday, Dec. 18, to pass a five-year, $1.4 trillion reauthorization of federal farm and food assistance programs â€“ sending ...",
@@ -1130,6 +1250,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-21-texas-democrats-ban-landlords-algorithmic-rent-tools.html",
+"title": "Texas Democrats Advance Bills to Ban Landlords’ Use of Algorithmic Rent-Setting Tools",
+"desc": "(NaturalNews) Democratic lawmakers in Texas have pre-filed three near-identical bills that would prohibit the sale and use of \"algorithmic devices\" for setting or r...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-21-these-3-foods-are-destroying-your-brain.html",
 "title": "The silent sabotage: Why processed red meat, fried foods and sugary drinks are destroying your brain",
 "desc": "(NaturalNews) Deep within the American diet lies a three-pronged assault on cognitive function that brain-health experts are now warning the public to take seriousl...",
@@ -1157,6 +1287,36 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-21T17:04:23.623813+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-21-trump-seeks-meeting-with-kim-jong-un.html",
+"title": "Trump Says He Seeks Meeting With Kim Jong Un",
+"desc": "(NaturalNews) President Donald Trump said Friday that he plans to meet North Korean leader Kim Jong Un \"sometime next year,\" even after Kim declined to meet him dur...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-21-type1-diabetes-projection-worldwide-by-2049-research.html",
+"title": "Type 1 Diabetes Cases Projected to Reach 12.1 Million Worldwide by 2049, Research Presented at EASD Conference Shows",
+"desc": "(NaturalNews) Researchers presented new estimates at the Annual Meeting of the European Association for the Study of Diabetes (EASD) in Milan, Italy, projecting tha...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-21-us-expand-tariff-refund-access-smaller-importers.html",
+"title": "U.S. Agrees to Expand Tariff Refund Access for Smaller Importers Under Court Order",
+"desc": "(NaturalNews) The Trump administration agreed on Friday, Dec. 19, 2026, to begin processing potentially billions of dollars in refunds for smaller importers who wer...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -1240,6 +1400,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/appeals-court-dismisses-dojs-appeal-alaska-senate-election/",
+"title": "Appeals Court Dismisses DOJ’s Appeal in Alaska Senate Election Case Over Decoy Dan Sullivan as Moot",
+"desc": "The Ninth Circuit Court of Appeals on Monday agreed to dismiss the Justice Department's appeal of a judge's ruling in its Alaska Senate lawsuit. The post Appeals Court Dismisses DOJ’s Appeal in Alaska Senate Election Case Over Decoy Dan Sullivan as Moot appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-22T02:00:23+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/ask-dr-gold-why-isnt-ivermectin-otc-what/",
 "title": "Ask Dr. Gold: Why Isn’t Ivermectin OTC, and What Is Your Microwave Doing to Your Food?",
 "desc": "From the GoldCare Health Desk What you read here reflects who we are, how we think, and how we practice medicine. The post Ask Dr. Gold: Why Isn’t Ivermectin OTC, and What Is Your Microwave Doing to Your Food? appeared first on The Gateway Pundit .",
@@ -1270,6 +1440,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/breaking-desantis-reportedly-rules-2028-run-tells-donors/",
+"title": "DeSantis Reportedly Rules Out 2028 Run, Tells Donors GOP Can’t Win White House",
+"desc": "Florida Republican Gov. The post DeSantis Reportedly Rules Out 2028 Run, Tells Donors GOP Can’t Win White House appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-22T02:20:07+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/buy-stocks-crash-is-coming-sounds-crazy-heres-4/",
 "title": "“Buy Stocks… A Crash is Coming” – Sounds Crazy, But Here’s Why…",
 "desc": "Note: The information provided here or in any related communications is for informational purposes only and should not be considered as financial advice. The post “Buy Stocks… A Crash is Coming” – Sounds Crazy, But Here’s Why… appeared first on The Gateway Pundit .",
@@ -1287,6 +1467,16 @@
 "grp": "fringe",
 "pub": "2026-12-21T13:30:11+00:00",
 "seen": "2026-12-21T17:04:23.623813+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/charlie-sheen-is-latest-celebrity-talking-about-fleeing/",
+"title": "Charlie Sheen is the Latest Celebrity Talking About Fleeing California Due to High Taxes and Crime (VIDEO)",
+"desc": "Actor Charlie Sheen recently appeared on the Fly on the Wall podcast with Dana Carvey and David Spade and indicated that he is currently thinking of leaving California due to crime and high taxes. The post Charlie Sheen is the Latest Celebrity Talking About Fleeing California Due to High Taxes and Crime (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-22T03:20:44+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -1310,6 +1500,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/cornyn-coyly-suggests-he-may-have-voted-talarico/",
+"title": "Cornyn Coyly Suggests He May Have Voted For Talarico (VIDEO)",
+"desc": "Outgoing RINO John Cornyn continued his anti-Trump crusade after losing the Texas Senate primary to Ken Paxton, which he dubbed “liberation day.” Senator Cornyn coyly suggested that he may have voted for Texas Democrat Senate candidate James Talarico during an interview with CNN last week. The post Cornyn Coyly Suggests He May Have Voted For Talarico (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-22T02:40:24+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/democrat-andre-carson-says-white-supremacist-groups-are/",
 "title": "Democrat André Carson Says White Supremacist Groups Are America’s Biggest Threat, but Official Statistics Leave Out Leftist Riots and Violence",
 "desc": "Democrat Rep. The post Democrat André Carson Says White Supremacist Groups Are America’s Biggest Threat, but Official Statistics Leave Out Leftist Riots and Violence appeared first on The Gateway Pundit .",
@@ -1327,6 +1527,16 @@
 "grp": "fringe",
 "pub": "2026-12-21T21:20:10+00:00",
 "seen": "2026-12-22T01:28:12.153935+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/democrat-sen-elissa-slotkin-files-bill-destroy-supreme/",
+"title": "Democrat Sen. Elissa Slotkin Files Bill to DESTROY the Supreme Court as We Know It with 18-Year Term Limits and 75 Age Cap — Clarence Thomas and Sam Alito First in the Crosshairs",
+"desc": "Democrats are once again coming after the United States Supreme Court. The post Democrat Sen. Elissa Slotkin Files Bill to DESTROY the Supreme Court as We Know It with 18-Year Term Limits and 75 Age Cap — Clarence Thomas and Sam Alito First in the Crosshairs appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-22T01:40:52+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -1510,6 +1720,26 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/nyc-mayor-zohran-mamdani-rides-subway-prove-its/",
+"title": "NYC Mayor Zohran Mamdani Rides the Subway to Prove it’s Safe, Brings Along His Security Detail (VIDEO)",
+"desc": "New York City Mayor Zohran Mamdani recently rode the city's subway, in an obvious attempt at public relations following the killing of Asian chef Jacky Liang, to prove that it's safe. The post NYC Mayor Zohran Mamdani Rides the Subway to Prove it’s Safe, Brings Along His Security Detail (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-22T03:00:37+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/oh-my-left-wing-podcasters-jennifer-welch-joy/",
+"title": "OH MY! Left Wing Podcasters Jennifer Welch and Joy Reid Trash Pete Buttigieg as an Establishment ‘Relic’ (VIDEO)",
+"desc": "Watch out, Mayor Pete. The post OH MY! Left Wing Podcasters Jennifer Welch and Joy Reid Trash Pete Buttigieg as an Establishment ‘Relic’ (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-22T03:50:15+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/pastors-teaching-bibles-instructions-women-caused-controversy-big/",
 "title": "A Pastor’s Teaching on the Bible’s Instructions to Women Caused a Controversy So Big He Had to Resign – Here’s What He Said",
 "desc": "A Christian pastor was forced to resign from his church after sharing a lesson plucked straight from a passage in the New Testament. The post A Pastor’s Teaching on the Bible’s Instructions to Women Caused a Controversy So Big He Had to Resign – Here’s What He Said appeared first on The Gateway Pundit .",
@@ -1577,6 +1807,16 @@
 "grp": "fringe",
 "pub": "2026-12-21T13:45:42+00:00",
 "seen": "2026-12-21T17:04:23.623813+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/totally-organic-elizabeth-warren-other-dems-pounce-talking/",
+"title": "TOTALLY ORGANIC: Elizabeth Warren and Other Dems Pounce on Talking Points About AI From Timothée Chalamet on SNL",
+"desc": "Over the weekend, actor Timothée Chalamet appeared on Saturday Night Live, which has become little more than a Democrat super PAC. The post TOTALLY ORGANIC: Elizabeth Warren and Other Dems Pounce on Talking Points About AI From Timothée Chalamet on SNL appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-22T04:20:10+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -1720,6 +1960,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.zerohedge.com/ai/trump-says-super-intelligence-globalists-scream-apocalypse-and-ordinary-people-shrug",
+"title": "Trump Says 'Super Intelligence', Globalists Scream Apocalypse... And Ordinary People Shrug",
+"desc": "Trump Says 'Super Intelligence', Globalists Scream Apocalypse... And Ordinary People Shrug Authored by J.B. Shurk via American Thinker , AI Separates The Wheat From The Chaff What if all the fears about AI are overblown on purpose? We are enduring another round of institutionally-amped-up fearmongering right now. It has been nearly seven years since governments, central banks, corporations, and ne",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-22T03:10:00+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.zerohedge.com/commodities/wests-race-break-chinas-tungsten-stranglehold-hits-critical-milestone",
 "title": "The West's Race To Break China's Tungsten Stranglehold Hits Critical Milestone",
 "desc": "The West's Race To Break China's Tungsten Stranglehold Hits Critical Milestone Bloomberg appears to be ramping up coverage of Almonty Industries , a miner poised to challenge China's dominance over global tungsten supply chains. Bloomberg's South Korea-based reporter Hyunbin Kim cited a blog post by Almonty CEO Lewis Black, which revealed that the miner's flagship Sangdong tungsten processing plan",
@@ -1840,6 +2090,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/new-israeli-govt-pushes-3-year-mandatory-draft-just-after-exempting-ultra-orthodox",
+"title": "New Israeli Govt Pushes 3-Year Mandatory Draft, Just After Exempting Ultra-Orthodox From Army",
+"desc": "New Israeli Govt Pushes 3-Year Mandatory Draft, Just After Exempting Ultra-Orthodox From Army Via Middle East Eye Israeli Defense Minister Avigdor Liberman said on Sunday that he would seek to extend mandatory military service to 36 months , hours after the government unanimously approved a framework for granting conscription exemptions to ultra-Orthodox Jewish religious students . The decision co",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-22T01:30:00+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/russia-denies-sabotaging-serbian-plant-blasts-western-infowar-narrative",
 "title": "Russia Denies Sabotaging Serbian Plant, Blasts Western InfoWar",
 "desc": "Russia Denies Sabotaging Serbian Plant, Blasts Western InfoWar We highlighted earlier that major mainstream US news reports are citing Washington officials who say US intelligence agencies have concluded Russia's military intelligence service was responsible for the destruction of Serbia's Prva Iskra-Namenska Proizvodnja weapons plant over a week ago. The December 12 explosions marked one of the B",
@@ -1900,6 +2160,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.zerohedge.com/markets/ex-wto-deputy-chief-china-has-severely-undermined-system-it-joined-25-years-ago",
+"title": "Ex-WTO Deputy Chief: China Has \"Severely Undermined\" The System It Joined 25 Years Ago",
+"desc": "Ex-WTO Deputy Chief: China Has \"Severely Undermined\" The System It Joined 25 Years Ago Authored by Jarvis Lim via The Epoch Times , This abuse of open trade will likely push more countries to gradually form economic and tech alliances that leave China out, one expert said. If the Chinese regime keeps breaking its World Trade Organization (WTO) commitments, dumping overcapacity and disguising where",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-22T02:20:00+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
 "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
 "desc": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100 US futures are higher as last week's violent AI rebound rolls into the holiday-shortened week, led by Alphabet after rave early reviews of Google's new Gemini Helium model, while traders shrug off the Senate's unanimous passage of tougher China chip export curbs (the House votes later today) and yet anothe",
@@ -1907,6 +2177,16 @@
 "grp": "fringe",
 "pub": "2026-12-21T13:00:21+00:00",
 "seen": "2026-12-21T17:04:23.623813+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.zerohedge.com/markets/great-american-office-fire-sale-320m-minneapolis-skyscraper-sells-price-mcmansion",
+"title": "The Great American Office Fire Sale: $320M Minneapolis Skyscraper Sells For Price Of A McMansion",
+"desc": "The Great American Office Fire Sale: $320M Minneapolis Skyscraper Sells For Price Of A McMansion The great American office fire sale keeps getting hotter. If one city in America offers a glimpse of the sheer scale of wealth destruction unfolding across the nation's troubled commercial real estate market, it's Minneapolis . Nightingale Associates , a self-described global management consultancy tha",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-22T00:40:00+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -1970,6 +2250,16 @@
 "day": "2026-12-21"
 },
 {
+"link": "https://www.zerohedge.com/political/american-airlines-silent-leaked-memo-banning-santa-hats-spreads-online",
+"title": "American Airlines Silent As Leaked Memo Banning Santa Hats Spreads Online",
+"desc": "American Airlines Silent As Leaked Memo Banning Santa Hats Spreads Online American Airlines flight attendants are barred from wearing Santa hats, holiday brooches and Christmas socks with their uniforms , according to an undated, purported internal memo that spread online over the weekend. American has not said whether the memo is genuine. American Airlines just sent this to staff Christmas appare",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-22T02:45:00+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
+"day": "2026-12-21"
+},
+{
 "link": "https://www.zerohedge.com/political/aoc-celebrated-losing-40000-amazon-jobs-now-mamdani-coming-5000-more",
 "title": "AOC Celebrated Losing Up To 40,000 Amazon Jobs, Now Mamdani Is Coming For 5,000 More",
 "desc": "AOC Celebrated Losing Up To 40,000 Amazon Jobs, Now Mamdani Is Coming For 5,000 More Authored by Jonathan Turley via JonathanTurley.org , Below is my column on recent Democratic moves that will destroy jobs in the name of protecting workers. It is a familiar pattern that has repeated itself around the country as socialist and democratic politicians \"help\" the working class by killing jobs and econ",
@@ -2017,6 +2307,16 @@
 "grp": "fringe",
 "pub": "2026-12-21T10:45:00+00:00",
 "seen": "2026-12-21T13:27:00.162246+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.zerohedge.com/political/gop-rep-fantasizes-about-kicking-massies-ass-house-floor-over-melania-epstein-remark",
+"title": "GOP Rep. Fantasizes About 'Kicking Massie's Ass On The House Floor' Over Melania-Epstein Remark",
+"desc": "GOP Rep. Fantasizes About 'Kicking Massie's Ass On The House Floor' Over Melania-Epstein Remark The Republican civil war over the Epstein files has officially reached the \"kicking his ass on the House floor\" stage. Outgoing Rep. Derrick Van Orden (R-WI) unloaded on Rep. Thomas Massie (R-KY) Monday over the Kentucky congressman's suggestion that the Epstein files contain something embarrassing abou",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-22T01:55:00+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -2077,6 +2377,16 @@
 "grp": "fringe",
 "pub": "2026-12-21T20:50:00+00:00",
 "seen": "2026-12-22T01:28:12.153935+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.zerohedge.com/political/no-rubio-admits-us-no-closer-ending-iran-war-two-more-ships-burn-hormuz",
+"title": "\"No\": Rubio Admits US Is No Closer To Ending Iran War As Two More Ships Burn In Hormuz",
+"desc": "\"No\": Rubio Admits US Is No Closer To Ending Iran War As Two More Ships Burn In Hormuz Secretary of State Marco Rubio says the US is no closer to resolving the Iran war , now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire. Secretary of State Marco Rubio at the 2026 G20 Leaders’",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-22T03:35:00+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
@@ -2147,6 +2457,16 @@
 "grp": "fringe",
 "pub": "2026-12-21T22:40:00+00:00",
 "seen": "2026-12-22T01:28:12.153935+00:00",
+"day": "2026-12-21"
+},
+{
+"link": "https://www.zerohedge.com/technology/commerce-evict-chinese-renters-us-data-centers-and-neocloud-rents-are-next",
+"title": "Commerce To Evict Chinese Renters From US Data Centers, And Neocloud Rents Are Next",
+"desc": "Commerce To Evict Chinese Renters From US Data Centers, And Neocloud Rents Are Next Four weeks ago, when Washington's first cloud rule had just sent a few hundred thousand orphaned GPUs looking for a new home, we laid out four ways it could end . The fourth was that Chinese demand would simply move to US soil, where the rule didn't reach, and the thing to watch was a follow-up rule covering US dat",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-22T03:58:11+00:00",
+"seen": "2026-12-22T05:09:52.622265+00:00",
 "day": "2026-12-21"
 },
 {
