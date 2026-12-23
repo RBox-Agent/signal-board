@@ -1,5 +1,15 @@
 [
 {
+"link": "https://activistpost.com/the-chaos-is-real-but-so-is-your-power-to-rise-above-it/",
+"title": "The Chaos Is Real … But So Is Your Power to Rise Above It",
+"desc": "Navigating the Chaos I look at the world in 2026 and I see the chaos everywhere. The American empire is ending in poverty and despair, as I have covered in numerous articles [1]. French trade unions have been coordinating nationwide strikes amid what analysts describe as a far-left revolution, and […] The post The Chaos Is Real … But So Is Your Power to Rise Above It appeared first on Activist Pos",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-23T11:00:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
 "link": "https://dailysceptic.org/2026/12/23/has-ed-miliband-really-become-pragmatic-on-net-zero/",
 "title": "Has Ed Miliband Really Become “Pragmatic” on Net Zero?",
 "desc": "Ed Miliband has dropped his opposition to the reversal of Net Zero policies and is now \"a lot more pragmatic\", having \"carved out a niche on the world stage\", it's reported. Forgive me for being sceptical, says Ben Pile. The post Has Ed Miliband Really Become “Pragmatic” on Net Zero? appeared first on The Daily Sceptic .",
@@ -7,6 +17,46 @@
 "grp": "fringe",
 "pub": "2026-12-23T07:00:00+00:00",
 "seen": "2026-12-23T09:07:56.061505+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://dailysceptic.org/2026/12/23/the-ghost-of-covid-christmas-past/",
+"title": "The Ghost of Covid Christmas Past",
+"desc": "Cast your mind back to December 2020. The UK was under strict tiered lockdown, the Rule of Six was in force, Matt Hancock was interfering in our sex lives – and in Joanna Gray's village, a secret Nativity was underway. The post The Ghost of Covid Christmas Past appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-23T09:00:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://dailysceptic.org/2026/12/23/your-dishwasher-will-tell-you-off-for-breaching-net-zero-rules-under-burnhams-brexit-reset/",
+"title": "Your Dishwasher Will Tell You Off for Breaching Net Zero Rules Under Burnham’s Brexit Reset",
+"desc": "Dishwashers will 'tell off' their owners for failing to use the eco setting under EU Net Zero rules that Britain faces being forced to accept as part of Andy Burnham's Brexit reset. The post Your Dishwasher Will Tell You Off for Breaching Net Zero Rules Under Burnham’s Brexit Reset appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-23T11:24:29+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://fullfact.org/immigration/telegraph-reform-rejoining-the-EU-two-million-small-boat-migrants/",
+"title": "Would rejoining the EU lead to two million more ‘small boat migrants’?",
+"desc": "The Telegraph has corrected an article which inaccurately described Reform UK analysis, though the estimate the analysis actually made is itself unreliable.",
+"src": "Full Fact",
+"grp": "fact",
+"pub": "2026-12-23T13:03:42+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://fullfact.org/politics/naz-shah-mp-grooming-gangs-wrongly-attributed-quote-repeat/",
+"title": "Labour MP didn’t say this about victims of grooming gangs",
+"desc": "",
+"src": "Full Fact",
+"grp": "fact",
+"pub": "2026-12-23T12:48:21+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
 "day": "2026-12-23"
 },
 {
@@ -20,6 +70,16 @@
 "day": "2026-12-23"
 },
 {
+"link": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
+"title": "A Flying Whale, Some Strings Attached",
+"desc": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-23T12:00:20+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
 "link": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
 "title": "Crashing the Bird Feeder Party",
 "desc": "In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated). He adapted a 3D printed …read more",
@@ -27,6 +87,26 @@
 "grp": "cyber",
 "pub": "2026-12-23T09:00:31+00:00",
 "seen": "2026-12-23T09:07:56.061505+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+"title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+"desc": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-23T12:16:48+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+"title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+"desc": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-23T12:56:04+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
 "day": "2026-12-23"
 },
 {
@@ -40,6 +120,36 @@
 "day": "2026-12-23"
 },
 {
+"link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+"title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+"desc": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-23T11:41:17+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+"title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+"desc": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-23T12:09:21+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+"title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+"desc": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-23T10:00:46+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
 "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
 "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
 "desc": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
@@ -50,6 +160,16 @@
 "day": "2026-12-23"
 },
 {
+"link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+"title": "Why Helpdesk Verification Has to Work Both Ways",
+"desc": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-23T11:43:04+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
 "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
 "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
 "desc": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
@@ -57,6 +177,46 @@
 "grp": "cyber",
 "pub": "2026-12-23T08:30:49+00:00",
 "seen": "2026-12-23T09:07:56.061505+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+"title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+"desc": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-23T09:34:17+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+"title": "Financial services giant Voya discloses data breach affecting advisors",
+"desc": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-23T10:40:05+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows",
+"title": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
+"desc": "The Office of the Director of National Intelligence released a ruling finding FBI searches of intercepted communications broke FISA Section 702 rules.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-23T10:08:24+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
+"title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
+"desc": "As Mike Waltz leaves the United Nations for the White House, he warns no options are off the table on Cuba, citing Russian and Chinese intelligence sites.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-23T11:27:48+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
 "day": "2026-12-23"
 },
 {
@@ -110,6 +270,56 @@
 "day": "2026-12-23"
 },
 {
+"link": "https://www.snopes.com/collections/christmas-rumors-collection/",
+"title": "Check the halls with these 8 Christmas rumors",
+"desc": "From claims about Christmas treats and decorations to rumors surrounding Santa's reindeer, these stories will help make the season bright.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-23T12:00:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.survivopedia.com/the-evergreen-on-your-doorstep-is-medicine/",
+"title": "The Evergreen On Your Doorstep Is Medicine",
+"desc": "Tonight millions of American families will gather around an evergreen without giving much thought to what grows on its branches. A few centuries ago those same green needles could mean the difference between surviving a winter and dying of a disease that killed sailors, explorers and settlers by the thousand. Long before anybody knew what […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-23T11:26:29+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/texas-churches-nuns-amish-other-christians-still-fighting/",
+"title": "Texas Churches, Nuns, the Amish and Other Christians Still Fighting Biden and Obama-Era Religious Freedom Cases",
+"desc": "Despite leading what is arguably the most openly Christian administration in 200 years, creating a federal task force to root out anti-Christian bias and reversing Biden policies that targeted believers, President Trump has not been able to end every legal fight that began under Biden and Obama. The post Texas Churches, Nuns, the Amish and Other Christians Still Fighting Biden and Obama-Era Religi",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-23T13:15:03+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/what-does-that-have-do-affordability-rep-pete/",
+"title": "‘WHAT DOES THAT HAVE TO DO WITH AFFORDABILITY? Rep. Pete Sessions Slams Incoming Impeachment Circus in the 120th Congress (EXCLUSIVE)",
+"desc": "Rep. The post ‘WHAT DOES THAT HAVE TO DO WITH AFFORDABILITY? Rep. Pete Sessions Slams Incoming Impeachment Circus in the 120th Congress (EXCLUSIVE) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-23T13:00:58+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+"title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+"desc": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-23T11:00:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
 "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
 "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
 "desc": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
@@ -117,6 +327,26 @@
 "grp": "cyber",
 "pub": "2026-12-23T07:00:00+00:00",
 "seen": "2026-12-23T09:07:56.061505+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.zerohedge.com/commodities/beijing-weighs-nuclear-option-us-chip-war-possible-outright-rare-earth-export-ban",
+"title": "Beijing Weighs Nuclear Option In US Chip War: Possible Outright Rare Earth Export Ban",
+"desc": "Beijing Weighs Nuclear Option In US Chip War: Possible Outright Rare Earth Export Ban President Trump warned that the deterioration in US-China relations could shift into high gear. On Tuesday, Trump told The Wall Street Journal that signing the bill restricting exports of advanced AI chips and semiconductor manufacturing equipment to China would \" likely cause a large-scale trade war, and worse .",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T12:10:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.zerohedge.com/energy/germanys-gas-tanks-are-just-44-full-and-american-lng-bailing-europe-out",
+"title": "Germany's Gas Tanks Are Just 44% Full, And American LNG Is Bailing Europe Out",
+"desc": "Germany's Gas Tanks Are Just 44% Full, And American LNG Is Bailing Europe Out Authored by Tsvetana Paraskova via OilPrice.com , Europe's benchmark natural gas prices hovered around a four-month low early on Tuesday, as lower Asian LNG demand and record LNG shipments into Europe ease concerns about immediate supply . The front-month price at the Dutch Title Transfer Facility (TTF) , the benchmark f",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T11:30:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
 "day": "2026-12-23"
 },
 {
@@ -140,6 +370,36 @@
 "day": "2026-12-23"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/hundreds-troops-bound-guantanamo-cubas-economy-shrinks-12",
+"title": "Hundreds Of Troops Bound For Guantánamo As Cuba's Economy Shrinks 12%",
+"desc": "Hundreds Of Troops Bound For Guantánamo As Cuba's Economy Shrinks 12% Authored by Charles Kennedy via OilPrice.com , Washington Moves Against Cuba's Solar Supply The State Department on Friday sanctioned two companies that import Chinese solar panels into Cuba, where solar has kept roughly a fifth of the island's electricity running through nearly a year of U.S. fuel blockade . In the same week, d",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T13:10:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/meet-chinese-science-satellite-did-something-no-us-satellite-ever-has",
+"title": "Meet The Chinese 'Science' Satellite That Did Something No US Satellite Ever Has",
+"desc": "Meet The Chinese 'Science' Satellite That Did Something No US Satellite Ever Has China launched Shiyan-33 in March as a test satellite for space environment experiments. In late October, according to three people familiar with the test who spoke to Reuters , it fired a projectile at a missile launched from Earth - the first publicly known attempt by any country to shoot down a missile from orbit. ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T12:15:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/we-are-being-completely-surveilled-afd-leader-alice-weidel-says-german-spies-read-all",
+"title": "\"We Are Being Completely Surveilled\": AfD Leader Alice Weidel Says German Spies Read All Her Emails",
+"desc": "\"We Are Being Completely Surveilled\": AfD Leader Alice Weidel Says German Spies Read All Her Emails Authored by Remix News Staff via Remix News , Alternative for Germany (AfD) co-leader Alice Weidel is warning that Germany's powerful domestic intelligence agency, the Federal Office for the Protection of the Constitution (BfV), is comprehensively monitoring her private communications , including ta",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T10:00:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/why-did-bbc-bury-slur-killer-screamed-he-stabbed-mother-four",
 "title": "Why Did The BBC Bury The Slur A Killer Screamed As He Stabbed A Mother Of Four?",
 "desc": "Why Did The BBC Bury The Slur A Killer Screamed As He Stabbed A Mother Of Four? Authored by Brendan O'Neill via Spiked , Imagine if a black woman was murdered in the street by a white man calling her a 'dirty stinking black whore'. Then imagine if the BBC, in its coverage of this atrocity, neglected to mention the racist insult. Imagine if it breezily glossed over the fact that the last thing this",
@@ -147,6 +407,16 @@
 "grp": "fringe",
 "pub": "2026-12-23T08:30:00+00:00",
 "seen": "2026-12-23T09:07:56.061505+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.zerohedge.com/markets/britain-fought-hide-data-foreigners-behind-nearly-1-3-sex-assaults-women",
+"title": "Britain Fought To Hide This Data... Foreigners Behind Nearly 1 In 3 Sex Assaults On Women",
+"desc": "Britain Fought To Hide This Data... Foreigners Behind Nearly 1 In 3 Sex Assaults On Women Foreign nationals were behind nearly one in three convictions for sexual assault on a woman in England and Wales last year , and a quarter of convictions for raping a woman, according to Ministry of Justice figures the government spent 18 months trying to keep from the public. The ministry published the Polic",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T11:53:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
 "day": "2026-12-23"
 },
 {
@@ -167,6 +437,36 @@
 "grp": "fringe",
 "pub": "2026-12-23T06:00:00+00:00",
 "seen": "2026-12-23T09:07:56.061505+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.zerohedge.com/political/fly-without-fear-if-youre-here-illegally-rep-jayapals-new-airport-bill-make-our-airports",
+"title": "Fly Without Fear, If You're Here Illegally: Rep. Jayapal's New Airport Bill To Make Our Airports Less Safe",
+"desc": "Fly Without Fear, If You're Here Illegally: Rep. Jayapal's New Airport Bill To Make Our Airports Less Safe Authored by Amy Curtis via Townhall , As part of the Democrats' ongoing war against ICE and immigration enforcement, Rep . Pramila Jayapal has introduced a bill that would bar ICE from operating at our airports without a judicial warrant tied to a felony conviction . So while we Americans nee",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T12:25:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.zerohedge.com/technology/sharkninja-sinks-fda-sounds-alarm-over-tiktok-viral-red-light-masks-linked-burns",
+"title": "SharkNinja Sinks As FDA Sounds Alarm Over TikTok-Viral Red Light Masks Linked To Burns, Blisters",
+"desc": "SharkNinja Sinks As FDA Sounds Alarm Over TikTok-Viral Red Light Masks Linked To Burns, Blisters SharkNinja, the consumer appliance company that has made a name for itself in American households by selling cheaper alternatives to Dyson's premium vacuum cleaners and hair dryers, now finds itself in the crosshairs of federal regulators . The US Food and Drug Administration announced Tuesday that it ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T12:55:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
+"day": "2026-12-23"
+},
+{
+"link": "https://www.zerohedge.com/weather/sudden-forecast-shift-puts-mid-atlantic-snow-back-play-christmas-morning",
+"title": "Sudden Forecast Shift Puts Mid-Atlantic Snow Back In Play For Christmas Morning",
+"desc": "Sudden Forecast Shift Puts Mid-Atlantic Snow Back In Play For Christmas Morning A massive storm system will begin organizing later today, unleashing everything from accumulating snow across the Plains and Midwest to severe thunderstorms and flash flooding across the Deep South, followed by heavy rainfall along the Interstate 95 corridor into the Mid-Atlantic and Northeast. This multi-day storm sys",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-23T12:40:00+00:00",
+"seen": "2026-12-23T13:24:14.257564+00:00",
 "day": "2026-12-23"
 }
 ]
