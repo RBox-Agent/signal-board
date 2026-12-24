@@ -1,5 +1,25 @@
 [
 {
+"link": "https://21stcenturywire.com/2026/12/24/the-israel-lobby-france-refuses-to-see/",
+"title": "The Israel Lobby France Refuses to See",
+"desc": "Freddie Ponton | ELNET courts French politicians before presidential election while off the foreign influence register.",
+"src": "21st Century Wire",
+"grp": "fringe",
+"pub": "2026-12-24T12:51:43+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://activistpost.com/eu-announces-digital-euro-deal-lays-groundwork-for-future-offline-payments/",
+"title": "EU announces digital euro deal, lays groundwork for future offline payments",
+"desc": "Paying for groceries or a morning coffee across Europe using a free, official digital wallet that requires no transaction fees and no internet connection is moving closer to reality. On Thursday, European Union lawmakers announced a landmark political agreement to create a digital version of the euro, aiming to modernize […] The post EU announces digital euro deal, lays groundwork for future offli",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-24T10:53:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
 "link": "https://dailysceptic.org/2026/12/24/oxfords-plan-to-charge-oil-and-gas-companies-to-capture-carbon-is-economically-illiterate/",
 "title": "Oxford’s Plan to Charge Oil and Gas Companies to Capture Carbon is Economically Illiterate",
 "desc": "Oxford climate scientist Prof Myles Allen has come up with an economically illiterate scheme to charge oil and gas producers to capture carbon. The impact on energy costs would be catastrophic, says Tilak Doshi. The post Oxford’s Plan to Charge Oil and Gas Companies to Capture Carbon is Economically Illiterate appeared first on The Daily Sceptic .",
@@ -7,6 +27,36 @@
 "grp": "fringe",
 "pub": "2026-12-24T07:00:00+00:00",
 "seen": "2026-12-24T09:09:43.972955+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://dailysceptic.org/2026/12/24/the-daily-sceptic-christmas-appeal-5/",
+"title": "The Daily Sceptic Christmas Appeal",
+"desc": "Year-round access to the premium version of the Daily Sceptic costs just £50 – a third of Burnham's planned BBC poll tax. For that (or £5/month) you get our paywalled articles, extended podcast and other perks. The post The Daily Sceptic Christmas Appeal appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-24T09:00:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://dailysceptic.org/2026/12/24/very-queer-christmas-events-accused-of-hijacking-festive-season/",
+"title": "“Very Queer Christmas” Events Accused of Hijacking Festive Season",
+"desc": "A cathedral that hosted a \"very queer Christmas\" event has been accused of allowing the birth of Jesus to be \"hijacked\". The post “Very Queer Christmas” Events Accused of Hijacking Festive Season appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-24T11:32:19+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://dailysceptic.org/2026/12/24/well-rested-andy-burnham-living-his-best-life-watching-everton-while-louise-haigh-does-the-hard-yards-say-allies-of-pms-deputy-in-explosive-claims-that-threaten-a-rift-in-labour/",
+"title": "Well-Rested Andy Burnham “Living His Best Life Watching Everton” While Louise Haigh “Does the Hard Yards”, Say Allies of PM’s Deputy in Explosive Claims That Threaten a Rift in Labour",
+"desc": "A well-rested Andy Burnham is \"living his best life\" watching Everton while his de facto deputy Louise Haigh does the \"hard yards\" in Government, according to explosive new claims that threaten a rift at the top of Labour. The post Well-Rested Andy Burnham “Living His Best Life Watching Everton” While Louise Haigh “Does the Hard Yards”, Say Allies of PM’s Deputy in Explosive Claims That Threaten a",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-24T13:00:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
 "day": "2026-12-24"
 },
 {
@@ -30,6 +80,36 @@
 "day": "2026-12-24"
 },
 {
+"link": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
+"title": "The Voyager 1 Spacecraft Returns Science Data Again",
+"desc": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-24T12:00:43+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://leadstories.com/analysis/2026/12/analysis-top-debunks-of-2026.html",
+"title": "Lead Stories' Top Debunks Of 2026: AI, Epstein, Fake Documents, ICE And Elections",
+"desc": "Another year has gone by and the internet certainly hasn't stopped producing fake news, hoaxes, disinformation, false rumors, misinterpreted satire and other things that weren't entirely true or real. To say nothing about the endless rivers of AI-generated slop content....",
+"src": "Lead Stories",
+"grp": "fact",
+"pub": "2026-12-24T11:26:48+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+"title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+"desc": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-24T09:24:16+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
 "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
 "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
 "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
@@ -50,6 +130,96 @@
 "day": "2026-12-24"
 },
 {
+"link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+"title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+"desc": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-24T09:24:19+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+"title": "MongoDB warns of critical flaw enabling admin password resets",
+"desc": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-24T09:49:51+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+"title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+"desc": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-24T10:50:25+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+"title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+"desc": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-24T13:02:50+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.darknet.org.uk/2026/12/gta-6-leak-arion-kurtaj-fire-stickler/",
+"title": "GTA 6 Leak – Arion Kurtaj, the Fire Stick and the Hotel TV",
+"desc": "Arion Kurtaj was found unfit to plead in 2023, so a jury decided whether he did the acts behind the GTA 6 leak, not whether he was guilty. A summary of the Stickler Files episode on the hospital order, the appeal, his 2026 guilty pleas and the seven-year sentence.",
+"src": "darknet.org.uk",
+"grp": "cyber",
+"pub": "2026-12-24T09:45:46+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.foxnews.com/media/florida-gov-elect-byron-donalds-recounts-past-arrests-faith-changed-life",
+"title": "Florida Gov.-elect Byron Donalds recounts past arrests and how faith changed his life",
+"desc": "Byron Donalds tells Sean Hannity that a spiritual awakening in a Cracker Barrel parking lot turned his life around after a marijuana arrest and financial troubles.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-24T11:00:59+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.foxnews.com/opinion/america-faces-new-opportunity-reshape-relations-cuba",
+"title": "After nearly 70 years, America faces a new opportunity to reshape relations with Cuba",
+"desc": "With Venezuela's subsidies gone and China hesitant, Cuba faces an economic stranglehold the Trump administration could leverage to end communist rule.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-24T12:00:29+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.foxnews.com/opinion/tom-cotton-sounds-warning-china-future-of-american-ai",
+"title": "Tom Cotton sounds a new warning about China and the future of American AI",
+"desc": "Sen. Cotton warns Chinese Communist Party spies may target United States AI labs this Christmas as the House passes new export controls 331-0.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-24T10:00:03+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.foxnews.com/us/luigi-mangione-bizarre-stop-private-airport-ceo-assassination-former-nypd-official-reveals",
+"title": "Luigi Mangione made bizarre stop at private airport after CEO assassination, former NYPD official reveals",
+"desc": "Former NYPD Chief John Chell says Luigi Mangione took a cab to a private airport with no plane ticket while fleeing after killing Brian Thompson.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-24T11:00:29+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
 "link": "https://www.globalresearch.ca/this-weeks-most-popular-articles-235/5949106",
 "title": "This Week’s Most Popular Articles",
 "desc": "EU-NATO “Sleepwalking into a Devastating Conflict” with Russia. They Won’t be Ready for War, Even in 10 Years Drago Bosnic , December 12, 2026 “The Israeli Dream”: The Criminal Roadmap Towards “Greater Israel”? U.S. “Failed Redrawing” of the Middle East … The post This Week’s Most Popular Articles appeared first on Global Research .",
@@ -60,6 +230,96 @@
 "day": "2026-12-24"
 },
 {
+"link": "https://www.snopes.com/articles/474672/eric-trump-humanoid-robots-gaza/",
+"title": "Does Eric Trump-backed startup plan to send humanoid robots to Gaza?",
+"desc": "The company, Foundation Future Industries, has explicitly marketed itself for military purposes.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-24T11:00:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.snopes.com/fact-check/pope-john-paul-ii-epstein-maxwell/",
+"title": "Examining photo showing Pope John Paul II with Epstein, Ghislaine Maxwell",
+"desc": "The old photo resurfaced as Trump attempted to block a bill forcing the release of more Epstein records.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-24T12:30:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/",
+"title": "Will TikTok allow AI training on user content? What terms of service say",
+"desc": "Content from U.S. users might already be used to train AI models. Posts from users outside the country will soon follow.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-24T13:19:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.snopes.com/news/2026/12/24/bob-cratchit-christmas-carol-salary/",
+"title": "Did 'Christmas Carol' character Bob Cratchit make more than US minimum wage? We ran the numbers",
+"desc": "Converting 1840s British currency to modern American dollars yields little to no concrete information without adequate context.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-24T13:17:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.snopes.com/news/2026/12/24/congress-work-hours-snap/",
+"title": "Claim comparing Congress work hours to SNAP requirements lacks context",
+"desc": "The Supplemental Nutrition Assistance Program generally requires most able-bodied adults to work at least 30 hours a week to receive food stamps.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-24T12:00:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/let-freedom-ring-exclusive-interview-m-taylor-director/",
+"title": "LET FREEDOM RING! Exclusive Interview with M.A. Taylor, Director of ‘Spirit of 1776 at Freedom Plaza’ Sculptural Exhibit in Washington, DC and FBI Director Patel’s ‘Government Gangsters’ Film",
+"desc": "The White House Task Force on Celebrating America's 250th Birthday (Freedom 250) and the National Park Service's \"Spirit of 1776 at Freedom Plaza\" sculptural exhibit in Washington, DC commemorate six months since its historic grand opening to the general public. The post LET FREEDOM RING! Exclusive Interview with M.A. Taylor, Director of ‘Spirit of 1776 at Freedom Plaza’ Sculptural Exhibit in Wash",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-24T13:00:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/terrifying-scene-miami-heat-dancer-appears-suffer-severe/",
+"title": "TERRIFYING SCENE: Miami Heat Dancer Appears to Suffer Severe Medical Emergency, Collapses Mid-Routine During Live NBA Halftime Show (VIDEO)",
+"desc": "A terrifying scene unfolded Wednesday night during an NBA game between the Miami Heat and the Chicago Bulls at the Kaseya Center in Miami, Florida. The post TERRIFYING SCENE: Miami Heat Dancer Appears to Suffer Severe Medical Emergency, Collapses Mid-Routine During Live NBA Halftime Show (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-24T13:15:09+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/my-door-always-open-afd-premier-responds-after-catholic-church-pulls-its-star-singers",
+"title": "\"My Door Is Always Open\": AfD Premier Responds After Catholic Church Pulls Its Star Singers",
+"desc": "\"My Door Is Always Open\": AfD Premier Responds After Catholic Church Pulls Its Star Singers Authored by Remix News Staff via Remix News , In a sharp departure from longstanding tradition, the Catholic Diocese of Magdeburg will not send its \"Star Singer\" (\"Sternsinger\") groups to the State Chancellery of Saxony-Anhalt to sing this Epiphany season. The Church explicitly stated the reason behind the ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-24T11:55:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/pig-jaws-burning-shoes-polished-silver-old-europes-christmas-demon-defenses",
+"title": "Pig Jaws, Burning Shoes, & Polished Silver: Old Europe's Christmas Demon Defenses",
+"desc": "Pig Jaws, Burning Shoes, & Polished Silver: Old Europe's Christmas Demon Defenses Authored by Gerry Bowler via The Epoch Times , In Shakespeare's Hamlet , Marcellus, referring to the royal ghost, says: \"It faded on the crowing of the cock./Some say that ever 'gainst that season comes/Wherein our Saviour's birth is celebrated,/The bird of dawning singeth all night long:/And then, they say, no spiri",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-24T10:45:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/polands-president-vetoes-bill-letting-minister-silence-outlets-freezing-their-payroll",
 "title": "Poland's President Vetoes Bill Letting Minister Silence Outlets By Freezing Their Payroll",
 "desc": "Poland's President Vetoes Bill Letting Minister Silence Outlets By Freezing Their Payroll Authored by Cindy Harper via Reclaim The Net , The bill's language about inauthentic influence leaves one awkward question: who gets to define it. Poland's President Karol Nawrocki has refused to sign a bill that would have given one minister the power to cut a newsroom off from its money first , and let a co",
@@ -67,6 +327,16 @@
 "grp": "fringe",
 "pub": "2026-12-24T06:00:00+00:00",
 "seen": "2026-12-24T09:09:43.972955+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/president-trump-hails-christmas-truce-holding-russia-charges-ukraine-major-breaches",
+"title": "President Trump Hails Christmas Truce Holding As Russia Charges Ukraine With Major Breaches",
+"desc": "President Trump Hails Christmas Truce Holding As Russia Charges Ukraine With Major Breaches The first of three US-brokered holiday Ukraine war ceasefires has gone into effect Thursday, having stated at midnight ; however, there are already significant accusations of each side having violated it . Two people were killed, and another six were injured in Russia's Rostov and Bryansk regions overnight ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-24T12:40:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
 "day": "2026-12-24"
 },
 {
@@ -90,6 +360,16 @@
 "day": "2026-12-24"
 },
 {
+"link": "https://www.zerohedge.com/markets/echoes-wwii-death-western-autos-paves-way-wartime-factory-conversions",
+"title": "Echoes Of WWII: Death Of Western Autos Paves Way For Wartime Factory Conversions",
+"desc": "Echoes Of WWII: Death Of Western Autos Paves Way For Wartime Factory Conversions A pattern is emerging across the Western world : a deepening automotive downturn is freeing up excess industrial capacity that could be repurposed to produce missiles, bombs, drones, interceptor missiles, and other weapons ahead of a highly anticipated rearmament supercycle next year. The latest example comes from Ger",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-24T12:20:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
 "link": "https://www.zerohedge.com/markets/trump-has-no-immediate-plan-hit-iran-his-embassies-want-americans-know-where-nearest",
 "title": "Trump Has \"No Immediate Plan\" To Hit Iran... His Embassies Want Americans To Know Where The Nearest Shelter Is",
 "desc": "Trump Has \"No Immediate Plan\" To Hit Iran... His Embassies Want Americans To Know Where The Nearest Shelter Is U.S. embassies across the Middle East warned Americans on Tuesday that hostilities with Iran and the Houthis \"have the potential to escalate rapidly,\" and told them to plan for attacks, canceled flights and closed airspace. Hours later, President Trump said he has \"no immediate plan\" to s",
@@ -107,6 +387,26 @@
 "grp": "fringe",
 "pub": "2026-12-24T07:00:00+00:00",
 "seen": "2026-12-24T09:09:43.972955+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.zerohedge.com/political/bundestag-passes-mass-logging-every-german-internet-users-connections-suspect-or-not",
+"title": "Bundestag Passes Mass-Logging Of Every German Internet User's Connections, Suspect Or Not",
+"desc": "Bundestag Passes Mass-Logging Of Every German Internet User's Connections, Suspect Or Not Authored by Ken Macon via Reclaim The Net , Germany's internet access providers will be forced to keep a log of IP addresses , with port numbers if needed, a connection ID, a user ID, and the start and end of each assignment to the second, time zone included, for three months - and they will have to do this f",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-24T09:15:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
+"day": "2026-12-24"
+},
+{
+"link": "https://www.zerohedge.com/political/secret-court-found-fbi-quietly-searched-americans-books-and-nobody-told-you-until-after",
+"title": "Secret Court Found FBI Quietly Searched Americans Off The Books, And Nobody Told You Until After The Vote",
+"desc": "Secret Court Found FBI Quietly Searched Americans Off The Books, And Nobody Told You Until After The Vote FBI tools searched warrantless surveillance data, sometimes for Americans, without properly recording the searches, according to a secret court ruling released Monday. The Senate had voted 73-25 to renew the program just one day earlier. Judge Anthony Trenga of the Foreign Intelligence Surveil",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-24T10:00:00+00:00",
+"seen": "2026-12-24T13:23:50.477719+00:00",
 "day": "2026-12-24"
 }
 ]
