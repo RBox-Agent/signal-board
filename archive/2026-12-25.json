@@ -1,0 +1,112 @@
+[
+{
+"link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+"title": "Clamshell iBook G3 Gets Display Upgrade",
+"desc": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-25T06:00:03+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+"title": "Experimental Demonstration of Electron–Photon Entanglement",
+"desc": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-25T09:00:01+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+"title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+"desc": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-25T05:46:28+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+"title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+"desc": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-25T06:09:38+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+"title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+"desc": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-25T06:53:34+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death",
+"title": "Clint Eastwood's son breaks silence following legendary actor's death",
+"desc": "Scott Eastwood broke his silence on social media on Christmas Eve after his father Clint Eastwood died at 96, thanking fans for the support his family has received.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-25T06:21:08+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/christmas-fear-syrias-ancient-christian-community",
+"title": "A Christmas Of Fear For Syria's Ancient Christian Community",
+"desc": "A Christmas Of Fear For Syria's Ancient Christian Community There are once again reports of anti-Christian attacks emerging out of Syria this week. Since Syrian al-Qaeda (Nusra/Hayat Tahrir al Sham) founder Ahmed al-Sharaa (aka Jolani) came to power after Assad was ousted in December 2024, more and more Christians have been kidnapped or killed , and churches have been bombed or in other cases vand",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T05:35:00+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/concrete-blocks-and-police-patrols-what-christmas-europe-looks-now",
+"title": "Concrete Blocks And Police Patrols: This Is What Christmas In Europe Looks Like Now",
+"desc": "Concrete Blocks And Police Patrols: This Is What Christmas In Europe Looks Like Now Authored by Etienne Fauchaire via The Epoch Times , As in other European cities, Paris Christmas markets are under heightened security this holiday season as France's interior minister warns that the terrorist threat remains high and persistent . On Dec. 22, Interior Minister Laurent Nuñez urged prefects, the state",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T06:20:00+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/medical/cdc-tells-doctors-nationwide-take-sexual-histories-newer-monkeypox-strain-spreads",
+"title": "CDC Tells Doctors Nationwide To Take Sexual Histories As Newer Monkeypox Strain Spreads",
+"desc": "CDC Tells Doctors Nationwide To Take Sexual Histories As Newer Monkeypox Strain Spreads A newer strain of monkeypox is overtaking the one behind the 2022 outbreak, and it is now spreading inside the United States among people who haven't recently traveled abroad , the CDC warned Monday . The agency counts more than 360 lab-confirmed cases in 31 states and Puerto Rico, more than 300 of them since J",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T07:00:00+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/political/britain-has-knife-crime-problem-naturally-government-coming-your-silverware",
+"title": "Britain Has A Knife Crime Problem. Naturally, The Government Is Coming For Your Silverware",
+"desc": "Britain Has A Knife Crime Problem. Naturally, The Government Is Coming For Your Silverware Authored by Noel Yaxley via Blaze Media , Less than six months into his premiership, Andy Burnham is already rolling out radical reforms to give what he calls \"hope\" to Britain's long-suffering citizenry. One such proposal is a \"world-leading licensing regime\" for knife sellers . As with Australia's under-16",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T07:40:00+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/political/epstein-had-rooms-ready-andrews-bodyguards-and-scotland-yard-has-asked-them-what-they-saw",
+"title": "Epstein Had Rooms Ready For Andrew's Bodyguards, And Scotland Yard Has Asked Them What They Saw",
+"desc": "Epstein Had Rooms Ready For Andrew's Bodyguards, And Scotland Yard Has Asked Them What They Saw Scotland Yard has written to the police officers who guarded Andrew Mountbatten-Windsor, asking whether anything they saw or heard could help its review of Jeffrey Epstein's alleged sex trafficking. Some of the former prince's bodyguards have now been in touch with detectives , The i Paper reported Wedn",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T08:20:00+00:00",
+"seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+}
+]
