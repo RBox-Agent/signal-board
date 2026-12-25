@@ -1,5 +1,15 @@
 [
 {
+"link": "https://activistpost.com/the-ai-boom-has-a-refinancing-problem/",
+"title": "The AI Boom Has a Refinancing Problem",
+"desc": "More than $500 billion in AI-related debt has been issued this year. The largest cloud companies alone raised $279 billion, more than two and a half times what they borrowed in the bond market in all of 2025. Everybody wants to know what artificial intelligence will be capable of in […] The post The AI Boom Has a Refinancing Problem appeared first on Activist Post .",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-25T11:01:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
 "link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
 "title": "Clamshell iBook G3 Gets Display Upgrade",
 "desc": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more",
@@ -20,6 +30,16 @@
 "day": "2026-12-25"
 },
 {
+"link": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+"title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+"desc": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-25T12:00:48+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
 "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
 "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
 "desc": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
@@ -30,6 +50,16 @@
 "day": "2026-12-25"
 },
 {
+"link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+"title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+"desc": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-25T10:01:01+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
 "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
 "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
 "desc": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
@@ -37,6 +67,16 @@
 "grp": "cyber",
 "pub": "2026-12-25T06:09:38+00:00",
 "seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+"title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+"desc": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-25T09:15:38+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
 "day": "2026-12-25"
 },
 {
@@ -60,6 +100,86 @@
 "day": "2026-12-25"
 },
 {
+"link": "https://www.foxnews.com/opinion/christmas-wish-husband-freed-nightmare-chinese-prison",
+"title": "My Christmas wish is for my husband to be freed from the nightmare of Chinese prison",
+"desc": "Chinese human rights lawyer Ding Jiaxi has spent years in prison for his role in the New Citizens Movement, as the UN calls his detention arbitrary.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-25T10:00:46+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.foxnews.com/us/christmas-porch-pirate-suspect-arrested-florida-police-recover-70-packages-holiday",
+"title": "Christmas porch pirate suspect arrested, Florida police recover more than 70 packages in time for holiday",
+"desc": "St. Cloud, Florida police tracked Andy Joseph Ponce by drone in a porch piracy case involving around 70 packages, and the chief says the \"real Grinch\" got caught.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-25T13:07:55+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.foxnews.com/us/pentagons-biggest-2026-ufo-file-releases-silent-black-triangles-glowing-orbs",
+"title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs",
+"desc": "The Pentagon's 2026 UAP files show FBI agents tracking a silent black triangle and orange orbs near a sensitive U.S. security site, yet mysteries remain.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-25T12:00:18+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.snopes.com/collections/obama-rumors-collection/",
+"title": "12 rumors about Obama that spread after he left office, fact-checked",
+"desc": "From claims of stiffing contractors to alleged FBI raids, we dug into our archives for recent investigations into the former president.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-25T11:00:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.snopes.com/fact-check/canada-waitlist-deaths/",
+"title": "Did nearly 30K Canadians die while waiting for medical care? Here's what the data shows",
+"desc": "The figure originated from a real report, but its findings require additional context.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-25T12:00:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.survivopedia.com/whats-in-a-finnish-pantry-that-isnt-in-yours/",
+"title": "What’s In A Finnish Pantry That Isn’t In Yours?",
+"desc": "I sometimes think an American prepper could spend a week with an ordinary Finnish grandmother and come home with a shorter shopping list and a bruised ego. She would have several days of food in the house, potatoes somewhere cool, wool socks for guests, candles in a drawer, and a reasonable explanation for all of […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-25T11:12:49+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/blue-state-paradise-video-shows-toy-giveaway-descend/",
+"title": "Blue-State Paradise: Video Shows Toy Giveaway Descend Into Chaos as 3 Women Get Into Violent Confrontation in Front of Children",
+"desc": "Parents who took the scramble for toys too far turned a Saturday toy giveaway into a model for what parents should not do, particularly in front of their children -- unless their aim is to star in a viral video. The post Blue-State Paradise: Video Shows Toy Giveaway Descend Into Chaos as 3 Women Get Into Violent Confrontation in Front of Children appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-25T13:00:06+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/energy/christmas-morning-explosion-rocks-critical-nyc-power-substation-cold-snap-sweeps-northeast",
+"title": "Christmas Morning Explosion Rocks Critical NYC Power Substation As Cold Snap Sweeps Northeast",
+"desc": "Christmas Morning Explosion Rocks Critical NYC Power Substation As Cold Snap Sweeps Northeast A fire erupted at a Con Edison substation in Queens on Christmas morning, sending a towering plume of thick black smoke into the New York City skyline. NYC Emergency Management confirmed a substation fire near \" Vernon Boulevard and 35th Ave in Queens \" shortly after midnight. The location appears to be C",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T12:20:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/christmas-fear-syrias-ancient-christian-community",
 "title": "A Christmas Of Fear For Syria's Ancient Christian Community",
 "desc": "A Christmas Of Fear For Syria's Ancient Christian Community There are once again reports of anti-Christian attacks emerging out of Syria this week. Since Syrian al-Qaeda (Nusra/Hayat Tahrir al Sham) founder Ahmed al-Sharaa (aka Jolani) came to power after Assad was ousted in December 2024, more and more Christians have been kidnapped or killed , and churches have been bombed or in other cases vand",
@@ -77,6 +197,46 @@
 "grp": "fringe",
 "pub": "2026-12-25T06:20:00+00:00",
 "seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/decay-great-britain-milei-bets-trump-reclaim-oil-rich-falklands-uk",
+"title": "Decay Of Great Britain: Milei Bets On Trump To Reclaim Oil-Rich Falklands From UK",
+"desc": "Decay Of Great Britain: Milei Bets On Trump To Reclaim Oil-Rich Falklands From UK President Trump's second-term foreign policy in the Western Hemisphere has largely followed a similar path to the Monroe Doctrine, prioritizing the consolidation of a regional sphere of influence in an emerging multipolar world . The political transformation of Latin America, where several countries have abandoned fa",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T09:40:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/german-minister-says-investors-are-ready-buy-control-tiktok-europe",
+"title": "German Minister Says Investors Are Ready To Buy Control Of TikTok Europe",
+"desc": "German Minister Says Investors Are Ready To Buy Control Of TikTok Europe Authored by Victoria Friedman via The Epoch Times , German Media Minister Wolfram Weimer has called on the video social media platform TikTok to signal, by the first quarter of 2027, whether it is willing to discuss transferring majority control of its European business to European investors . Weimer said in an interview with",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T10:20:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/trump-only-person-who-can-realistically-bring-peace-ukraine",
+"title": "Is Trump The Only Person Who Can Realistically Bring Peace To Ukraine?",
+"desc": "Is Trump The Only Person Who Can Realistically Bring Peace To Ukraine? Trump Is The Only Person Who Can Realistically Bring Peace To Ukraine Authored by Andrew Korybko via Substack , No one else is in a position to coerce the Europeans and Zelensky into complying with the compromises that Putin agreed to at Anchorage and without which he's unlikely to end the conflict. Belarusian President Alexand",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T09:00:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/markets/2026-20-crazy-market-stats-never-happened",
+"title": "2026 In 20 Crazy Market Stats That Never Happened Before",
+"desc": "2026 In 20 Crazy Market Stats That Never Happened Before Pull up a one-year chart of the S&P 500 on New Year's Eve and 2026 will look like a year in which not much happened. The index is up 6.7% through Friday, a little better than cash and a little worse than the dollar. Now try to explain to someone how it got there. You would have to start with a US raid on Caracas in the very first week of Jan",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T11:00:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
 "day": "2026-12-25"
 },
 {
@@ -107,6 +267,16 @@
 "grp": "fringe",
 "pub": "2026-12-25T08:20:00+00:00",
 "seen": "2026-12-25T09:04:51.667243+00:00",
+"day": "2026-12-25"
+},
+{
+"link": "https://www.zerohedge.com/political/everyone-expects-british-inquisition-john-cleese-retells-ex-cops-bacon-joke-begs-police",
+"title": "Everyone Expects The British Inquisition: John Cleese Retells Ex-Cop's Bacon Joke, Begs Police To Come Get Him",
+"desc": "Everyone Expects The British Inquisition: John Cleese Retells Ex-Cop's Bacon Joke, Begs Police To Come Get Him Authored by Jonathan Turley via JonathanTurley.org , While no one expects the Spanish Inquisition , John Cleese is daring the British Inquisition to come for him next. The famed actor and former Monty Python member has long advocated free speech in a nation that has criminalized a broad a",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-25T11:40:00+00:00",
+"seen": "2026-12-25T13:14:50.404239+00:00",
 "day": "2026-12-25"
 }
 ]
