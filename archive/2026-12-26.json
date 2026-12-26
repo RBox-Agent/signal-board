@@ -1,5 +1,35 @@
 [
 {
+"link": "https://activistpost.com/the-writing-on-the-wall/",
+"title": "The Writing On the Wall",
+"desc": "Have you been wondering why we’re so utterly fucked? A lot of people have been wondering this recently. I know this because some of them have written to me to ask why we’re so utterly fucked. Their emails typically begin this way. Dear C. J., I read your recent Substack […] The post The Writing On the Wall appeared first on Activist Post .",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-26T11:05:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://dailysceptic.org/2026/12/26/department-for-education-bottom-of-class-for-office-attendance/",
+"title": "Department for Education Bottom of Class for Office Attendance",
+"desc": "Lucy Powell’s department is bottom of the class for office attendance, with its Westminster headquarters just 56% full. The only Whitehall department that's emptier is the Wales Office. The post Department for Education Bottom of Class for Office Attendance appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-26T11:00:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://dailysceptic.org/2026/12/26/hs2-hasnt-actually-laid-any-track-but-worry-not-its-employees-are-now-carbon-literate/",
+"title": "HS2 Hasn’t Actually Laid Any Track, But Worry Not: its Employees Are Now “Carbon Literate”",
+"desc": "Taxpayers may already have forked out £47.7 billion for HS2 with not a single piece of track to show for it. But worry not, says Arthur Reynolds, for more than 500 of its employees are now \"carbon literate\". The post HS2 Hasn’t Actually Laid Any Track, But Worry Not: its Employees Are Now “Carbon Literate” appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-26T09:00:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://dailysceptic.org/2026/12/26/the-naughty-list-of-2026/",
 "title": "The Naughty List of 2026",
 "desc": "Who's on Santa's naughty list this year? Charlotte Gill has put a small sample together of her worst villains of 2026, including Mike Bloomberg, Prof Mariana Mazzucato, Mete Coban and Sadiq Khan. The post The Naughty List of 2026 appeared first on The Daily Sceptic .",
@@ -20,6 +50,36 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+"title": "Improving Atari Video Output By Several Decades",
+"desc": "Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-26T12:00:07+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
+"title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+"desc": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-26T09:00:32+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+"title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+"desc": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-26T08:47:44+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
 "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
 "desc": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
@@ -30,6 +90,26 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://www.foxnews.com/tech/bmw-design-team-helps-develop-stair-climbing-ai-wheelchair",
+"title": "BMW design team helps develop stair-climbing AI wheelchair",
+"desc": "PixelWerks says its AI electric wheelchair could climb stairs using robotic legs and LiDAR, reaching up to 50 miles per charge at 20 to 24 mph.",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-26T12:01:10+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.foxnews.com/tech/identity-thief-may-after-your-401k-not-your-credit-card",
+"title": "The identity thief may be after your 401(k), not your credit card",
+"desc": "An unfamiliar bank account linked to your 401(k) could be the first red flag of retirement fraud. Kurt \"CyberGuy\" Knutsson shares warning signs to check.",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-26T11:34:29+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://www.globalresearch.ca/more-countries-challenging-icc/5949091",
 "title": "More and More Countries Challenging the International Criminal Court (ICC)",
 "desc": "International law is one of the most important principles of a civilized world order, in which relations between states are regulated by treaties and conventions rather than by force. However, Western powers have long used the international legal architecture to … The post More and More Countries Challenging the International Criminal Court (ICC) appeared first on Global Research .",
@@ -37,6 +117,46 @@
 "grp": "fringe",
 "pub": "2026-12-26T04:18:13+00:00",
 "seen": "2026-12-26T08:58:15.918331+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/german-govt-agency-publishes-guide-instructing-families-how/",
+"title": "German Gov’t Agency Publishes Guide Instructing Families How to Discuss Immigration Over Christmas Dinner",
+"desc": "A German government agency has published a guide advising families on which words they should avoid when discussing immigration over Christmas dinner. The post German Gov’t Agency Publishes Guide Instructing Families How to Discuss Immigration Over Christmas Dinner appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-26T13:00:41+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+"title": "You’ll Need to Update Your Phone More Often Now",
+"desc": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-26T10:00:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.zerohedge.com/energy/hormuz-paused-germanys-chemical-crisis-2027-brings-it-back",
+"title": "Hormuz Paused Germany's Chemical Crisis, 2027 Brings It Back",
+"desc": "Hormuz Paused Germany's Chemical Crisis, 2027 Brings It Back Authored by Charles Kennedy via OilPrice.com , Following a brief reprieve earlier this year, Germany's chemicals industry expects a more difficult 2027 amid high energy and raw material costs , which are expected to expose the structural weakness of Europe's chemicals sector. The business climate in Germany's chemical industry improved s",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-26T10:35:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/america-walls-chinese-carmakers-geely-buys-heart-europe",
+"title": "As America Walls Off Chinese Carmakers, Geely Buys Into The Heart Of Europe",
+"desc": "As America Walls Off Chinese Carmakers, Geely Buys Into The Heart Of Europe Authored by Arthur Zhang via The Epoch Times , Two Geely companies have agreed to acquire a combined 75 percent stake in a Belgian car factory employing about 6,300 people, expanding the Chinese group's manufacturing presence in Europe as Washington tightens restrictions on Chinese automakers over national security concern",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-26T11:45:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
 "day": "2026-12-26"
 },
 {
@@ -60,6 +180,26 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/spain-france-italy-absorb-nearly-90-europes-22-million-moroccan-permits",
+"title": "Spain, France, & Italy Absorb Nearly 90% Of Europe's 2.2 Million Moroccan Permits",
+"desc": "Spain, France, & Italy Absorb Nearly 90% Of Europe's 2.2 Million Moroccan Permits Authored by Remix News Staff via Remix News , Moroccan citizens held the highest number of valid residence permits among non-EU nationals in the European Union at the end of 2025, totaling 2.23 million, according to the latest edition of Eurostat's migration and asylum report. The data showed Spain accounted for the ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-26T09:00:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.zerohedge.com/military/pentagon-wants-500-kilowatt-laser-gun-counter-drone-swarms",
+"title": "Pentagon Wants 500-Kilowatt Laser Gun To Counter Drone Swarms",
+"desc": "Pentagon Wants 500-Kilowatt Laser Gun To Counter Drone Swarms The proliferation of Group 1 through 3 drones across active war zones has the Department of War accelerating efforts to field a new generation of high-powered laser guns housed inside shipping containers for use across all branches of the US military. Military news website Defense Blog reported that the US Navy has selected directed-ene",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-26T11:10:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://www.zerohedge.com/political/77-white-british-liverpool-council-warns-christmas-market-could-be-too-white-british",
 "title": "In 77% White British Liverpool, Council Warns Christmas Market Could Be Too 'White British'",
 "desc": "In 77% White British Liverpool, Council Warns Christmas Market Could Be Too 'White British' An official assessment by Liverpool's Labour-run city council warns that the English city's Christmas market could exclude people if it is too Christian or leans too heavily on \"white British traditions.\" The councilor responsible for the market spent Christmas Eve insisting that \"Liverpool is not giving up",
@@ -67,6 +207,16 @@
 "grp": "fringe",
 "pub": "2026-12-26T08:00:00+00:00",
 "seen": "2026-12-26T08:58:15.918331+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.zerohedge.com/political/brazilian-woman-could-face-five-years-prison-calling-trans-official-he",
+"title": "Brazilian Woman Could Face Five Years In Prison For Calling Trans Official 'He'",
+"desc": "Brazilian Woman Could Face Five Years In Prison For Calling Trans Official 'He' Brazil has reopened a criminal case against a woman who referred to a transgender government official as a man , nine months after a prosecutor threw it out as protected speech. Nine Borges, a Brazilian researcher and commentator who lives in Britain, has not been charged, but could get up to five years in prison if sh",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-26T10:00:00+00:00",
+"seen": "2026-12-26T13:10:10.859097+00:00",
 "day": "2026-12-26"
 },
 {
