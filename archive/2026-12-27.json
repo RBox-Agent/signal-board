@@ -40,6 +40,16 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://activistpost.com/is-ai-above-the-law-or-beyond-the-law/",
+"title": "Is AI Above the Law or Beyond the Law?",
+"desc": "Is AI Above the Law or Beyond the Law? Both. It’s gone rogue from its rogue commanders, and is now taking orders from the jungle. Recent events in the realm of AI remind me of Colonel Walter E. Kurtz, the fictional but all-too believable rogue military commander in the film […] The post Is AI Above the Law or Beyond the Law? appeared first on Activist Post .",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-28T02:16:00+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://activistpost.com/this-is-how-china-is-conquering-the-global-economy/",
 "title": "This Is How China Is Conquering The Global Economy",
 "desc": "If you want to have a great economy, you have to be great at making stuff. The Chinese understand this very well, and they have become the world’s leading manufacturing superpower. Today, nearly a third of everything that is manufactured in the entire world is made in China. The U.S. […] The post This Is How China Is Conquering The Global Economy appeared first on Activist Post .",
@@ -150,6 +160,16 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://dailysceptic.org/2026/12/28/news-round-up-2109/",
+"title": "News Round-Up",
+"desc": "A summary of the most interesting stories in the past 24 hours that challenge the prevailing orthodoxy about the 'climate emergency', public health 'crises' and the supposed moral defects of Western civilisation. The post News Round-Up appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-28T01:56:25+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
 "title": "Portable 64 is Getting Real Hardware",
 "desc": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed …read more",
@@ -177,6 +197,16 @@
 "grp": "cyber",
 "pub": "2026-12-27T09:10:16+00:00",
 "seen": "2026-12-27T13:13:10.361910+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
+"title": "Hackaday Links: December 27, 2026",
+"desc": "If you’ve found yourself thinking that what they’re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves has …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-28T03:00:31+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -227,6 +257,46 @@
 "grp": "fringe",
 "pub": "2026-12-27T16:30:17+00:00",
 "seen": "2026-12-27T16:54:43.682401+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+"title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+"desc": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-28T04:16:20+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+"title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+"desc": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-28T03:49:24+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+"title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+"desc": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-28T04:34:56+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+"title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+"desc": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-28T03:04:29+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -380,6 +450,16 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-27-daily-tree-nut-consumption-linked-lower-diabetes-risk.html",
+"title": "Daily Tree Nut Consumption Linked to Lower Diabetes Risk, New Study Finds",
+"desc": "(NaturalNews) Eating approximately 30 grams of tree nuts every day was linked to lower cardiometabolic risk, less weight gain, and a lower risk of Type 2 diabetes i...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-27-eight-health-effects-dark-chocolate-lowered-blood-pressure.html",
 "title": "Study Cites Eight Documented Health Effects of Dark Chocolate, Including Lowered Blood Pressure and Improved Cognitive Function",
 "desc": "(NaturalNews) A review of published clinical research has identified eight documented health effects associated with dark chocolate containing at least 70 percent c...",
@@ -400,6 +480,16 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-27-emissions-tech-rose-2025-ai-data-center.html",
+"title": "Carbon Emissions at Major Tech Firms Rose 20% in 2025 as AI Data Center Demand Grows",
+"desc": "(NaturalNews) Emissions from energy use at Amazon, Google, Meta, and Microsoft rose by approximately one-fifth in 2025 compared with 2024, according to an analysis ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-27-eu-scrambles-response-chip-export-curbs-target-asml.html",
 "title": "EU Scrambles for Response as US Chip Export Curbs Target European Equipment Giant ASML",
 "desc": "(NaturalNews) The European Union has no confirmed countermeasures against newly passed U.S. legislation that aims to restrict European exports of chipmaking equipme...",
@@ -407,6 +497,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-27T16:54:43.682401+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-27-four-methods-regulate-ghrelin-hormone-controls-hunger.html",
+"title": "Research Identifies Four Evidence-Based Methods to Regulate Ghrelin, the Hormone That Controls Hunger",
+"desc": "(NaturalNews) A July 2026 report by registered dietitian nutritionist Molly Knudsen of Boston, published through mindbodygreen, outlined four dietary and lifestyle ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -420,6 +520,16 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-27-light-cold-exposure-mindset-help-cope-winters-effects.html",
+"title": "Health Experts Say Adjusting Light, Cold Exposure, and Mindset Can Help People Cope With Winter’s Effects",
+"desc": "(NaturalNews) A 2024 American Psychiatric Association poll found that 41% of Americans report mood dips during winter months, according to a December 2025 report pu...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-27-natural-oral-hygiene-alternatives-emergency-preparedness-supply-disruptions.html",
 "title": "Natural Oral Hygiene Alternatives for Emergency Preparedness and Supply Chain Disruptions",
 "desc": "(NaturalNews) Preparedness educators and survival literature identify several natural substances that can substitute for commercial toothpaste and mouthwash when su...",
@@ -427,6 +537,46 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-27T16:54:43.682401+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-27-new-review-ancient-mountain-range-rivaled-himalaya.html",
+"title": "New Review Identifies Ancient Mountain Range That Rivaled the Himalaya in Scale Half a Billion Years Ago",
+"desc": "(NaturalNews) An ancient mountain range called the East African Orogen stretched more than 10,000 kilometers through the supercontinent Gondwana between roughly 680...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-27-nvidia-credit-rating-amid-export-congressional-scrutiny.html",
+"title": "S&P Global Lowers Nvidia’s Credit Rating Amid Export Concerns and Congressional Scrutiny",
+"desc": "(NaturalNews) S&P Global Ratings lowered Nvidia Corp.'s long-term issuer credit rating by one notch to AA- from AA on Tuesday, Dec. 22, 2026, according to a Dec...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-27-satellite-images-china-aircraft-carrier-four-catapult-systems.html",
+"title": "Satellite Images Suggest China’s Type 004 Aircraft Carrier May Feature Four Catapult Systems",
+"desc": "(NaturalNews) Satellite imagery dated Dec. 17, 2026, reportedly shows China's next aircraft carrier, the Type 004, under construction at the Dalian Shipyard in nort...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-27-study-links-physical-activity-increased-sleep-postmenopausal-women.html",
+"title": "Observational Study Links Moderate to High Physical Activity With Increased Deep Sleep in Postmenopausal Women",
+"desc": "(NaturalNews) A new observational study published Dec. 16 in Menopause, the journal of The Menopause Society, found that moderate and high physical activity were as...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -440,6 +590,16 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-27-trump-leaves-decision-ai-chip-export-curbs.html",
+"title": "Trump Leaves Decision on AI Chip Export Curbs Open as China, EU and ASML Register Objections",
+"desc": "(NaturalNews) U.S. President Donald Trump said on Dec. 22 that he was still deciding whether to sign or veto new export curbs on artificial intelligence chips, one ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-27-unlocking-the-healing-power-of-bergamot.html",
 "title": "Unlocking the healing power of bergamot",
 "desc": "(NaturalNews) Bergamot (citrus bergamia) is an essential oil extracted from the rind of the bergamot orange, a hybrid citrus fruit native to the Calabria region...",
@@ -447,6 +607,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-27T16:54:43.682401+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-27-us-data-center-developers-turn-north-canada.html",
+"title": "U.S. Data Center Developers Turn North as Canada Courts AI Infrastructure Investment",
+"desc": "(NaturalNews) Data center developers in the U.S. are facing long lines for power, community complaints about noise and general skepticism toward AI, according to a ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -477,6 +647,16 @@
 "grp": "prep",
 "pub": "2026-12-27T11:15:36+00:00",
 "seen": "2026-12-27T13:13:10.361910+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.technocracy.news/canada-is-now-euthanizing-one-person-every-29-minutes/",
+"title": "Canada Is Now Euthanizing One Person Every 29 Minutes",
+"desc": "In 2025 alone, Canada offed 17,953 people by euthanasia. By contrast, during the height of the Vietnam War in 1968, 16,899 U.S. military personnel lost their lives, making it the deadliest single year of the conflict for American forces. Thus, Canada is prosecuting a war against its own adult population. Its infant population is losing over 20,000 per year to abortion.",
+"src": "Technocracy News",
+"grp": "fringe",
+"pub": "2026-12-28T03:05:57+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -567,6 +747,16 @@
 "grp": "fringe",
 "pub": "2026-12-27T14:30:14+00:00",
 "seen": "2026-12-27T16:54:43.682401+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/developing-multiple-shot-sikh-temple-california/",
+"title": "DEVELOPING: At Least 7 Injured in Shooting at Sikh Temple in California, 1 Suspect Arrested",
+"desc": "At least seven have been injured in a shooting at a Sikh Temple on Sunday evening in French Camp, California. The shooting at Gurdwara Sri Guru Hargobind Sahib was reported by KCRA. The post DEVELOPING: At Least 7 Injured in Shooting at Sikh Temple in California, 1 Suspect Arrested appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-28T04:10:52+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -780,6 +970,16 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/sanctioned-tankers-carry-iranian-gas-russian-diesel-houthi/",
+"title": "Sanctioned Tankers Carry Iranian Gas and Russian Diesel to Houthi Port as Saudi Coalition Acts Against Four Ships",
+"desc": "The Saudi-led coalition fighting the Iran-backed Houthis in Yemen took action on December 26 against four vessels it accused of smuggling supplies to the group through Ras Isa, a Houthi-held port on the Red Sea. The post Sanctioned Tankers Carry Iranian Gas and Russian Diesel to Houthi Port as Saudi Coalition Acts Against Four Ships appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-28T01:40:45+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/socialist-nyc-mayor-mamdanis-city-hall-caught-funneling/",
 "title": "Socialist NYC Mayor Mamdani’s City Hall Caught Funneling $27 Million to Transition Team Cronies with Just Hours of Public Notice, GOP Councilman Demands Audit and New Law",
 "desc": "Staten Island Republican Councilman Frank Morano is moving to stop socialist Mayor Zohran Mamdani from bypassing taxpayer protections, after the New York Post revealed that city agencies awarded more than $27 million in no-bid contracts to nonprofits linked to the mayor’s own transition team while giving the public only hours to comment instead of the legally required seven days. The post Socialis",
@@ -960,6 +1160,16 @@
 "day": "2026-12-27"
 },
 {
+"link": "https://www.zerohedge.com/ai/no-anonymity-dystopian-bill-wants-your-name-phone-and-ip-address-if-you-download-chinese-ai",
+"title": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI",
+"desc": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI A bipartisan House bill would make sites where people share AI software, like Hugging Face and GitHub, collect your name, country, email and phone number before you download certain models from China, home of DeepSeek and Qwen, and log your IP address when you do. Uploading one, or even a modified co",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T03:45:00+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
+"day": "2026-12-27"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/bay-pigs-20-bannon-breaks-trump-cuba",
 "title": "\"This Is Like Bay Of Pigs 2.0\": Bannon Breaks With Trump On Cuba",
 "desc": "\"This Is Like Bay Of Pigs 2.0\": Bannon Breaks With Trump On Cuba Steve Bannon, President Trump's former White House strategist and longtime ally, is warning against a US invasion of Cuba, comparing the idea to the Bay of Pigs and saying MAGA has already \"seen enough war\" in Iran and elsewhere. Trump says he will decide within weeks whether to use force against the communist-run island. \"If they ha",
@@ -997,6 +1207,16 @@
 "grp": "fringe",
 "pub": "2026-12-27T11:30:00+00:00",
 "seen": "2026-12-27T13:13:10.361910+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/failed-nation-cuba-loses-70000-gallons-diesel-neighbors-close-ranks-trump",
+"title": "\"Failed Nation\": Cuba Loses 70,000 Gallons Of Diesel As Neighbors Close Ranks With Trump",
+"desc": "\"Failed Nation\": Cuba Loses 70,000 Gallons Of Diesel As Neighbors Close Ranks With Trump Authored by Troy Myers via The Epoch Times , The Dominican Republic seized more than 70,000 gallons of diesel from containers linked to a vessel bound for Cuba. The seizure was announced on Saturday as the communist Cuban regime faces increasing isolation as Caribbean and Latin American countries distance them",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T02:45:00+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -1047,6 +1267,16 @@
 "grp": "fringe",
 "pub": "2026-12-27T13:15:00+00:00",
 "seen": "2026-12-27T16:54:43.682401+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/we-have-certain-chemistry-putin-refuses-reveal-trumps-secret-whisper",
+"title": "\"We Have A Certain Chemistry\": Putin Refuses To Reveal Trump's Secret Whisper",
+"desc": "\"We Have A Certain Chemistry\": Putin Refuses To Reveal Trump's Secret Whisper Vladimir Putin says he trusts Donald Trump and that the two men share \"a certain chemistry,\" but he is not about to reveal what the president whispered in his ear when they met in China last month. The interview came out two days after a Trump-brokered Christmas truce in Ukraine expired and Russian strikes resumed. Russi",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T03:15:00+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 },
 {
@@ -1237,6 +1467,16 @@
 "grp": "fringe",
 "pub": "2026-12-27T20:00:00+00:00",
 "seen": "2026-12-27T20:53:42.974992+00:00",
+"day": "2026-12-27"
+},
+{
+"link": "https://www.zerohedge.com/political/war-machine-dc-definitely-wanted-don-jr-breaks-his-father-iran",
+"title": "\"The War Machine In D.C. Definitely Wanted That\": Don Jr. Breaks With His Father On Iran",
+"desc": "\"The War Machine In D.C. Definitely Wanted That\": Don Jr. Breaks With His Father On Iran Donald Trump Jr. says he is no fan of his father's war with Iran, and that Washington's \"war machine\" was counting on another quick win like the ouster of Venezuela's leader in January. His interview came out Saturday. A day later, the New York Times reported that a classified Air Force study found the same wa",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T02:15:00+00:00",
+"seen": "2026-12-28T05:27:18.133602+00:00",
 "day": "2026-12-27"
 }
 ]
