@@ -1,0 +1,122 @@
+[
+{
+"link": "https://dailysceptic.org/2026/12/28/an-accurate-bbc-ghost-story-for-christmas-would-have-no-story-at-all/",
+"title": "An Accurate BBC Ghost Story for Christmas Would Have No Story at All",
+"desc": "The BBC turned a real-life haunting into a made-up ghost story because the truth wasn't dramatic enough. Sounds like the same trick it pulls with its climate change coverage, says Steven Tucker. The post An Accurate BBC Ghost Story for Christmas Would Have No Story at All appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-28T07:00:00+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+"title": "Floptini: USB Floppy Controller on a Pico 2",
+"desc": "The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device, but …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-28T06:00:33+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+"title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+"desc": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-28T09:00:35+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+"title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+"desc": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-28T05:46:55+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/breaking-trump-announces-us-military-has-launched-precision/",
+"title": "BREAKING: President Trump Announces US Military Has Launched Precision Strike Against Cuba",
+"desc": "President Trump very early Monday morning announced that the US launched a military strike against Cuba. The post BREAKING: President Trump Announces US Military Has Launched Precision Strike Against Cuba appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-28T07:13:39+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/british-jets-were-told-they-were-somewhere-else-2355-times-russia-top-suspect",
+"title": "British Airways Jet Flying To Kuala Lumpur Suddenly Thought It Was Over Russia",
+"desc": "British Airways Jet Flying To Kuala Lumpur Suddenly Thought It Was Over Russia Britain's six largest airlines were fed fake GPS positions 2,355 times in the past year, and Russia is the prime suspect, the Telegraph reported Saturday. A British Airways jet flying from London to Kuala Lumpur was over the Black Sea this month when its GPS placed it about 500 miles further east, over the Russian coast",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T07:45:00+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/ex-cia-officer-warns-cuba-trap-refueling-tankers-flood-florida",
+"title": "Ex-CIA Officer Warns Cuba Is A Trap As Refueling Tankers Flood Florida",
+"desc": "Ex-CIA Officer Warns Cuba Is A Trap As Refueling Tankers Flood Florida Authored by Larry C. Johnson via Sonar21 , Over Christmas, while the rest of the country was assembling toys, the Air Force was assembling a gas station in Florida. AFP counted at least 22 refueling tankers landing in Tampa and Jacksonville within a single day. Three HC-130J rescue planes went to Key West . Those are the aircra",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T05:15:00+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/these-men-have-completely-taken-over-afghan-gangs-accused-seizing-londons-famous",
+"title": "\"These Men Have Completely Taken Over\": Afghan Gangs Accused Of Seizing London's Famous Portobello Market",
+"desc": "\"These Men Have Completely Taken Over\": Afghan Gangs Accused Of Seizing London's Famous Portobello Market Antiques dealers on London's Portobello Road say groups of men, mostly from Afghanistan, have taken over the famous street market, outbidding them for stalls to sell cheap watches . They also describe knives in a stall drawer, powder they believed was heroin and a cooler box packed with cash. ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T07:00:00+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/military/were-forced-respond-putin-calls-286000-men-fewer-russians-volunteer-war",
+"title": "\"We're Forced To Respond\": Putin Calls Up 286,000 Men As Fewer Russians Volunteer For War",
+"desc": "\"We're Forced To Respond\": Putin Calls Up 286,000 Men As Fewer Russians Volunteer For War Vladimir Putin on Friday ordered 286,000 men drafted into the Russian military in 2027, the second-largest call-up in a decade, as fewer Russians sign up to fight in Ukraine for pay. The new target is 25,000 higher than this year's, a jump of nearly 10%. The decree covers men aged 18 to 30 who are not in the ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T08:30:00+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/political/caught-camera-now-ruled-unconstitutional-ices-viral-seattle-jet-bridge-arrest",
+"title": "Caught On Camera, Now Ruled Unconstitutional: ICE's Viral Seattle Jet Bridge Arrest",
+"desc": "Caught On Camera, Now Ruled Unconstitutional: ICE's Viral Seattle Jet Bridge Arrest Two federal judges have now ruled that ICE violated the constitutional rights of a Mexican father and daughter when masked agents took them off a jet bridge at Seattle-Tacoma International Airport. The latest ruling, for the father, came two days before Christmas. Both overstayed visitor visas a decade ago, but the",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T04:45:00+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/political/dearborn-christians-answer-mosque-loudspeakers-john-316-arabic-pastor-told-we-could-kill",
+"title": "Dearborn Christians Answer Mosque Loudspeakers With John 3:16 In Arabic, Pastor Told \"We Could Kill You\"",
+"desc": "Dearborn Christians Answer Mosque Loudspeakers With John 3:16 In Arabic, Pastor Told \"We Could Kill You\" Authored by Steve Watson via Modernity.news , In Dearborn, Michigan - the American city with the highest concentration of Arab Americans and one of the largest Muslim populations in the country - Christians are pushing back against the daily amplified Islamic call to prayer that echoes from mos",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T04:15:00+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
+"title": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
+"desc": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud If America's left-wing academic elite thought the Trump administration's dismantling of DEI was the greatest threat facing Ivy League institutions, the emergence of smart and smarter AI models may prove far more significant , leveling the playing field and ushering in a new era of academic accountability . As allegati",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-28T06:00:00+00:00",
+"seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+}
+]
