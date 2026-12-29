@@ -1,5 +1,15 @@
 [
 {
+"link": "https://activistpost.com/bitcoin-developers-prioritize-post-quantum-signatures/",
+"title": "Bitcoin Developers Prioritize Post-Quantum Signatures",
+"desc": "Nine prominent Bitcoin developers said Thursday that making post-quantum signatures available in Bitcoin is now their top priority, and that they plan to draft a set of proposals by the end of January 2027. The joint statement was posted on X by Matt Corallo at 4:15 p.m. ET and published […] The post Bitcoin Developers Prioritize Post-Quantum Signatures appeared first on Activist Post .",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-29T14:00:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://activistpost.com/europe-confronts-the-long-term-cost-of-ukrainian-refugees/",
 "title": "Europe Confronts The Long-Term Cost Of Ukrainian Refugees",
 "desc": "The Swiss canton of Zurich is moving to prevent unemployed Ukrainian refugees from transitioning to regular social welfare benefits beginning in March 2027. The cantonal parliament approved the measure in its first reading by a vote of 112 to 57. Ukrainian refugees who remain unemployed would continue receiving the lower […] The post Europe Confronts The Long-Term Cost Of Ukrainian Refugees appear",
@@ -17,6 +27,16 @@
 "grp": "fringe",
 "pub": "2026-12-29T11:38:38+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://dailysceptic.org/2026/12/29/dwp-pays-17-million-in-bonuses-despite-record-benefit-overpayments/",
+"title": "DWP Pays £17 Million in Bonuses Despite Record Benefit Overpayments",
+"desc": "Almost everyone at the Department for Work and Pensions has received a bonus despite benefit fraud and errors costing taxpayers a record £9.9 billion. The post DWP Pays £17 Million in Bonuses Despite Record Benefit Overpayments appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-29T15:00:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -70,6 +90,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+"title": "A USB WiFi Driver for Android Userspace",
+"desc": "An Android phone has a cellular modem of whatever kind for its connectivity, as well as a WiFi interface built in. If you don’t have a SIM then the Wi-Fi …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-29T15:00:14+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
 "title": "Windows on ARM? Try ’98 on Apple Silicon",
 "desc": "Windows hasn’t always been totally stuck on x86 — both Windows CE and NT for Workstations were ported to several different architectures– but Windows 98 absolutely was. [Andreas Horvath] decided …read more",
@@ -77,6 +107,26 @@
 "grp": "cyber",
 "pub": "2026-12-29T09:00:47+00:00",
 "seen": "2026-12-29T09:14:00.780524+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://joehoft.com/breaking-exclusive-top-election-expert-provides-three-paths/?utm_source=rss&utm_medium=rss&utm_campaign=breaking-exclusive-top-election-expert-provides-three-paths",
+"title": "BREAKING EXCLUSIVE: Top Election Expert Provides “Three Paths to Saving Our Country from the Ongoing Coup”",
+"desc": "BREAKING EXCLUSIVE: Top Election Expert Provides “Three Paths to Saving Our Country from This Ongoing Coup” These comments were provided to me by a top election expert who wants his/her identity to remain anonymous. The post BREAKING EXCLUSIVE: Top Election Expert Provides “Three Paths to Saving Our Country from the Ongoing Coup” appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T14:20:11+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://michelchossudovsky.substack.com/p/confronting-the-ugly-sounds-of-corrupt",
+"title": "Confronting the “Ugly Sounds” of Corrupt Politicians. Beethoven’s Ninth Symphony. First Performed in Vienna 200 Years Ago",
+"desc": "… The post Confronting the “Ugly Sounds” of Corrupt Politicians. Beethoven’s Ninth Symphony. First Performed in Vienna 200 Years Ago appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-29T14:26:20+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -90,6 +140,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+"title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+"desc": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T16:11:45+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
 "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
 "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
@@ -97,6 +157,16 @@
 "grp": "cyber",
 "pub": "2026-12-29T12:03:05+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+"title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+"desc": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T16:11:48+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -130,6 +200,36 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+"title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+"desc": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T16:07:53+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://thenewamerican.com/opinion/an-idol-called-union-a-reply-to-convention-of-states-actions-miracle-union/",
+"title": "An Idol Called Union: A Reply to Convention of States Action’s “Miracle Union”",
+"desc": "Convention of States Action published an essay by Jakob Fay titled “Miracle Union.” Here we refute his claims. ... The post An Idol Called Union: A Reply to Convention of States Action’s “Miracle Union” appeared first on The New American .",
+"src": "The New American",
+"grp": "fringe",
+"pub": "2026-12-29T16:53:30+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://thenewamerican.com/us/politics/trump-administration-ends-abas-role-in-law-school-accreditation/",
+"title": "Trump Administration Ends ABA’s Role in Law-school Accreditation",
+"desc": "The U.S. Department of Education has ended the American Bar Association’s 74-year run as the federally recognized accreditor of the nation’s law schools. ... The post Trump Administration Ends ABA’s Role in Law-school Accreditation appeared first on The New American .",
+"src": "The New American",
+"grp": "fringe",
+"pub": "2026-12-29T14:00:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
 "title": "Microsoft Defender fails to block malicious sites on iPhones",
 "desc": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
@@ -137,6 +237,16 @@
 "grp": "cyber",
 "pub": "2026-12-29T10:56:50+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+"title": "Hidden Claude Code data collector used on less than 10% of users",
+"desc": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-29T14:43:10+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -160,6 +270,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+"title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+"desc": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-29T15:00:16+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
 "title": "Red Hat takes Ansible Galaxy offline following security breach",
 "desc": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
@@ -167,6 +287,16 @@
 "grp": "cyber",
 "pub": "2026-12-29T12:28:42+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+"title": "Wyoming declares state of emergency after flood of cyberattacks",
+"desc": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-29T16:32:43+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -180,6 +310,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.foxnews.com/media/speaker-johnson-recounts-first-trump-meeting-ruthless-special",
+"title": "Speaker Johnson recounts first Trump meeting in ‘Ruthless’ special",
+"desc": "House Speaker Mike Johnson's first call with President Donald Trump over Affordable Care Act premiums ended with prayer and Trump's \"Tell God I said hi\" response, he recalled.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T15:00:20+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.foxnews.com/opinion/castros-guerrillas-split-my-family-two-now-i-dare-hope-free-cuba",
 "title": "One of Castro’s guerrillas split my family in two. Now I dare to hope for a free Cuba",
 "desc": "The United States of America bombed Cuban drone and missile facilities as Donald Trump vows \"Cuba will be free,\" stirring hope among exiles.",
@@ -187,6 +327,16 @@
 "grp": "cyber",
 "pub": "2026-12-29T10:00:53+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/outkick-sports/49ers-star-wife-critical-officiating-team-loss-chiefs",
+"title": "49ers star's wife critical of officiating in team's loss to Chiefs",
+"desc": "Sydney Warner questioned the officiating after Fred Warner's taunting penalty while Travis Kelce avoided a flag in the 49ers' loss to the Chiefs.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T13:25:41+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -220,6 +370,26 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.foxnews.com/tech/gm-wants-cars-drive-carjackers-straight-police",
+"title": "GM wants cars to drive carjackers straight to the police",
+"desc": "General Motors' proposed anti-carjacking patent could let a stolen car drive itself to the nearest police station, using AI and seat-weight sensors.",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-29T15:02:33+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/tech/hackers-hide-website-text-trick-ai-assistants",
+"title": "Hackers hide website text to trick AI assistants",
+"desc": "Palo Alto Networks' Unit 42 says hackers hid text in website code to steer AI assistant answers toward 35 online casino sites in 13 languages.",
+"src": "Fox News Tech",
+"grp": "cyber",
+"pub": "2026-12-29T14:42:31+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.foxnews.com/travel/grieving-family-digs-up-3-82-carat-diamond-road-trip-stop-something-shiny",
 "title": "Grieving family digs up 3.82-carat diamond on road-trip stop: ‘Something shiny’",
 "desc": "Mike Daurio of Minnesota spotted a \"shiny\" stone just seven minutes into digging at Crater of Diamonds State Park, unearthing a 3.82-carat white diamond with his children in Arkansas.",
@@ -227,6 +397,16 @@
 "grp": "cyber",
 "pub": "2026-12-29T10:46:18+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/us/university-michigan-clinician-killed-apparently-random-shooting-visiting-family-christmas",
+"title": "University of Michigan clinician killed in apparently random shooting while visiting family for Christmas",
+"desc": "Kristin Carnahan, a University of Michigan clinician, was allegedly shot and killed by Curtis Lee Spivey in Georgia, with prosecutors calling it random.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T16:34:28+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -240,6 +420,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.globalresearch.ca/finnish-leader-endorses-dialogue-russia/5949329",
+"title": "“Peace Talks”: Finland’s President Alexander Stubb Endorses Dialogue With Russia",
+"desc": "Apparently, a more rational and realistic approach has begun to emerge among certain European figures regarding the current tensions with the Russian Federation. In a recent statement, Finnish President Alexander Stubb strongly advocated for direct dialogue with Russian President Vladimir … The post “Peace Talks”: Finland’s President Alexander Stubb Endorses Dialogue With Russia appeared first on ",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-29T13:50:15+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.globalresearch.ca/selected-articles-fidel-castro-ruz-his-legacy-live-forever-truth-revolutionary-instrument-dangers-nuclear-war/5949349",
 "title": "Selected Articles: Fidel Castro Ruz. His Legacy Will Live Forever. Truth as a Revolutionary Instrument. The Dangers of Nuclear War",
 "desc": "Fidel Castro Ruz. His Legacy Will Live Forever. Truth as a Revolutionary Instrument. The Dangers of Nuclear War By Prof Michel Chossudovsky , December 28, 2026 Trump had ordered the military strike on Cuba Sunday night from his luxurious Mar-a-Lago … The post Selected Articles: Fidel Castro Ruz. His Legacy Will Live Forever. Truth as a Revolutionary Instrument. The Dangers of Nuclear War appeared ",
@@ -250,6 +440,116 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.globalresearch.ca/us-attacks-cuba-why-trump-wants-bring-island-knees/5949324",
+"title": "US Attacks Cuba: Why Trump Wants to Bring the Island to Its Knees",
+"desc": "After almost a year of economic strangulation, Donald Trump is now also launching a military offensive against Cuba. Behind the bombings of Havana lies a much greater objective: putting an end to the island’s independent course. *** On 28 December, … The post US Attacks Cuba: Why Trump Wants to Bring the Island to Its Knees appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-29T13:51:56+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.globalresearch.ca/what-china-achieved-what-turkiye-forgot/5949323",
+"title": "What China Achieved and What Türkiye Forgot",
+"desc": "Today we need loyalty to our own founding philosophy. Our course is full independence. Our compass is Kemalism, as it was a century ago. *** At the beginning of the 20th century there were two great states in Asia which … The post What China Achieved and What Türkiye Forgot appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-29T13:54:08+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-ai-is-dismantling-science-journal-fraud.html",
+"title": "AI Is Dismantling Science Journal Fraud â€” And the Establishment Can’t Stop It",
+"desc": "(NaturalNews) AI Is Dismantling Science Journal FraudSomething historic is happening to the scientific establishment, and the people who built their careers on th...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-analysis-duplicate-cell-photos-ssri-cancer-study.html",
+"title": "Image Analysis Finds Duplicate Cell Photos in NIH-Funded SSRI Cancer Study Cited 88 Times",
+"desc": "(NaturalNews) An independent researcher using the online handle American Debunk reported that an automated image scan identified duplicate cell photographs in a 201...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-audit-identifies-mathematical-errors-gender-studies-papers.html",
+"title": "Audit Identifies Mathematical Errors in Six Peer-Reviewed Gender Studies Papers From Major U.S. Universities",
+"desc": "(NaturalNews) An audit of thousands of transgender and gender-studies papers from top U.S. universities and flagship journals identified six published studies conta...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-doj-probe-pediatric-gender-treatment-billing-practices.html",
+"title": "DOJ launches nationwide probe into pediatric gender-treatment billing practices amid fraud allegations",
+"desc": "(NaturalNews) Back in August, the U.S. Department of Justice issued more than 20 subpoenas to hospitals and clinics investigating alleged healthcare fraud in pe...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-ice-cbp-use-facial-recognition-app-minors.html",
+"title": "DHS Documents Show ICE and CBP Agents Permitted to Use Facial Recognition App on Minors",
+"desc": "(NaturalNews) Internal documents obtained by The Intercept through a Freedom of Information Act (FOIA) lawsuit have revealed that Immigration and Customs Enforcemen...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-omega-3-fish-oil-support-overall-wellness.html",
+"title": "Omega-3 Fish Oil: A simple addition to support overall health and wellness",
+"desc": "(NaturalNews) Omega-3 fish oil is a popular dietary supplement valued for its potential benefits for overall health and wellness. Rich in essential omega-3 ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-root-cause-answers-what-happens-sacrifice-sleep.html",
+"title": "“Root Cause Answers” on BrightU: What happens when you sacrifice sleep?",
+"desc": "(NaturalNews) Sleep is critical for neurological health because during sleep, the brain activates its own waste-clearing network (the glymphatic system), which ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-study-upf-linked-higher-risk-heart-failure.html",
+"title": "Ultra-Processed Foods Tied To More Than Double Risk Of Hard-To-Treat Heart Failure",
+"desc": "(NaturalNews) People who consumed the highest amounts of ultra-processed foods (UPF) faced more than double the risk of developing heart failure with preserved ejec...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-29-super-intelligence-save-us-from-super-stupidity.html",
+"title": "Why Super Intelligence Will Save Us From Super Stupidity",
+"desc": "(NaturalNews) Super Intelligence vs. Super StupidityThe greatest existential threat to humanity today is not artificial intelligence. It is concentrated, unaccoun...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.snopes.com/collections/trump-family/",
 "title": "25 fact checks about the Trump family",
 "desc": "From fake photos to financial dealings, we cover it all.",
@@ -257,6 +557,16 @@
 "grp": "fact",
 "pub": "2026-12-29T11:00:00+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/",
+"title": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
+"desc": "Trump critics claim the attack on Cuba is an effort to enrich the president and his allies with access to cobalt mines. These are the facts.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-29T15:40:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -280,6 +590,66 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/democrats-who-screamed-about-communist-cubas-threat-america/",
+"title": "Democrats Who Screamed About Communist Cuba’s Threat to America Are Now Attacking Trump for Taking Action — Their Own Statements Come Back to Haunt Them (VIDEO)",
+"desc": "The hypocrisy of the Democrat Party is absolutely astounding. The post Democrats Who Screamed About Communist Cuba’s Threat to America Are Now Attacking Trump for Taking Action — Their Own Statements Come Back to Haunt Them (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T13:45:37+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/exclusive-interview-outgoing-rep-nancy-mace-has-major/",
+"title": "EXCLUSIVE INTERVIEW: Outgoing Rep. Nancy Mace Has A “Major Announcement” Coming Soon — Vows To Continue To Stand Up For Women After Leaving Office",
+"desc": "Rep. The post EXCLUSIVE INTERVIEW: Outgoing Rep. Nancy Mace Has A “Major Announcement” Coming Soon — Vows To Continue To Stand Up For Women After Leaving Office appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T14:15:30+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/executive-order-president-trump-should-use-correct-nauseating/",
+"title": "The Executive Order President Trump Should Use to Correct the Nauseating Epstein Information",
+"desc": "By Jonathon Moseley, Patriots’ Legal Defense Fund The Gateway Pundit published a concise review of Donald Trump’s having reported sexual abuser Jeffrey Epstein to the Palm Beach County Police Department in 2006, leading to Epstein’s guilty plea in 2008 under Florida Governor Jeb Bush and his brother U.S. The post The Executive Order President Trump Should Use to Correct the Nauseating Epstein Info",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T14:45:41+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/finally-fda-ends-all-covid-19-emergency-use/",
+"title": "FINALLY! FDA Ends ALL COVID-19 Emergency Use Authorizations for Medical Devices, Including Diagnostic Tests and Protective Equipment",
+"desc": "It’s official. The post FINALLY! FDA Ends ALL COVID-19 Emergency Use Authorizations for Medical Devices, Including Diagnostic Tests and Protective Equipment appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T15:30:04+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/iraq-arrests-kataib-hezbollah-leaders-after-militia-claims/",
+"title": "Iraq Arrests Kataib Hezbollah Leaders After Militia Claims Christmas Eve Attack on U.S. Base in Kuwait",
+"desc": "Iraqi forces arrested leaders of Kataib Hezbollah in raids in Baghdad on Saturday, December 26, one day after the Iran-backed terrorist group claimed a drone attack on a U.S. The post Iraq Arrests Kataib Hezbollah Leaders After Militia Claims Christmas Eve Attack on U.S. Base in Kuwait appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T16:30:43+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/is-your-office-lighting-making-you-fat/",
+"title": "Is Your Office Lighting Making You Fat?",
+"desc": "In the early 20th century, Swiss physician Auguste Rollier established a series of clinics high in the Swiss Alps. The post Is Your Office Lighting Making You Fat? appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T16:45:58+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/president-trump-reveals-communist-cuban-regime-has-been/",
 "title": "President Trump Reveals Communist Cuban Regime Has Been Funding Far Left Anti American Groups Around the World and in the U.S.",
 "desc": "President Donald Trump said Monday that he ordered a \"precision strike\" against Cuba overnight, telling reporters at a press conference at his Mar-a-Lago club that the operation destroyed a military facility and naval shipyard in the Port of Havana. The post President Trump Reveals Communist Cuban Regime Has Been Funding Far Left Anti American Groups Around the World and in the U.S. appeared first",
@@ -290,6 +660,86 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/put-your-money-where-your-mouth-is-anduril/",
+"title": "Anduril Founder Palmer Luckey Obliterates NY Times’ Weapons “Experts” Downplaying Communist Cuba’s Drone Threat — Bets Them $1 Million He Can Prove Them Wrong",
+"desc": "The fake news mainstream media is working overtime to carry water for the Communist regime in Havana. The post Anduril Founder Palmer Luckey Obliterates NY Times’ Weapons “Experts” Downplaying Communist Cuba’s Drone Threat — Bets Them $1 Million He Can Prove Them Wrong appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T14:00:47+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/reason-youre-tired-has-nothing-do-how-you-3/",
+"title": "The Reason You’re Tired Has Nothing to Do With How You Slept Last Night",
+"desc": "(Note: Thank you for supporting businesses like the one presenting a sponsored message below and working with them through the links below which benefits Gateway Pundit. The post The Reason You’re Tired Has Nothing to Do With How You Slept Last Night appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T16:00:10+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/so-much-that-cheap-toy-drone-narrative-russia/",
+"title": "So Much for That “Cheap Toy Drone” Narrative: Russia, ISIS, Hezbollah, and Houthis Have Weaponized the SAME Cheap Chinese Drone — Even WaPo’s Experts Admit Modified Versions Could Reach Florida Keys",
+"desc": "After President Donald Trump released photographs of Communist Cuba’s military drone arsenal following Monday’s U.S. The post So Much for That “Cheap Toy Drone” Narrative: Russia, ISIS, Hezbollah, and Houthis Have Weaponized the SAME Cheap Chinese Drone — Even WaPo’s Experts Admit Modified Versions Could Reach Florida Keys appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T15:15:56+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/social-media-erupts-when-local-media-outlet-shares/",
+"title": "Social Media Erupts When Local Media Outlet Shares a Highly Misleading Photo After Four Teens Get Busted for Assaulting Employees at a Texas Mall",
+"desc": "A local Texas media outlet paralyzed by wokeness sparked a social media firestorm after it chose a politically correct photo that painted a deceptive picture of what really happened. The post Social Media Erupts When Local Media Outlet Shares a Highly Misleading Photo After Four Teens Get Busted for Assaulting Employees at a Texas Mall appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T17:00:11+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/trust-science-nih-director-jay-bhattacharya-vows-fraud/",
+"title": "NIH Director Bhattacharya Vows Fraud Referrals to HHS After AI Exposes Thousands of Suspicious Papers in Elite Journals — Nature, SpringerLink, BioMed Central and Harvard Dataverse Go Offline Amid Growing Scandal!",
+"desc": "National Institutes of Health Director Jay Bhattacharya announced Monday that the agency will refer every allegation of scientific fraud, misconduct, or faulty data to the HHS Office of Research Integrity for investigation. The post NIH Director Bhattacharya Vows Fraud Referrals to HHS After AI Exposes Thousands of Suspicious Papers in Elite Journals — Nature, SpringerLink, BioMed Central and Harv",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T14:30:44+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/watch-conservative-podcaster-nukes-socialist-demanding-universal-healthcare/",
+"title": "WATCH: Podcaster NUKES Socialist Demanding Universal Healthcare With a Very Damning Observation After She Tries to Make the Debate Personal",
+"desc": "A young leftist left an interview completely humiliated after she tried to make the argument for a big government takeover of the U.S. The post WATCH: Podcaster NUKES Socialist Demanding Universal Healthcare With a Very Damning Observation After She Tries to Make the Debate Personal appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T16:15:53+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/whoa-did-cnn-really-air-this-fidel-castros/",
+"title": "WHOA! Did CNN Really Air This? Fidel Castro’s Own Daughter Blows the Lid Off Cuban Espionage, Black Lives Matter, and Plot to Brainwash American Youth",
+"desc": "Wait a second, did Fake News CNN actually let this air on live television?! The post WHOA! Did CNN Really Air This? Fidel Castro’s Own Daughter Blows the Lid Off Cuban Espionage, Black Lives Matter, and Plot to Brainwash American Youth appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T15:45:10+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/you-gotta-keep-your-word-senator-josh-hawley/",
+"title": "“YOU GOTTA KEEP YOUR WORD” – Senator Josh Hawley Sets The Record Straight On The Blockade Of The Strait Of Hormuz As He Weighs A 2028 Bid For President",
+"desc": "Senator Josh Hawley, R-MO, set the record straight and reminded everyone that a U.S. The post “YOU GOTTA KEEP YOUR WORD” – Senator Josh Hawley Sets The Record Straight On The Blockade Of The Strait Of Hormuz As He Weighs A 2028 Bid For President appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T13:30:11+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
 "title": "The Worst Hacks of 2026",
 "desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
@@ -297,6 +747,16 @@
 "grp": "cyber",
 "pub": "2026-12-29T10:00:00+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/commodities/great-hemispheric-resource-grab-cuban-cobalt-next-trumps-radar",
+"title": "Great Hemispheric Resource Grab: Is Cuban Cobalt Next On Trump's Radar",
+"desc": "Great Hemispheric Resource Grab: Is Cuban Cobalt Next On Trump's Radar A historic geopolitical realignment is unfolding across the Western Hemisphere, and commodity traders should be paying close attention . An increasingly noticeable two-stage pattern is emerging across the Americas : the ousting of socialist and lefty, pro-China governments, followed by newly elected, pro-US right-wing governmen",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T16:10:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -340,6 +800,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/order-lands-hours-after-trump-bombs-cuba-ex-ambassador-who-spied-havana-stripped",
+"title": "Ex-Ambassador Who Spied For Havana Stripped Of Citizenship, Order Lands Hours After Trump Bombs Cuba",
+"desc": "Ex-Ambassador Who Spied For Havana Stripped Of Citizenship, Order Lands Hours After Trump Bombs Cuba Authored by Jill McLaughlin via The Epoch Times , A federal judge in Miami has stripped former American Ambassador Victor Manuel Rocha, who admitted to spying for Cuba, of his U.S. citizenship. He was also ordered to surrender his passports and other documents in a court order published Dec. 28. U.",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T14:50:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/raul-castro-reportedly-instructs-family-kill-him-rather-face-maduro-style-capture",
 "title": "Raul Castro Reportedly Instructs Family To Kill Him Rather Than Face Maduro-Style Capture By Special Forces",
 "desc": "Raul Castro Reportedly Instructs Family To Kill Him Rather Than Face Maduro-Style Capture By Special Forces Former Cuban President Raúl Castro , a 95-year-old communist revolutionary and the younger brother of the late Fidel Castro, has reportedly instructed his family to kill him if Delta Force operators or Navy SEALs attempt to capture him in a daring raid similar to the one that resulted in the",
@@ -360,6 +830,36 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/trump-bombed-cuba-over-unbelievably-sophisticated-drones-experts-say-one-looks-hobby",
+"title": "\"No Idea What They Are Talking About\": Palmer Luckey Torches NYT Drone 'Experts,' Bets $1 Million They're Wrong",
+"desc": "\"No Idea What They Are Talking About\": Palmer Luckey Torches NYT Drone 'Experts,' Bets $1 Million They're Wrong Early Monday morning, Trump bombed Cuba over drones and other weapons he called \"unbelievably sophisticated\" and said posed a threat to the homeland - before posting photos of said drones that posed said threat , after decades of not posing a threat (which will be an ongoing topic of deb",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T14:35:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/uk-among-us-allies-leading-angry-backlash-over-trumps-cuba-gambit",
+"title": "UK Among US Allies Leading Angry Backlash Over Trump's Cuba Gambit",
+"desc": "UK Among US Allies Leading Angry Backlash Over Trump's Cuba Gambit After the Trump administration on Monday hailed a successful strike on a military facility on the port of Havana, said to have targeted a drone arsenal and other offensive weapons, the Cuban government has remained defiant. Cuba quickly severed all diplomatic ties with Washington while enouraging a demonstration of masses of people",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T13:45:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+"title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5.10% Ahead Of Year's Final Coupon Auction",
+"desc": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5.10% Ahead Of Year's Final Coupon Auction US futures are lower as a renewed global bond selloff, firmer oil and the wait for Beijing's answer to US chip curbs outweigh a tech-led bounce in Asia, while the market has all but moved on from Monday's airstrike on Cuba; as a result 10Y Treasury yields have jumped to 5.10%, the highest in more than th",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T13:25:24+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.zerohedge.com/markets/gated-full-year-ares-caps-private-credit-withdrawals-again-119-shares-head-exit",
 "title": "Gated For A Full Year: Ares Caps Private Credit Withdrawals Again As 11.9% Of Shares Head For The Exit",
 "desc": "Gated For A Full Year: Ares Caps Private Credit Withdrawals Again As 11.9% Of Shares Head For The Exit Back in March, when Ares first gated investors in its flagship private credit fund , 11.6% of the shares wanted out and it felt like a crisis. Nine months later 11.9% want out, and it is called \"easing.\" According to Bloomberg , Ares Management has limited withdrawals from the Ares Strategic Inco",
@@ -367,6 +867,16 @@
 "grp": "fringe",
 "pub": "2026-12-29T11:55:54+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/markets/nonprofit-boss-who-paid-himself-540k-admits-his-40-daycares-were-really-just-one",
+"title": "Nonprofit Boss Who Paid Himself $540K Admits His 40 Daycares Were Really Just One",
+"desc": "Nonprofit Boss Who Paid Himself $540K Admits His 40 Daycares Were Really Just One Authored by Arthur Kane via The Center Square , Taxpayer Philanthropy: Billions In Questionable Nonprofit Spending Taxpayer money to nonprofits doubled in the past decade , flooding questionable nonprofits with extensive resources and little oversight from the governments that make the grants, a four-month investigat",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T15:55:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -380,6 +890,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.zerohedge.com/medical/doctors-get-100-fully-vaccinated-toddler-nothing-if-parents-refuse-single-shot",
+"title": "Doctors Get $100 Per Fully Vaccinated Toddler, But Nothing If Parents Refuse A Single Shot",
+"desc": "Doctors Get $100 Per Fully Vaccinated Toddler, But Nothing If Parents Refuse A Single Shot Authored by Jon Fleetwood via Substack , A California health insurance company that failed to meet government-imposed childhood vaccination targets for two consecutive years is offering doctors $100 for every eligible child who completes a specified vaccination series by age two , according to insurance comp",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T13:30:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.zerohedge.com/military/no-silver-bullet-pentagon-admits-small-drones-cant-be-beaten-any-single-system",
 "title": "No Silver Bullet: Pentagon Admits Small Drones Can't Be Beaten By Any Single System",
 "desc": "No Silver Bullet: Pentagon Admits Small Drones Can't Be Beaten By Any Single System Authored by Nicholas Slayton via Task & Purpose , Pentagon's New Handbook On Counter-Drone Tactics Calls For 'Adapting Faster Than The Adversary' The \"fundamentals\" draw from years of lessons learned in the Middle East and Europe, noting the speed at which enemies can adapt their own tactics. Dealing with small dro",
@@ -387,6 +907,16 @@
 "grp": "fringe",
 "pub": "2026-12-29T12:20:00+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/personal-finance/home-prices-just-suffered-their-biggest-monthly-drop-2011-or-rose-seventh-straight",
+"title": "Home Prices Just Suffered Their Biggest Monthly Drop Since 2011... Or Rose For A Seventh Straight Month",
+"desc": "Home Prices Just Suffered Their Biggest Monthly Drop Since 2011... Or Rose For A Seventh Straight Month At 9:00am ET, two official-looking reports told Americans what happened to the value of their homes in October. They disagree completely. First, the one everybody watches. Prices in America's 20 largest cities rose 0.17% in October , according to S&P Cotality Case-Shiller, well above the 0.03% e",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T14:15:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
@@ -410,6 +940,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.zerohedge.com/political/thats-how-theyre-going-get-us-rogan-stunned-snapchats-ai-snitches-student-teachers",
+"title": "\"That's How They're Going To Get Us\": Rogan Stunned As Snapchat's AI Snitches On Student Teacher's Private Joke To FBI",
+"desc": "\"That's How They're Going To Get Us\": Rogan Stunned As Snapchat's AI Snitches On Student Teacher's Private Joke To FBI Via VigilantFox.com , Joe Rogan has a \"holy sh*t\" moment after learning Snapchat's AI reported a student teacher to the FBI over a private joke she sent to three friends. No human flagged it. The AI did. She was ARRESTED in under an hour. Joe Rogan has a \"holy sh*t\" moment after l",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T15:25:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.zerohedge.com/political/they-literally-cant-keep-ai-slop-burying-congresss-lawyers",
 "title": "\"They Literally Can't Keep Up\": AI Slop Is Burying Congress's Lawyers",
 "desc": "\"They Literally Can't Keep Up\": AI Slop Is Burying Congress's Lawyers Chatbots are helping crank out so many bills that the lawyers who write legislation for the House have fallen behind , according to the Democrat about to take over the committee that runs the chamber. His fix is to hire a lot more lawyers. House lawyers are struggling to keep up with a flood of AI-generated legislation, with som",
@@ -417,6 +957,36 @@
 "grp": "fringe",
 "pub": "2026-12-29T10:40:00+00:00",
 "seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/political/white-people-living-british-countryside-gives-minorities-ptsd-taxpayer-report-claims",
+"title": "White People Living In British Countryside Gives Minorities PTSD, Taxpayer Report Claims",
+"desc": "White People Living In British Countryside Gives Minorities PTSD, Taxpayer Report Claims Authored by Steve Watson via Modernity , A new policy paper from the University of Leicester's Centre for Hate Studies claims that Britain's countryside can leave ethnic minorities with symptoms \"consistent with PTSD\". The stress of navigating what the authors call hostility from white people produces fatigue,",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T14:00:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/technology/google-hacked-over-christmas-attacker-walks-gemini-4-code-using-employee-credential",
+"title": "Google Hacked Over Christmas: Attacker Walks Off With Gemini 4 Code Using An Employee Credential",
+"desc": "Google Hacked Over Christmas: Attacker Walks Off With Gemini 4 Code Using An Employee Credential Another day, another frontier model hack. At a time of peak panic about quantum computers breaking bitcoin's cryptography (one day, maybe, in the very, very distant future when quantum computres are actually available for mass consumption), and a regulatory scramble to cripple open weight models which ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T15:10:07+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/technology/musks-next-frontier-spacex-files-plans-605-satellites-orbiting-moon",
+"title": "Musk's Next Frontier: SpaceX Files Plans For 605 Satellites Orbiting The Moon",
+"desc": "Musk's Next Frontier: SpaceX Files Plans For 605 Satellites Orbiting The Moon According to a new filing with the Federal Communications Commission, SpaceX is seeking authorization to operate \"Lunarlink,\" a satellite network that could become the communications backbone of the emerging lunar economy as the US lays the groundwork for a targeted 2028 astronaut return to the lunar surface and large-sc",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T14:20:00+00:00",
+"seen": "2026-12-29T17:06:34.568618+00:00",
 "day": "2026-12-29"
 },
 {
