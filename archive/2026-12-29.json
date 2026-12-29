@@ -1,5 +1,25 @@
 [
 {
+"link": "https://activistpost.com/europe-confronts-the-long-term-cost-of-ukrainian-refugees/",
+"title": "Europe Confronts The Long-Term Cost Of Ukrainian Refugees",
+"desc": "The Swiss canton of Zurich is moving to prevent unemployed Ukrainian refugees from transitioning to regular social welfare benefits beginning in March 2027. The cantonal parliament approved the measure in its first reading by a vote of 112 to 57. Ukrainian refugees who remain unemployed would continue receiving the lower […] The post Europe Confronts The Long-Term Cost Of Ukrainian Refugees appear",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-29T10:44:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://dailysceptic.org/2026/12/29/cubans-in-havana-hope-us-strikes-are-just-the-beginning/",
+"title": "Cubans in Havana Hope US Strikes Are Just the Beginning",
+"desc": "Cubans in both Miami and Havana are desperately hoping Trump’s military intervention will result in the collapse of the hated communist regime that has impoverished their country for more than six decades. The post Cubans in Havana Hope US Strikes Are Just the Beginning appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-29T11:38:38+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://dailysceptic.org/2026/12/29/four-political-betting-tips-for-2027/",
 "title": "Four Political Betting Tips For 2027",
 "desc": "From Marco Rubio's future to Marine Le Pen's ballot box showdown and the odds on a 2027 UK election, here are four political bets that could pay off over the coming year. The post Four Political Betting Tips For 2027 appeared first on The Daily Sceptic .",
@@ -20,6 +40,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://dailysceptic.org/2026/12/29/women-who-predate-on-famous-men/",
+"title": "Women Who Predate on Famous Men",
+"desc": "The moral panic about male celebrities preying on young women ignores an awkward truth, says men's rights activist Bettina Arndt: often, it's the women doing the preying. The post Women Who Predate on Famous Men appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-29T13:00:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
 "title": "DIY Drone Blaster from Microwave Oven Parts",
 "desc": "This microwave drone weapon is firmly in the “Don’t Try This At Home” category, however it is very educational. It’s not [Tech Ingredients] first venture into directive energy devices. This …read more",
@@ -27,6 +57,16 @@
 "grp": "cyber",
 "pub": "2026-12-29T06:00:42+00:00",
 "seen": "2026-12-29T09:14:00.780524+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+"title": "A Muon was Detected to Ring This Bell",
+"desc": "Partaking in the awe of the enormity of the universe, this year [Sean Hodgins] wanted to decorate the Christmas tree with as close to real stars as possible. Detecting particles …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-29T12:00:56+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
 "day": "2026-12-29"
 },
 {
@@ -40,6 +80,26 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+"title": "A Defensive Framework to Mitigate Agentic Attacks",
+"desc": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T12:15:11+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+"title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+"desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T12:03:05+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
 "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
 "desc": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
@@ -47,6 +107,46 @@
 "grp": "cyber",
 "pub": "2026-12-29T07:50:25+00:00",
 "seen": "2026-12-29T09:14:00.780524+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+"title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+"desc": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T12:31:15+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+"title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+"desc": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T12:46:39+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+"title": "Microsoft Defender fails to block malicious sites on iPhones",
+"desc": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-29T10:56:50+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+"title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+"desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-29T09:16:32+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
 "day": "2026-12-29"
 },
 {
@@ -60,6 +160,86 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+"title": "Red Hat takes Ansible Galaxy offline following security breach",
+"desc": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-29T12:28:42+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.darknet.org.uk/2026/12/chainsaw-windows-event-log-sigma-hunting/",
+"title": "Chainsaw – Hunt Windows Event Logs with Sigma Rules",
+"desc": "Install Chainsaw 2.18.3, hunt Windows event logs with Sigma rules, and see why keeping your old mapping file leaves rules that load but never fire.",
+"src": "darknet.org.uk",
+"grp": "cyber",
+"pub": "2026-12-29T09:36:02+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/opinion/castros-guerrillas-split-my-family-two-now-i-dare-hope-free-cuba",
+"title": "One of Castro’s guerrillas split my family in two. Now I dare to hope for a free Cuba",
+"desc": "The United States of America bombed Cuban drone and missile facilities as Donald Trump vows \"Cuba will be free,\" stirring hope among exiles.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T10:00:53+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+"title": "Trump's Havana strike lights fuse on war powers showdown",
+"desc": "Pete Hegseth says U.S. strikes destroyed Cuban attack drones threatening the homeland, as legal experts clash over Donald Trump's Article II war powers.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T10:00:38+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
+"title": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
+"desc": "Thousands of Cuban Americans in Miami's Little Havana chanted for freedom from communism as U.S. strikes hit the regime's drones and missiles.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T09:02:47+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged",
+"title": "Whistleblower lawsuit rocks Minnesota as insider exposes disturbing retaliation over fraud warnings: 'Gagged'",
+"desc": "Minnesota whistleblower Faye Bernstein says the Department of Human Services retaliated for nearly eight years after she warned of fraud vulnerabilities.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T10:00:44+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/travel/grieving-family-digs-up-3-82-carat-diamond-road-trip-stop-something-shiny",
+"title": "Grieving family digs up 3.82-carat diamond on road-trip stop: ‘Something shiny’",
+"desc": "Mike Daurio of Minnesota spotted a \"shiny\" stone just seven minutes into digging at Crater of Diamonds State Park, unearthing a 3.82-carat white diamond with his children in Arkansas.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T10:46:18+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.foxnews.com/world/inside-financial-empire-behind-cubas-communist-regime",
+"title": "Inside the financial empire behind Cuba’s communist regime",
+"desc": "Experts say President Donald Trump's sanctions and lost Venezuelan oil are pushing GAESA, the Cuban military's financial empire, toward bankruptcy.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T11:54:34+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.globalresearch.ca/selected-articles-fidel-castro-ruz-his-legacy-live-forever-truth-revolutionary-instrument-dangers-nuclear-war/5949349",
 "title": "Selected Articles: Fidel Castro Ruz. His Legacy Will Live Forever. Truth as a Revolutionary Instrument. The Dangers of Nuclear War",
 "desc": "Fidel Castro Ruz. His Legacy Will Live Forever. Truth as a Revolutionary Instrument. The Dangers of Nuclear War By Prof Michel Chossudovsky , December 28, 2026 Trump had ordered the military strike on Cuba Sunday night from his luxurious Mar-a-Lago … The post Selected Articles: Fidel Castro Ruz. His Legacy Will Live Forever. Truth as a Revolutionary Instrument. The Dangers of Nuclear War appeared ",
@@ -67,6 +247,86 @@
 "grp": "fringe",
 "pub": "2026-12-29T07:05:54+00:00",
 "seen": "2026-12-29T09:14:00.780524+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.snopes.com/collections/trump-family/",
+"title": "25 fact checks about the Trump family",
+"desc": "From fake photos to financial dealings, we cover it all.",
+"src": "Snopes",
+"grp": "fact",
+"pub": "2026-12-29T11:00:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.survivopedia.com/egg-prices-fell-29-percent-and-the-problem-got-worse/",
+"title": "Egg Prices Fell 29 Percent And The Problem Got Worse",
+"desc": "For the first time in a while, Americans can do their Christmas baking without thinking about the price of eggs. A dozen hit a record $6.23 in March of last year, and by October they were back to $2.32. The USDA expects retail egg prices to average about 29 percent lower across 2026 than in […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2026-12-29T11:25:17+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/china-vows-retaliation-chip-law-trump-wont-sign/",
+"title": "China Vows Retaliation Over Chip Law Trump Won’t Sign, but Its Rare Earth Weapon Is Weakening",
+"desc": "China is threatening to retaliate over a U.S. The post China Vows Retaliation Over Chip Law Trump Won’t Sign, but Its Rare Earth Weapon Is Weakening appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T13:15:58+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/president-trump-reveals-communist-cuban-regime-has-been/",
+"title": "President Trump Reveals Communist Cuban Regime Has Been Funding Far Left Anti American Groups Around the World and in the U.S.",
+"desc": "President Donald Trump said Monday that he ordered a \"precision strike\" against Cuba overnight, telling reporters at a press conference at his Mar-a-Lago club that the operation destroyed a military facility and naval shipyard in the Port of Havana. The post President Trump Reveals Communist Cuban Regime Has Been Funding Far Left Anti American Groups Around the World and in the U.S. appeared first",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T13:00:28+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+"title": "The Worst Hacks of 2026",
+"desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-29T10:00:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/energy/what-happened-when-britains-biggest-bus-company-tried-plug-100-electric-buses",
+"title": "This Is What Happened When Britain's Biggest Bus Company Tried To Plug In 100 Electric Buses",
+"desc": "This Is What Happened When Britain's Biggest Bus Company Tried To Plug In 100 Electric Buses Authored by Michael Kern via OilPrice.com , Grid Constraints Threaten UK Truck And Bus Electrification Goals Delays to connecting to the grid are stifling the UK's push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T11:20:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/brainwashing-children-inside-climate-course-certified-173568-people",
+"title": "\"This Is Brainwashing Of Children\": Inside The Climate Course That 'Certified' 173,568 People",
+"desc": "\"This Is Brainwashing Of Children\": Inside The Climate Course That 'Certified' 173,568 People Authored by Paul Homewood via The Daily Sceptic , Ever heard of the Carbon Literacy Project? No, me neither! According to its website , it is: a UN-recognized, multi-award-winning initiative at the forefront of certified climate learning globally. It exists to provide everyone with access to Carbon Litera",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T10:00:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/everything-lay-rubble-and-ashes-2-dead-10-missing-german-apartment-block-collapses",
+"title": "\"Everything Lay In Rubble And Ashes\": 2 Dead, 10 Missing As German Apartment Block Collapses After Loud Bang",
+"desc": "\"Everything Lay In Rubble And Ashes\": 2 Dead, 10 Missing As German Apartment Block Collapses After Loud Bang Two people are dead and ten are missing after a four-story apartment building collapsed in the western German city of Leverkusen, just north of Cologne, early Monday. Residents told police they heard a loud bang before the building came down . Three people were rescued and taken to the hosp",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T09:20:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
 "day": "2026-12-29"
 },
 {
@@ -80,6 +340,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/raul-castro-reportedly-instructs-family-kill-him-rather-face-maduro-style-capture",
+"title": "Raul Castro Reportedly Instructs Family To Kill Him Rather Than Face Maduro-Style Capture By Special Forces",
+"desc": "Raul Castro Reportedly Instructs Family To Kill Him Rather Than Face Maduro-Style Capture By Special Forces Former Cuban President Raúl Castro , a 95-year-old communist revolutionary and the younger brother of the late Fidel Castro, has reportedly instructed his family to kill him if Delta Force operators or Navy SEALs attempt to capture him in a daring raid similar to the one that resulted in the",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T13:00:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/russia-should-pay-uk-pm-eyes-frozen-billions-ukraine-faces-massive-2027-budget-hole",
 "title": "\"Russia Should Pay\": UK PM Eyes Frozen Billions As Ukraine Faces Massive 2027 Budget Hole",
 "desc": "\"Russia Should Pay\": UK PM Eyes Frozen Billions As Ukraine Faces Massive 2027 Budget Hole Authored by Kyle Anzalone via The Libertarian Institute , UK Prime Minister Andy Burnham plans to push his European counterparts to use more of Russia's frozen assets to support Ukraine. \"To me, it is very simple: Russia should pay for the damage it is causing. It must be held accountable for its actions in e",
@@ -90,6 +360,16 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://www.zerohedge.com/markets/gated-full-year-ares-caps-private-credit-withdrawals-again-119-shares-head-exit",
+"title": "Gated For A Full Year: Ares Caps Private Credit Withdrawals Again As 11.9% Of Shares Head For The Exit",
+"desc": "Gated For A Full Year: Ares Caps Private Credit Withdrawals Again As 11.9% Of Shares Head For The Exit Back in March, when Ares first gated investors in its flagship private credit fund , 11.6% of the shares wanted out and it felt like a crisis. Nine months later 11.9% want out, and it is called \"easing.\" According to Bloomberg , Ares Management has limited withdrawals from the Ares Strategic Inco",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T11:55:54+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://www.zerohedge.com/medical/congolese-mob-douses-nurse-gasoline-day-after-who-posts-feel-good-ebola-video",
 "title": "Congolese Mob Douses Nurse In Gasoline A Day After WHO Posts Feel-Good Ebola Video",
 "desc": "Congolese Mob Douses Nurse In Gasoline A Day After WHO Posts Feel-Good Ebola Video The World Health Organization posted a feel-good Christmas Day video from Beni, an Ebola-stricken city in eastern Congo, saying its teams have \"helped turn resistance into support\" among locals who once opposed a new treatment center. North Kivu Province is one of the areas worst affected by the #Ebola outbreak. In ",
@@ -97,6 +377,56 @@
 "grp": "fringe",
 "pub": "2026-12-29T07:50:00+00:00",
 "seen": "2026-12-29T09:14:00.780524+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/military/no-silver-bullet-pentagon-admits-small-drones-cant-be-beaten-any-single-system",
+"title": "No Silver Bullet: Pentagon Admits Small Drones Can't Be Beaten By Any Single System",
+"desc": "No Silver Bullet: Pentagon Admits Small Drones Can't Be Beaten By Any Single System Authored by Nicholas Slayton via Task & Purpose , Pentagon's New Handbook On Counter-Drone Tactics Calls For 'Adapting Faster Than The Adversary' The \"fundamentals\" draw from years of lessons learned in the Middle East and Europe, noting the speed at which enemies can adapt their own tactics. Dealing with small dro",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T12:20:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/personal-finance/plenty-brands-verge-bankruptcy-americas-restaurant-bloodbath-could-get-much-worse",
+"title": "\"Plenty Of Brands On Verge Of Bankruptcy\": America's Restaurant Bloodbath Could Get Much Worse Next Year",
+"desc": "\"Plenty Of Brands On Verge Of Bankruptcy\": America's Restaurant Bloodbath Could Get Much Worse Next Year America's restaurant industry has been fried this year , with mounting financial distress as cash-strapped consumers dialed back discretionary spending and operators grappled with stubbornly high food, labor and fuel costs, elevated borrowing rates and sliding foot traffic, culminating in a wav",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T12:40:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/political/life-brian-made-him-legend-islam-tweets-got-john-cleese-referred-uks-counter-terror",
+"title": "Life Of Brian Made Him A Legend, But Islam Tweets Got John Cleese Referred To UK's Counter-Terror Program",
+"desc": "Life Of Brian Made Him A Legend, But Islam Tweets Got John Cleese Referred To UK's Counter-Terror Program Authored by Tom Slater via Spiked , How Britain Became A Dangerous Place To Diss Islam In 2027, we need to take a torch to our backdoor blasphemy laws. 2026 began with Iranian rebels taking to the streets in vain hopes of throwing off an Islamic theocracy where the punishment for blasphemy - o",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T08:35:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/political/they-literally-cant-keep-ai-slop-burying-congresss-lawyers",
+"title": "\"They Literally Can't Keep Up\": AI Slop Is Burying Congress's Lawyers",
+"desc": "\"They Literally Can't Keep Up\": AI Slop Is Burying Congress's Lawyers Chatbots are helping crank out so many bills that the lawyers who write legislation for the House have fallen behind , according to the Democrat about to take over the committee that runs the chamber. His fix is to hire a lot more lawyers. House lawyers are struggling to keep up with a flood of AI-generated legislation, with som",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T10:40:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://www.zerohedge.com/weather/powerful-noreaster-leaves-650000-customers-without-power-across-us-east",
+"title": "Powerful Nor'easter Leaves 650,000 Customers Without Power Across US East",
+"desc": "Powerful Nor'easter Leaves 650,000 Customers Without Power Across US East Back-to-back monster storms have battered the Mid-Atlantic and Northeast over the Christmas holiday break and into the final week of the year. The latest, a powerful nor'easter , pummeled the Eastern Seaboard on Monday, while heavy snow blanketed the central Appalachians, particularly western Maryland and the higher elevatio",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T12:00:00+00:00",
+"seen": "2026-12-29T13:23:36.649090+00:00",
 "day": "2026-12-29"
 }
 ]
