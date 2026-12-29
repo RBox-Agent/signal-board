@@ -40,6 +40,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://activistpost.com/common-medications-may-change-your-gut-for-years/",
+"title": "Common Medications May Change Your Gut for Years",
+"desc": "Someone who finished a round of antibiotics three years ago might assume the drug left their system long ago. But their gut microbiome may still carry measurable traces of that exposure — traces that influence which bacteria thrive, which have disappeared, and how well the entire ecosystem functions. Medications don’t […] The post Common Medications May Change Your Gut for Years appeared first on ",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2026-12-29T02:37:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://activistpost.com/rem-sleep-linked-to-lower-risk-of-83-diseases-study-of-95000-people-finds/",
 "title": "REM Sleep Linked to Lower Risk of 83 Diseases, Study of 95,000 People Finds",
 "desc": "Researchers who analyzed data from more than 95,000 people followed for nine years have found that those who spent a larger portion of the night in REM sleep were less likely to develop 83 different diseases, according to a study published September 17 in the open-access journal PLOS Medicine. The […] The post REM Sleep Linked to Lower Risk of 83 Diseases, Study of 95,000 People Finds appeared fir",
@@ -180,6 +190,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+"title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+"desc": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-29T03:00:50+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
 "title": "Open-Source Laser Powder Bed Fusion Machine",
 "desc": "Although research teams in various labs had been building proprietary 3D printers for commercial applications since the ’80s, it wasn’t until low-cost open-source 3D printing came around in the late …read more",
@@ -277,6 +297,16 @@
 "grp": "fact",
 "pub": "2026-12-28T18:29:30+00:00",
 "seen": "2026-12-28T20:58:26.009748+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-prince-harry-arguing-at-buckingham-palace-christmas-ai.html",
+"title": "Fact Check: FAKE Video Shows Prince Harry Arguing At Buckingham Palace On Christmas -- Video Is AI-Generated",
+"desc": "Does a video show Prince Harry losing his temper at Buckingham Palace after he and Meghan were told there was \"no room\" for them at Christmas? No, that's not true: Google's SynthID Detector determined that the video was \"made or...",
+"src": "Lead Stories",
+"grp": "fact",
+"pub": "2026-12-29T02:31:24+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -480,6 +510,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+"title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+"desc": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T03:48:40+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
 "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
 "desc": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
@@ -510,6 +550,46 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+"title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+"desc": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T03:17:05+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+"title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+"desc": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T04:18:04+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+"title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+"desc": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T04:07:44+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+"title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+"desc": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T03:01:25+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
 "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
 "desc": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
@@ -517,6 +597,16 @@
 "grp": "cyber",
 "pub": "2026-12-28T16:09:24+00:00",
 "seen": "2026-12-28T17:10:08.284854+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+"title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+"desc": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T03:36:54+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -537,6 +627,16 @@
 "grp": "cyber",
 "pub": "2026-12-28T17:00:39+00:00",
 "seen": "2026-12-28T20:58:26.009748+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+"title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+"desc": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-29T03:18:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -900,6 +1000,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest",
+"title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+"desc": "A New York City traffic agent accused of rape was detained by immigration officials on Christmas Eve, according to the Department of Homeland Security.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-29T02:14:47+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
 "title": "After U.S. strikes on Havana, Florida official warns drone danger is far from over",
 "desc": "Florida Lt. Gov. Jay Collins warns cheap drone warfare threatens the U.S. homeland, saying Havana's possible hidden stockpiles could have survived the Port of Havana strikes.",
@@ -1090,6 +1200,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.globalresearch.ca/us-congress-pushes-100-f-16s-ukraine-peacekeepers-russian-territory/5949250",
+"title": "US Congress Pushes for 100 F-16s to Ukraine and Peacekeepers on Russian Territory",
+"desc": "The initiative to sell 100 American F-16s to Kiev and the proposal to deploy international peacekeeping forces on Russian territory are further examples of American congressmen lobbying for Ukrainian interests , even at the risk of jeopardizing the United States’ … The post US Congress Pushes for 100 F-16s to Ukraine and Peacekeepers on Russian Territory appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-29T03:38:10+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.globalresearch.ca/us-israel-pushing-lebanon-civil-war/5949195",
 "title": "US and Israel Are Pushing Lebanon Towards Civil War",
 "desc": "Lebanon is confronting multiple crises at once. From the Beirut port explosion investigation, the future of the United Nations Interim Force in Lebanon (UNIFIL), Israeli occupation and Hezbollah’s weapons. Rather than encouraging diplomatic solutions to the outstanding disputes among Lebanese … The post US and Israel Are Pushing Lebanon Towards Civil War appeared first on Global Research .",
@@ -1097,6 +1217,16 @@
 "grp": "fringe",
 "pub": "2026-12-28T17:03:55+00:00",
 "seen": "2026-12-28T17:10:08.284854+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.globalresearch.ca/war-cuba-washington-sanctions-regime-change-politics-fail-tests-liberty-humanity/5949256",
+"title": "War on Cuba: Washington’s Sanctions and Regime-Change Politics Fail the Tests of Liberty and Humanity",
+"desc": "A recent article in The New York Times reports that at least three, and possibly up to six, Cuban officials in Havana have been offered exile in Turkey, including President Miguel Díaz-Canel and former President Raúl Castro, who is currently … The post War on Cuba: Washington’s Sanctions and Regime-Change Politics Fail the Tests of Liberty and Humanity appeared first on Global Research .",
+"src": "Global Research",
+"grp": "fringe",
+"pub": "2026-12-29T03:40:16+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -1147,6 +1277,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-29T02:08:01.578883+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-28-china-completes-two-trade-probes-us-actions.html",
+"title": "China Completes Two Trade Probes Into U.S. Actions, Delays Release of Findings",
+"desc": "(NaturalNews) China has completed two trade barrier investigations into U.S. actions that, according to Beijing, undermine global production and supply chains and i...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -1270,6 +1410,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-28-research-integrity-crisis-fabricated-references-biomedical-papers.html",
+"title": "Research integrity crisis deepens: Fabricated references found in thousands of biomedical papers",
+"desc": "(NaturalNews) Automated analysis of 2.5 million biomedical papers found 4,046 fabricated references across 2,810 articles, with fake citation rates surging from...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-28-researcher-reports-anthropics-claude-removed-protein-sequences.html",
 "title": "Stanford Researcher Reports Anthropic’s Claude Silently Removed Protein Sequences From Training Data",
 "desc": "(NaturalNews) A Stanford University PhD student has said that Anthropic's Claude Opus AI model secretly removed full protein sequences from his team's supervised fi...",
@@ -1310,6 +1460,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.naturalnews.com/2026-12-28-secret-society-knowledge-lost-civilization-pyramid-builders.html",
+"title": "Author Claims Secret Society Transmitted Knowledge of Lost Civilization to Pyramid Builders",
+"desc": "(NaturalNews) British author Graham Hancock told the Daily Mail that he believes a mysterious secret society 'in the business of rebuilding civilizations' may have ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.naturalnews.com/2026-12-28-skin-health-food-categories-identified-by-nutrition-practitioners.html",
 "title": "Dietary Recommendations for Skin Health: Nine Food Categories Identified by Nutrition Practitioners",
 "desc": "(NaturalNews) A nutrition article published on PaleoHacks has identified nine categories of whole foods associated with improved skin appearance, positioning dietar...",
@@ -1327,6 +1487,16 @@
 "grp": "fringe",
 "pub": null,
 "seen": "2026-12-28T17:10:08.284854+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.naturalnews.com/2026-12-28-survey-workers-using-ai-forgotten-parts-job.html",
+"title": "Survey: Nearly Half of AI-Using Workers Say They’ve Forgotten How to Perform Parts of Their Job",
+"desc": "(NaturalNews) Forty-six percent of employed Americans who regularly use artificial intelligence (AI) tools at work said they have forgotten how to perform some job ...",
+"src": "NaturalNews",
+"grp": "fringe",
+"pub": null,
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -1490,6 +1660,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.technocracy.news/ai-just-blew-up-michael-manns-hockey-stick/",
+"title": "AI Just Blew Up Michael Mann’s Hockey Stick",
+"desc": "\"Massive religion on religion violence\" speaks to the critics of Michael Mann's hockey stick model of global warming and his supporters, who really are like religious zealots. My late friend, Dr. Tim Ball, a famed climatology professor in Canada who died in 2022, disgraced Mann in the Canadian court system after he was sued by Mann for criticizing his hockey stick graph.",
+"src": "Technocracy News",
+"grp": "fringe",
+"pub": "2026-12-29T04:02:17+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/armed-drone-likely-russian-geran-5-explodes-poland/",
 "title": "Armed Drone, Likely a Russian Geran-5, Explodes in Poland as Strikes on Ukraine Resume After Christmas Truce",
 "desc": "A drone carrying a warhead crossed from Ukraine into Poland, a NATO member, on the evening of December 26 and exploded near the village of Miętkie-Kolonia. The post Armed Drone, Likely a Russian Geran-5, Explodes in Poland as Strikes on Ukraine Resume After Christmas Truce appeared first on The Gateway Pundit .",
@@ -1550,6 +1730,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/cctv-footage-shows-moment-us-strikes-hit-naval/",
+"title": "CCTV Footage Shows Moment US Missiles Hit Naval Shipyard in Havana (VIDEO)",
+"desc": "CCTV footage showed the moment US strikes hit drone warehouse units in Havana, Cuba early Monday morning. The post CCTV Footage Shows Moment US Missiles Hit Naval Shipyard in Havana (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T02:40:12+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/christmas-eve-raid-burns-christian-community-nigeria-governor/",
 "title": "Christmas Eve Raid Burns Christian Community in Nigeria; Governor Orders Residents of Second Village Relocated",
 "desc": "Suspected Boko Haram fighters attacked two communities in Nigeria's Adamawa State late on Christmas Eve, burning homes and shops and stealing food and livestock. The post Christmas Eve Raid Burns Christian Community in Nigeria; Governor Orders Residents of Second Village Relocated appeared first on The Gateway Pundit .",
@@ -1587,6 +1777,16 @@
 "grp": "fringe",
 "pub": "2026-12-28T19:20:28+00:00",
 "seen": "2026-12-28T20:58:26.009748+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/counties-western-maryland-want-leave-state-become-part/",
+"title": "Counties in Western Maryland Want to Leave the State and Become Part of West Virginia (VIDEO)",
+"desc": "You have probably heard of the Greater Idaho Movement, where a bunch of counties in eastern Oregon want to leave the state and become part of Idaho because they are sick of Oregon's crazy left wing politics. The post Counties in Western Maryland Want to Leave the State and Become Part of West Virginia (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T03:20:34+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -1760,6 +1960,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/jessica-tarlov-didnt-think-all-mamdanis-tax-rich/",
+"title": "Jessica Tarlov Didn’t Think All of Mamdani’s ‘Tax the Rich’ Talk Would Apply to HER (VIDEO)",
+"desc": "Jessica Tarlov, a liberal host on FOX News, recently complained about the amount of money that New York City wants... The post Jessica Tarlov Didn’t Think All of Mamdani’s ‘Tax the Rich’ Talk Would Apply to HER (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T03:00:27+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/look-trump-administration-releases-photos-communist-cubas-drone/",
 "title": "LOOK: Trump Administration Releases Photos of Communist Cuba’s Drone Arsenal — Underwater Vehicles, Attack Drones and Naval Weapons Just 90 Miles from American Shores",
 "desc": "President Donald Trump released a series of photographs early Monday morning showing what his administration identified as Communist Cuba’s growing arsenal of aerial and maritime drones, just minutes before announcing that the United States had launched a precision military strike against the regime. The post LOOK: Trump Administration Releases Photos of Communist Cuba’s Drone Arsenal — Underwater",
@@ -1777,6 +1987,16 @@
 "grp": "fringe",
 "pub": "2026-12-28T22:00:35+00:00",
 "seen": "2026-12-29T02:08:01.578883+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/report-crime-far-left-portland-oregon-keeps-going/",
+"title": "REPORT: Crime in Far Left Portland, Oregon Keeps GOING UP",
+"desc": "Crime in the progressive utopia of Portland, Oregon has been awful for years and now it's going up. The post REPORT: Crime in Far Left Portland, Oregon Keeps GOING UP appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T03:40:10+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -1910,6 +2130,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/video-us-strikes-suspected-mine-laying-iranian-sea/",
+"title": "VIDEO: US Strikes Suspected Mine-Laying Iranian Sea Drone in Strait of Hormuz",
+"desc": "US forces fired on an Iranian sea drone, which was suspected of laying mines, in the Strait of Hormuz on Monday. The post VIDEO: US Strikes Suspected Mine-Laying Iranian Sea Drone in Strait of Hormuz appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T02:20:05+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.thegatewaypundit.com/2026/12/virginia-mayoral-election-voided-after-three-judge-panel/",
 "title": "Virginia Mayoral Election Voided After Three-Judge Panel Finds Winner Didn’t Even Live in the Town He Was Elected to Lead",
 "desc": "A panel of Virginia judges has reportedly thrown out the results of a mayoral election in the small town of McKenney after determining that the winning candidate didn’t even live within the town limits, The Progress-Index reported. The post Virginia Mayoral Election Voided After Three-Judge Panel Finds Winner Didn’t Even Live in the Town He Was Elected to Lead appeared first on The Gateway Pundit ",
@@ -1917,6 +2147,16 @@
 "grp": "fringe",
 "pub": "2026-12-29T01:20:28+00:00",
 "seen": "2026-12-29T02:08:01.578883+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.thegatewaypundit.com/2026/12/watch-cnn-host-get-schooled-human-rights-activist/",
+"title": "Watch a CNN Host Get SCHOOLED by a Human Rights Activist in Cuba (VIDEO)",
+"desc": "A CNN host went looking for criticism of the Trump administration but things didn't work out the way he planned. The post Watch a CNN Host Get SCHOOLED by a Human Rights Activist in Cuba (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-29T04:10:16+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -2180,6 +2420,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.zerohedge.com/geopolitical/unemployment-22-debt-17-gdp-russias-collapse-never-came-and-now-its-cashing-iran-war",
+"title": "Unemployment 2.2%, Debt 17% Of GDP: Russia's Collapse Never Came, And Now It's Cashing In On The Iran War",
+"desc": "Unemployment 2.2%, Debt 17% Of GDP: Russia's Collapse Never Came, And Now It's Cashing In On The Iran War Authored by Larry C. Johnson via Sonar21 , The \"Gas Station\" Bought The Trucks: How Russia Is Cashing In On Our War Before diving into today's piece I want to wish all who celebrate Christmas - whether on the 25th or on the 7th of January - a wish for a blessed Christmas. For those who are not",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T01:55:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/we-warned-you-saudi-officials-say-they-cautioned-washington-iran-hit-gulf",
 "title": "'We Warned You': Saudi Officials Say They Cautioned Washington Before Iran Hit The Gulf",
 "desc": "'We Warned You': Saudi Officials Say They Cautioned Washington Before Iran Hit The Gulf Authored by Austin White via American Thinker , America's global power rests on more than military and economic strength. Its alliances extend Washington's influence, share security costs, and help confront threats on several fronts. The 2026 National Defense Strategy treats alliances as part of America's \"defe",
@@ -2187,6 +2437,26 @@
 "grp": "fringe",
 "pub": "2026-12-28T10:00:00+00:00",
 "seen": "2026-12-28T13:29:40.132876+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/we-will-not-be-able-end-war-without-talking-putin-finlands-president-admits",
+"title": "\"We Will Not Be Able To End This War\" Without Talking To Putin, Finland's President Admits",
+"desc": "\"We Will Not Be Able To End This War\" Without Talking To Putin, Finland's President Admits Authored by Andrew Korybko via Substack , Stubb Is The Only Mainstream EU Leader Who Could Convince The Rest To Cut A Deal With Russia Unlike Slovakia's Robert Fico, Stubb wields extensive influence among his EU peers, and the surprising degree of pragmatism that he just exhibited towards Russia in his lates",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T05:35:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/what-are-cubas-actual-military-capabilities-should-us-invade",
+"title": "What Are Cuba's Actual Military Capabilities Should The US Invade?",
+"desc": "What Are Cuba's Actual Military Capabilities Should The US Invade? Much like the buildup to US military operations in Venezuela which essentially ended Nicolas Maduro's illegitimate presidency overnight, there has been a parade of doomsday predictions made by pro-Cuba elements in the event that regime change is attempted within the communist country. The question is, is there any validity to the w",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T02:20:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -2280,6 +2550,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.zerohedge.com/markets/putin-expresses-rare-regret-after-unintentional-russian-missile-breach-over-finland",
+"title": "Putin Expresses Rare Regret After 'Unintentional' Russian Missile Breach Over Finland",
+"desc": "Putin Expresses Rare Regret After 'Unintentional' Russian Missile Breach Over Finland The fact that an 'errant' large Russian cruise missile breached a NATO country's territory is deeply unsettling, and it raises the possibility that it could happen again . We earlier detailed the event from last Wednesday: a Finnish F/A-18 shot down what was \"highly likely a Russian KH-101 cruise missile, and it ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T03:10:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.zerohedge.com/markets/sam-altman-said-no-bunkers-going-help-anyone-and-yet-he-went-full-fallout-grid-ranch",
 "title": "Sam Altman Said \"No Bunker's Going To Help Anyone\" - And Yet, He Went Full 'Fallout' With Off-Grid Ranch",
 "desc": "Sam Altman Said \"No Bunker's Going To Help Anyone\" - And Yet, He Went Full 'Fallout' With Off-Grid Ranch Sam Altman has gone full prepper. The OpenAI CEO is putting about $2.2 million of off-grid solar, backup generators and propane storage into his 950-acre Napa Valley ranch , county permits show - prompting Sen. Bernie Sanders to ask why Altman and other billionaires are \"preparing for doomsday,",
@@ -2310,6 +2590,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.zerohedge.com/military/apollo-8-appears-have-photographed-h-bomb-blast-were-astronauts-told-it-was-coming",
+"title": "Apollo 8 Appears To Have Photographed An H-Bomb Blast. Were The Astronauts Told It Was Coming?",
+"desc": "Apollo 8 Appears To Have Photographed An H-Bomb Blast. Were The Astronauts Told It Was Coming? A photo taken by the Apollo 8 astronauts on their way home from the Moon in December 1968 appears to show a Chinese hydrogen bomb exploding on Earth, and it sat unnoticed in NASA's public archive for 58 years . An AI chatbot picked it out this month. Now a note in the Apollo Flight Journal, the mission's",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T04:50:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.zerohedge.com/military/nasa-chief-cites-unsettling-things-space-doesnt-say-what-they-are",
 "title": "NASA Chief Cites 'Unsettling Things' In Space, Doesn't Say What They Are",
 "desc": "NASA Chief Cites 'Unsettling Things' In Space, Doesn't Say What They Are Authored by Veronika Kyrylenko via The Libertarian Institute , NASA Administrator Jared Isaacman says American astronauts will need military protection on the Moon as Washington moves forward with plans to establish a permanent lunar outpost. Speaking at NASA's Johnson Space Center in Houston on December 21, Isaacman argued t",
@@ -2327,6 +2617,16 @@
 "grp": "fringe",
 "pub": "2026-12-28T08:30:00+00:00",
 "seen": "2026-12-28T09:24:37.931367+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/personal-finance/new-zealand-joins-canada-telling-citizens-hoard-cash-uk-pm-asks-what-happens-if",
+"title": "New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
+"desc": "New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down Authored by Michael Snyder via The Economic Collapse , What would you do if you woke up some morning and you couldn't get a single dime out of your bank? This is a very real threat, and I will describe how it could actually happen in this article. We are far more vulnerable than most people reali",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T03:35:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
@@ -2370,6 +2670,16 @@
 "day": "2026-12-28"
 },
 {
+"link": "https://www.zerohedge.com/political/first-anti-data-center-protests-now-china-linked-ngos-issue-emergency-mobilization",
+"title": "From Data Centers To Cuba, The NGO Astroturf Machine Pivots Hard",
+"desc": "From Data Centers To Cuba, The NGO Astroturf Machine Pivots Hard The overnight US strikes on Cuban military installations have ignited rage amongst both the left, and the anti-war right (who elected Trump to literally not do everything he's done militarily since taking office). It's a true horseshoe issue - and as regular readers know, a massive glut of dark money tends to come out of the woodwork",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T04:00:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
+"day": "2026-12-28"
+},
+{
 "link": "https://www.zerohedge.com/political/funding-fury-taxpayers-unwittingly-sent-452m-groups-praised-terrorists",
 "title": "Funding Fury: Taxpayers Unwittingly Sent $452M To Groups That Praised Terrorists",
 "desc": "Funding Fury: Taxpayers Unwittingly Sent $452M To Groups That Praised Terrorists Authored by Open the Books via Substack , The U.S. has seen at least a dozen planned or realized domestic terror attacks in 2026 , per testimony from the Department of Homeland Security. The FBI says more than 640 plots were foiled the year prior. Meanwhile, taxpayers have unwittingly been underwriting the hateful rhe",
@@ -2397,6 +2707,16 @@
 "grp": "fringe",
 "pub": "2026-12-28T19:15:00+00:00",
 "seen": "2026-12-28T20:58:26.009748+00:00",
+"day": "2026-12-28"
+},
+{
+"link": "https://www.zerohedge.com/political/i-am-not-putting-any-more-pro-life-professor-takes-her-university-court",
+"title": "\"I Am Not Putting Up With This Any More\": Pro-Life Professor Takes Her University To Court",
+"desc": "\"I Am Not Putting Up With This Any More\": Pro-Life Professor Takes Her University To Court Authored by AAP via The Epoch Times , A pro-life activist and the Australian university accusing her of repeated misconduct have been urged by a leading judge to cut to the chase. University of Adelaide law professor Joanna Howe is suing her employer, Adelaide University, over a perceived campaign to silence",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-29T02:45:00+00:00",
+"seen": "2026-12-29T06:00:32.976202+00:00",
 "day": "2026-12-28"
 },
 {
