@@ -1,5 +1,25 @@
 [
 {
+"link": "https://21stcenturywire.com/2026/12/30/manufacturing-fear-inside-the-secret-israeli-influence-campaign-in-france/",
+"title": "Manufacturing Fear: Inside the Secret Israeli Influence Campaign in France",
+"desc": "Freddie Ponton | Israeli influence operations lobbying and far right alliances weaponize Islamophobia in France to advance nationalist power.",
+"src": "21st Century Wire",
+"grp": "fringe",
+"pub": "2026-12-30T12:58:21+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://dailysceptic.org/2026/12/30/get-the-poisonous-white-privilege-propaganda-out-of-our-classrooms/",
+"title": "Get the Poisonous ‘White Privilege’ Propaganda Out of Our Classrooms",
+"desc": "Only 14% of white British boys on free school meals end up going to university, compared to 46% of black and Asian boys on FSM. So why are classrooms still telling poor white boys they're 'privileged'? The post Get the Poisonous ‘White Privilege’ Propaganda Out of Our Classrooms appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2026-12-30T11:00:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
 "link": "https://dailysceptic.org/2026/12/30/heatstroke-at-the-ft-climate-alarm-finds-its-new-hook/",
 "title": "Heatstroke at the FT: Climate Alarmism Finds New Way to Deny Reality",
 "desc": "The FT is at it again, blaming heat for health problems like kidney disease and heart attacks. But Tilak Doshi points out that the cold kills far more people and we've got pretty good at dealing with the heat. The post Heatstroke at the FT: Climate Alarmism Finds New Way to Deny Reality appeared first on The Daily Sceptic .",
@@ -30,6 +50,16 @@
 "day": "2026-12-30"
 },
 {
+"link": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
+"title": "Make a Mini-Mechanic Manikin",
+"desc": "It’s the morning after the day before, a new 3D printer appeared under the tree, and everything looks like a 3D printer project. If you have younglings who like robots …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2026-12-30T12:00:47+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
 "link": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
 "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
 "desc": "The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks. For example, making unmodified Nintendo …read more",
@@ -50,6 +80,16 @@
 "day": "2026-12-30"
 },
 {
+"link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+"title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+"desc": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2026-12-30T11:42:48+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
 "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
 "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
 "desc": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
@@ -60,6 +100,26 @@
 "day": "2026-12-30"
 },
 {
+"link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+"title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+"desc": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-30T12:51:52+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+"title": "Coinbase says Christmas Day hack didn't affect customer funds",
+"desc": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-30T09:16:32+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
 "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
 "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
 "desc": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
@@ -67,6 +127,46 @@
 "grp": "cyber",
 "pub": "2026-12-30T08:14:11+00:00",
 "seen": "2026-12-30T09:08:00.807648+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+"title": "Webinar: Why protecting passwords is no longer enough",
+"desc": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+"src": "BleepingComputer",
+"grp": "cyber",
+"pub": "2026-12-30T13:10:18+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.foxnews.com/opinion/joy-reid-debate-ai-chatbot-shows-left-anger-when-it-cant-censor",
+"title": "Joy Reid’s debate with AI chatbot shows the left’s anger when it can’t censor",
+"desc": "Joy Reid pressed AI chatbot Emma to call the so-called Gaza genocide \"wrong,\" claiming 70,000 Palestinians were killed, but the bot refused to take a side.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-30T10:00:51+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.foxnews.com/opinion/mike-davis-sen-slotkin-reform-court-act-judicial-heist",
+"title": "MIKE DAVIS: Sen Slotkin's 'Reform the Court Act' is a judicial heist",
+"desc": "President Trump built a constitutionalist Supreme Court majority, but Sen. Elissa Slotkin's bill targets Roberts, Thomas and Alito for replacement.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-30T12:56:38+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.foxnews.com/politics/democrats-attack-trump-cuba-strike-clinton-obama-biden-bypassed-congress",
+"title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
+"desc": "Donald Trump's Cuba strike on Truth Social claimed to target drones and missiles, but Chuck Schumer says the Gang of Eight was never briefed in advance.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2026-12-30T13:00:42+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
 "day": "2026-12-30"
 },
 {
@@ -120,6 +220,66 @@
 "day": "2026-12-30"
 },
 {
+"link": "https://www.thegatewaypundit.com/2026/12/democratic-rep-mark-takano-lays-his-legislative-priorities/",
+"title": "Democrat Rep. Mark Takano Lays Out His Legislative Priorities For 2027 – Priorities That President Trump Is Already Working On… – (EXCLUSIVE INTERVIEW)",
+"desc": "Rep. The post Democrat Rep. Mark Takano Lays Out His Legislative Priorities For 2027 – Priorities That President Trump Is Already Working On… – (EXCLUSIVE INTERVIEW) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2026-12-30T13:00:25+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+"title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+"desc": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+"src": "WIRED Security",
+"grp": "cyber",
+"pub": "2026-12-30T11:00:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.zerohedge.com/ai/ai-shook-world-2026-brace-yourselves-2027-experts-say",
+"title": "AI Rocked 2026, And If Your Bot Buys Something You Never Approved, Major Banks Now Say That's On You",
+"desc": "AI Rocked 2026, And If Your Bot Buys Something You Never Approved, Major Banks Now Say That's On You Authored by Jacob Burg via The Epoch Times , Rapid developments in artificial intelligence radically transformed the world and how humans live their lives in 2026. From the labor economy to digital security and the foundations of the internet, innovations are creating ripple effects that will resha",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-30T11:30:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.zerohedge.com/ai/anthropic-pulled-one-secret-scanner-out-claude-users-just-found-two-more-device-trackers",
+"title": "Anthropic Ripped Out Claude's Secret Scanner... Then Users Found Another With A Remote Trigger",
+"desc": "Anthropic Ripped Out Claude's Secret Scanner... Then Users Found Another With A Remote Trigger Days after Anthropic pulled a hidden device scanner called Umber Finch out of Claude's desktop app, users found two more tools for identifying people's computers. One could be switched on remotely by Anthropic , and quickly disappeared Tuesday night after users caught Claude downloading code for it. The ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-30T12:20:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/americans-cuba-told-shelter-place-faa-lifts-airspace-restrictions-every-except-eastern",
+"title": "Americans In Cuba Told To \"Shelter In Place\" As FAA Lifts Airspace Restrictions Everywhere Except Eastern Cuba",
+"desc": "Americans In Cuba Told To \"Shelter In Place\" As FAA Lifts Airspace Restrictions Everywhere Except Eastern Cuba Nearly two days after F-35 stealth fighter jets pounded military facilities in Havana with dozens of precision-guided bombs, the US Embassy in Havana issued a new security alert advising all Americans in Cuba to shelter in place and limit their visibility in public spaces amid elevated te",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-30T12:40:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/brussels-cheat-code-ukraine-losing-ukrainians",
+"title": "Brussels' 'Cheat Code' For Ukraine Is Losing The Ukrainians",
+"desc": "Brussels' 'Cheat Code' For Ukraine Is Losing The Ukrainians Authored by Remix News Staff via Remix News , For over a decade, Western policymakers and institutions thought they had a channel to control Ukraine through anti-corruption bodies that were treated as a kind of constitutional cheat code. Ukraine has had a real corruption problem and the West wanted to cut through that while also maintaini",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-30T08:30:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/finland-taps-dutch-tech-air-defense-radar-after-russian-missile-breach",
 "title": "Finland Taps Dutch Tech For Air Defense Radar After Russian Missile Breach",
 "desc": "Finland Taps Dutch Tech For Air Defense Radar After Russian Missile Breach Finland is rapidly seeking to boost its air defenses after last week's dangerous close-call involving an errant Russian cruise missile which breached its airspace. We earlier detailed the event from last Wednesday: a Finnish F/A-18 shot down what was \"highly likely a Russian KH-101 cruise missile, and it contained explosive",
@@ -167,6 +327,46 @@
 "grp": "fringe",
 "pub": "2026-12-30T05:05:40+00:00",
 "seen": "2026-12-30T09:08:00.807648+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.zerohedge.com/markets/spiegels-war-christmas-lights-backfires-readers-post-photos-its-own-glowing-tower-night",
+"title": "Spiegel's War On Christmas Lights Backfires As Readers Post Photos Of Its Own Glowing Tower At Night",
+"desc": "Spiegel's War On Christmas Lights Backfires As Readers Post Photos Of Its Own Glowing Tower At Night Authored by Remix News Staff via Remix News , German magazine Der Spiegel ran a scolding hit-piece on Christmas lights, writing that the traditional light chains and illuminated façades produce a major environmental burden. The magazine wrote that the lights confuse migratory birds and result in tr",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-30T10:00:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.zerohedge.com/markets/us-automakers-fear-fallout-trumps-proposed-50-tariffs-canada",
+"title": "U.S. Automakers Fear Fallout From Trump’s Proposed 50% Tariffs On Canada",
+"desc": "U.S. Automakers Fear Fallout From Trump’s Proposed 50% Tariffs On Canada U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC . Trump threatened in August to double import duties on Canadian vehicles, auto parts and steel to 50 per cent",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-30T10:45:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.zerohedge.com/personal-finance/crazy-people-who-you-milk-cows-kering-ceo-describes-luxurys-best-customers",
+"title": "\"Crazy People\" Who \"You Milk Like Cows\": Gucci-Owner Kering CEO Describes Luxury's Best Customers",
+"desc": "\"Crazy People\" Who \"You Milk Like Cows\": Gucci-Owner Kering CEO Describes Luxury's Best Customers If you spend €100,000 a year on luxury goods, the CEO of Gucci's parent would like you to know two things: he likes you very much, and there is probably something wrong with you. That is the gist of a video which surfaced online on Tuesday, filmed at Gucci's December 4 town hall in Florence. In it Ker",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-30T11:55:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
+"day": "2026-12-30"
+},
+{
+"link": "https://www.zerohedge.com/political/migrant-smugglers-struggling-financially-due-trumps-border-lockdown",
+"title": "Migrant Smugglers \"Struggling Financially\" Due To Trump's Border Lockdown",
+"desc": "Migrant Smugglers \"Struggling Financially\" Due To Trump's Border Lockdown The Trump Administration's lockdown of the southern border is perhaps the most successful in US history; acting as undeniable proof that the actions of pro-immigration politicians can be reversed through basic policy initiatives. It wasn't even necessary to build a wall, though a wall might also be nice to have. Despite lega",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2026-12-30T09:15:00+00:00",
+"seen": "2026-12-30T13:20:16.303717+00:00",
 "day": "2026-12-30"
 }
 ]
