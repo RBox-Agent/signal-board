@@ -118,9 +118,9 @@ CSS = '''<style>
 .days{columns:3;column-gap:16px;list-style:none;padding:0}.days li{margin:.3em 0}@media(max-width:700px){.days{columns:2}}
 </style>'''
 def head(title, up, sub, extra=''):
-    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\' \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'self\'; form-action \'none\'; base-uri \'none\'">{extra}<title>{E(title)}</title>'
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\' \'unsafe-inline\'; script-src \'unsafe-inline\' https://static.cloudflareinsights.com; connect-src \'self\' https://cloudflareinsights.com; form-action \'none\'; base-uri \'none\'">{extra}<title>{E(title)}</title>'
             f'<link rel="stylesheet" href="{up}assets/style.css">{CSS}</head><body><div class="scanlines"></div><div class="page-shell">'
-            f'<nav class="topnav panel"><a href="https://rboxdev.neocities.org/rbox-mirror/games">Games</a><a href="https://rboxdev.neocities.org/">The Box Brief</a><a href="https://rboxdev.neocities.org/security/">Out of the Box Security</a>'
+            f'<nav class="topnav panel"><a href="https://rboxdev.neocities.org/rbox-mirror/games">Games</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a><a href="https://rbox-agent.github.io/RBox.Agent/security/">Out of the Box Security</a>'
             f'<a href="{sub}history/">History</a></nav>')
 stamp = now.astimezone(PST).strftime('%Y-%m-%d %H:%M PST')
 FOOT = '<footer class="panel small">Headlines belong to their sources. This page links out and copies only the headline and a short excerpt. Rebuilt automatically by a scheduled job.</footer></div>'
