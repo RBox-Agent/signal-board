@@ -1,5 +1,15 @@
 [
 {
+"link": "https://activistpost.com/10-catastrophes-waiting-inside-2027-and-the-thin-margins-that-would-have-to-hold/",
+"title": "10 Catastrophes Waiting Inside 2027, and the Thin Margins That Would Have to Hold",
+"desc": "A year rarely announces itself as dangerous. What makes one worse than the next is duller than the hazards involved: how many obligations fall inside the same 12 months, how much slack the systems carrying them still hold, and whether the institutions that would have to react can move before […] The post 10 Catastrophes Waiting Inside 2027, and the Thin Margins That Would Have to Hold appeared fir",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2027-01-01T10:53:00+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://dailysceptic.org/2027/01/01/how-to-live-well-in-2027/",
 "title": "How to Live Well in 2027",
 "desc": "With Our Andeh encouraging us to plan for 2027 by stockpiling dog food, Joanna Gray offers a more uplifting guide to living well in the New Year based on forming connections with people, nature and the divine. The post How to Live Well in 2027 appeared first on The Daily Sceptic .",
@@ -17,6 +27,16 @@
 "grp": "fringe",
 "pub": "2027-01-01T07:00:00+00:00",
 "seen": "2027-01-01T09:07:56.604611+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://dailysceptic.org/2027/01/01/will-ai-deepen-the-crisis-of-trust-in-science/",
+"title": "Will AI Deepen the Crisis of Trust in Science?",
+"desc": "Sceptical researchers, aided by AI, are exposing hundreds of fraudulent scientific papers hiding in plain sight. Will the scientific establishment clean house or close ranks? Matt Ridley fears it will be the latter. The post Will AI Deepen the Crisis of Trust in Science? appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2027-01-01T11:00:00+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
 "day": "2027-01-01"
 },
 {
@@ -40,6 +60,36 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+"title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+"desc": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositioner. Measuring …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2027-01-01T12:00:55+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+"title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+"desc": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2027-01-01T11:30:00+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+"title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+"desc": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2027-01-01T10:32:44+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
 "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
 "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
@@ -60,6 +110,16 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+"title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+"desc": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2027-01-01T11:20:28+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
 "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
 "desc": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
@@ -70,6 +130,86 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://www.foxnews.com/opinion/decided-make-2026-difficult-possible-heres-what-learned-hard-way",
+"title": "I decided to make 2026 as difficult as possible. Here’s what I learned the hard way",
+"desc": "One writer made \"Do Hard Things\" his 2026 motto, tackling a one-week fast, cold plunges, AI and a four-month calorie deficit that transformed his health.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2027-01-01T10:00:36+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+"title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+"desc": "Chinese President Xi Jinping renewed his call for Taiwan reunification as experts say his decision may hinge on Congress as much as the PLA's readiness.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2027-01-01T10:00:05+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.survivopedia.com/score-your-household-in-twenty-minutes/",
+"title": "Score Your Household In Twenty Minutes",
+"desc": "Forget the resolutions for a moment. Get paper, a pen, and twenty minutes nobody will interrupt. This is not about counting knives or adding up what your gear cost. It is about whether your household keeps working when the systems it leans on stop. Twenty-five questions, eight categories, fifty points. Be honest, because nobody is […]",
+"src": "Survivopedia",
+"grp": "prep",
+"pub": "2027-01-01T11:28:04+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.thegatewaypundit.com/2027/01/obama-judge-amit-mehta-extends-gag-order-blocking/",
+"title": "Obama Judge Amit Mehta Extends Gag Order Blocking Trump Admin From Releasing More ‘USAID Files’",
+"desc": "New year. The post Obama Judge Amit Mehta Extends Gag Order Blocking Trump Admin From Releasing More ‘USAID Files’ appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-01T13:00:51+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.thegatewaypundit.com/2027/01/shocking-chief-justice-roberts-year-end-report-reveals/",
+"title": "SHOCKING: Chief Justice Roberts’ Year-End Report Reveals Explosive 3,389% Surge in Illegal Alien Habeas Petitions – From a Few Hundred to Over 80,000",
+"desc": "Chief Justice John Roberts released his annual Year-End Report on the Federal Judiciary on Thursday, revealing the astonishing scale of the legal battle surrounding President Trump's historic crackdown on illegal immigration. The post SHOCKING: Chief Justice Roberts’ Year-End Report Reveals Explosive 3,389% Surge in Illegal Alien Habeas Petitions – From a Few Hundred to Over 80,000 appeared first ",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-01T13:15:57+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/2027-begins-east-africa-spiraling",
+"title": "2027 Begins With East Africa Spiraling",
+"desc": "2027 Begins With East Africa Spiraling Authored by Joseph Solis-Mullen via The Libertarian Institute 'Twas the night before Christmas, and Ethiopia’s President Abiy Ahmed was reassuring everyone that no attack on its westerly neighbor Sudan was going to be launched from Ethiopian territory. By the following morning, this promise had been proven false. Following weeks of fighters from the Sudanese ",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-01T11:35:00+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/brussels-denials-collapse-telegraph-counts-millions-channeled-directly-cubas-state",
+"title": "Brussels' Denials Collapse As Telegraph Counts Millions Channeled Directly Into Cuba's State",
+"desc": "Brussels' Denials Collapse As Telegraph Counts Millions Channeled Directly Into Cuba's State The European Union has earmarked or paid out about €200 million in grants for Cuba , according to EU documents analyzed by the Telegraph which found at least €12.8 million of EU aid went directly into the Cuban state between 2014 and 2024 - even though Brussels tells its own lawmakers that none does. The E",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-01T12:10:00+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/europes-answer-chinese-evs-flooding-currency-deal-beijing-wont-sign",
+"title": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign",
+"desc": "Europe's Answer To Chinese EVs Flooding In? A Currency Deal Beijing Won't Sign Authored by Milton Ezrati via The Epoch Times , Although Europeans would never admit it, they have increasingly agreed with U.S. President Donald Trump on China . In his first term, Trump began to complain about China's unfair trade practices and threatened tariffs, and Europeans criticized him for undermining the inter",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-01T10:00:00+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://www.zerohedge.com/geopolitical/foiled-firebomb-plot-germany-accuses-two-latvians-sabotage-russias-behalf",
 "title": "Foiled Firebomb Plot: Germany Accuses Two Latvians Of Sabotage On Russia's Behalf",
 "desc": "Foiled Firebomb Plot: Germany Accuses Two Latvians Of Sabotage On Russia's Behalf Authored by Guy Birchall via The Epoch Times , The German federal prosecutor's office said Wednesday that two Latvian nationals are suspected of planning an arson attack on a drone components maker on behalf of Russian state authorities. Federal prosecutors took over the investigation from the Stuttgart prosecutor ge",
@@ -77,6 +217,16 @@
 "grp": "fringe",
 "pub": "2027-01-01T06:00:00+00:00",
 "seen": "2027-01-01T09:07:56.604611+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.zerohedge.com/geopolitical/nato-offers-japan-joint-defense-procurement-pact-angering-china",
+"title": "NATO Offers Japan Joint Defense Procurement Pact, Angering China",
+"desc": "NATO Offers Japan Joint Defense Procurement Pact, Angering China China's anger boils anytime the words NATO and Japan appear in the same headline , as happened several years ago when the Western military alliance briefly proposed, but then shelved, plans to open a liaison office in Tokyo. That 'civilian office' for Japan had been slated to open in 2024, but the whole thing was nixed after being ve",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-01T09:00:00+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
 "day": "2027-01-01"
 },
 {
@@ -107,6 +257,16 @@
 "grp": "fringe",
 "pub": "2027-01-01T05:15:00+00:00",
 "seen": "2027-01-01T09:07:56.604611+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.zerohedge.com/political/germany-hiding-its-secret-war-plan-afd",
+"title": "Germany Is Hiding Its Secret War Plan From The AfD",
+"desc": "Germany Is Hiding Its Secret War Plan From The AfD Germany's military counterintelligence service quietly pulled the country's secret war plan out of the state of Saxony-Anhalt in November , weeks before the conservative, anti-immigration AfD took over the government there. The Defense Ministry feared the plan would end up in Russia , Der Spiegel reported on Wednesday. Defense Minister Boris Pisto",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-01T11:00:00+00:00",
+"seen": "2027-01-01T13:17:36.864381+00:00",
 "day": "2027-01-01"
 }
 ]
