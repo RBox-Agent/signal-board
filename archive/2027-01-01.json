@@ -20,6 +20,16 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://activistpost.com/canada-is-telling-citizens-to-stockpile-cash-and-other-supplies-and-uk-prime-minister-andy-burnham-is-warning-of-a-situation-where-people-cant-withdraw-their-money/",
+"title": "Canada Is Telling Citizens To Stockpile Cash And Other Supplies, And UK Prime Minister Andy Burnham Is Warning Of “A Situation Where People Can’t Withdraw Their Money”",
+"desc": "Across the globe, governments have been quietly urging their citizens to hoard food, water, and emergency supplies. Now, without warning, AI-driven cyberattacks are causing crippling outages all over the world. Are we truly facing a “hackpocalypse” or is something else going on here? Just within the past few months, addressing […] The post Canada Is Telling Citizens To Stockpile Cash And Other Sup",
+"src": "Activist Post",
+"grp": "fringe",
+"pub": "2027-01-02T02:03:00+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://activistpost.com/flumongering-the-annual-ritual/",
 "title": "Flumongering, The Annual Ritual",
 "desc": "Is it me, or do other people notice that every fall, like clockwork, the New York Times reprints its signature “flumongering” script, adding a few twists that are guaranteed to ramp up concern about the nastiness of the upcoming virus season? On December 1st, health writer Dani Blum published a […] The post Flumongering, The Annual Ritual appeared first on Activist Post .",
@@ -110,6 +120,16 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://dailysceptic.org/2027/01/02/news-round-up-2114/",
+"title": "News Round-Up",
+"desc": "A summary of the most interesting stories in the past 24 hours that challenge the prevailing orthodoxy about the 'climate emergency', public health 'crises' and the supposed moral defects of Western civilisation. The post News Round-Up appeared first on The Daily Sceptic .",
+"src": "The Daily Sceptic",
+"grp": "fringe",
+"pub": "2027-01-02T01:49:35+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
 "title": "DIY E-Paper Clamshell Typer",
 "desc": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …read more",
@@ -157,6 +177,16 @@
 "grp": "cyber",
 "pub": "2027-01-02T00:00:21+00:00",
 "seen": "2027-01-02T01:24:04.233285+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
+"title": "Passively Detecting Airplanes with Weather Radar",
+"desc": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s …read more",
+"src": "Hackaday",
+"grp": "cyber",
+"pub": "2027-01-02T03:00:56+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
 "day": "2027-01-01"
 },
 {
@@ -227,6 +257,16 @@
 "grp": "cyber",
 "pub": "2027-01-01T07:02:29+00:00",
 "seen": "2027-01-01T09:07:56.604611+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+"title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+"desc": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+"src": "The Hacker News",
+"grp": "cyber",
+"pub": "2027-01-02T01:52:58+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
 "day": "2027-01-01"
 },
 {
@@ -360,6 +400,16 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+"title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+"desc": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2027-01-02T01:26:32+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://www.foxnews.com/tech/could-ai-crack-encryption-protects-your-money",
 "title": "Could AI crack encryption that protects your money?",
 "desc": "The National Security Agency urged faster post-quantum encryption moves after AI firms disclosed discoveries. Virtru's John Ackerly says be skeptical.",
@@ -387,6 +437,16 @@
 "grp": "cyber",
 "pub": "2027-01-01T15:53:18+00:00",
 "seen": "2027-01-01T17:00:01.465448+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+"title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+"desc": "Iran fired missiles and drones at U.S. and Israeli targets across the Middle East under Operation Fath al-Mubin, triggering sirens in Israel and Kuwait.",
+"src": "Fox News",
+"grp": "cyber",
+"pub": "2027-01-02T03:00:56+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
 "day": "2027-01-01"
 },
 {
@@ -500,6 +560,16 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://www.thegatewaypundit.com/2027/01/central-command-releases-footage-major-combat-operations-against/",
+"title": "Central Command Releases Unclassified Footage of US Military Dropping MOAB on Iran… and Other Combat Operations (VIDEO)",
+"desc": "Central Command on Friday released footage of the major combat operations against Iran after President Trump confirmed a new round of strikes against Tehran. The post Central Command Releases Unclassified Footage of US Military Dropping MOAB on Iran… and Other Combat Operations (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-02T02:40:36+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://www.thegatewaypundit.com/2027/01/chief-justice-john-roberts-takes-apparent-swipe-president/",
 "title": "Chief Justice John Roberts Takes Apparent Swipe at President Trump in Year-End Report — Praises Democrat President Harry Truman for Keeping His Anger at Supreme Court to Himself",
 "desc": "Just days before the Democrats seize control of both chambers of Congress in January 2027, Chief Justice John Roberts dropped his annual Year-End Report on the Federal Judiciary on New Year's Eve, and he couldn't resist taking a pointed, not-too-subtle shot at President Donald Trump. The post Chief Justice John Roberts Takes Apparent Swipe at President Trump in Year-End Report — Praises Democrat P",
@@ -507,6 +577,16 @@
 "grp": "fringe",
 "pub": "2027-01-01T13:30:12+00:00",
 "seen": "2027-01-01T17:00:01.465448+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.thegatewaypundit.com/2027/01/city-official-california-floats-idea-government-owned-community/",
+"title": "City Official in California Floats Idea of Government-Owned ‘Community’ Restaurants (VIDEO)",
+"desc": "Krystle Palmer is the new City Treasurer of Burbank, California. The post City Official in California Floats Idea of Government-Owned ‘Community’ Restaurants (VIDEO) appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-02T03:40:23+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
 "day": "2027-01-01"
 },
 {
@@ -527,6 +607,16 @@
 "grp": "fringe",
 "pub": "2027-01-01T21:00:01+00:00",
 "seen": "2027-01-02T01:24:04.233285+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.thegatewaypundit.com/2027/01/dsa-thanked-its-cuban-partners-u-s-sanctioned/",
+"title": "DSA Thanked Its Cuban “Partners.” The U.S. Sanctioned Them for Subversion. Now the DOJ Is Investigating",
+"desc": "The Democratic Socialists of America (DSA), the largest socialist organization in the United States, could become a target of a federal criminal investigation into \"pro-Cuba communist activists\" that senior Trump administration officials described to Axios on January 1. The post DSA Thanked Its Cuban “Partners.” The U.S. Sanctioned Them for Subversion. Now the DOJ Is Investigating appeared first o",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-02T01:40:41+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
 "day": "2027-01-01"
 },
 {
@@ -590,6 +680,16 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://www.thegatewaypundit.com/2027/01/historic-escalation-u-s-unleashes-mother-all-bombs/",
+"title": "HISTORIC ESCALATION: U.S. Unleashes the ‘Mother of All Bombs’ on Iran for the First Time in the War",
+"desc": "President Donald Trump has once again ordered the deployment of America’s largest non-nuclear bomb. The post HISTORIC ESCALATION: U.S. Unleashes the ‘Mother of All Bombs’ on Iran for the First Time in the War appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-02T02:00:15+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://www.thegatewaypundit.com/2027/01/iran-backed-terror-group-accepts-iraqs-order-give/",
 "title": "Iran-Backed Terror Group Accepts Iraq’s Order to Give Up Two Units but Pledges Support for Iran",
 "desc": "Harakat al-Nujaba (Movement of the Noble Ones), an Iran-backed militia that the United States designates as a terrorist organization, has accepted an Iraqi government order to give up two of its armed units. The post Iran-Backed Terror Group Accepts Iraq’s Order to Give Up Two Units but Pledges Support for Iran appeared first on The Gateway Pundit .",
@@ -610,6 +710,16 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://www.thegatewaypundit.com/2027/01/iraqs-u-s-backed-prime-minister-cuts-deal/",
+"title": "Iraq’s U.S.-Backed Prime Minister Cuts Deal With Terror Leader Who Has $10 Million U.S. Bounty",
+"desc": "Iraqi Prime Minister Ali al-Zaidi met on Tuesday, December 29, with Abu Hussein al-Hamidawi, secretary-general of the Iran-backed terrorist group Kataib Hezbollah (Hezbollah Battalions), and reached an agreement with him. The post Iraq’s U.S.-Backed Prime Minister Cuts Deal With Terror Leader Who Has $10 Million U.S. Bounty appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-02T02:20:28+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://www.thegatewaypundit.com/2027/01/least-three-people-injured-after-jetblue-plane-lands/",
 "title": "At Least Five People Injured After JetBlue Plane Lands in Fort Lauderdale with Nose Gear Collapsed",
 "desc": "At least five people were injured after a JetBlue plane landed at Fort Lauderdale Airport on Friday with the nose gear collapsed. The post At Least Five People Injured After JetBlue Plane Lands in Fort Lauderdale with Nose Gear Collapsed appeared first on The Gateway Pundit .",
@@ -627,6 +737,16 @@
 "grp": "fringe",
 "pub": "2027-01-01T19:00:35+00:00",
 "seen": "2027-01-01T20:56:36.654469+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.thegatewaypundit.com/2027/01/new-york-democrat-wants-require-gun-owners-have/",
+"title": "New York Democrat Wants to Require Gun Owners to Have $1 Million in Liability Insurance Coverage",
+"desc": "If Democratic Assemblywoman Nikki Lucas of New York has her way, Americans would have to have a million dollars in liability insurance coverage in order to exercise their God-given Second Amendment rights, enshrined in the U.S. The post New York Democrat Wants to Require Gun Owners to Have $1 Million in Liability Insurance Coverage appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-02T03:20:27+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
 "day": "2027-01-01"
 },
 {
@@ -727,6 +847,16 @@
 "grp": "fringe",
 "pub": "2027-01-02T00:20:50+00:00",
 "seen": "2027-01-02T01:24:04.233285+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.thegatewaypundit.com/2027/01/trump-is-right-federal-reserve-is-serious-threat/",
+"title": "Trump Is Right: The Federal Reserve Is a Serious Threat to America",
+"desc": "President Donald Trump declared the Federal Reserve the nation’s “biggest and most dangerous enemy” in a Truth Social post last week, ranking the central bank ahead of China, Russia, or any foreign adversary. The post Trump Is Right: The Federal Reserve Is a Serious Threat to America appeared first on The Gateway Pundit .",
+"src": "Gateway Pundit",
+"grp": "fringe",
+"pub": "2027-01-02T03:00:14+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
 "day": "2027-01-01"
 },
 {
@@ -980,6 +1110,16 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://www.zerohedge.com/markets/born-alive-bill-dies-sunday-democrat-doctor-who-called-it-cruel-becomes-senator-monday",
+"title": "Born-Alive Bill Dies Sunday. The Democrat Doctor Who Called It 'Cruel' Becomes A Senator Monday",
+"desc": "Born-Alive Bill Dies Sunday. The Democrat Doctor Who Called It 'Cruel' Becomes A Senator Monday The Minnesota Democratic Rep. and OB-GYN who fought against a bill to protect babies who survive abortions - calling it \"cruel\" - is about to become a US senator . And when Democrats take over the House and Senate, the bill itself will be aborted, so to speak. Rep. Kelly Morrison (D-MN), an obstetrician",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-02T03:40:00+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://www.zerohedge.com/markets/box-truck-reportedly-explodes-manhattans-east-village",
 "title": "Box Truck Reportedly Explodes In Manhattan's East Village",
 "desc": "Box Truck Reportedly Explodes In Manhattan's East Village Footage circulating on X shows FDNY firefighters responding to the scene of a reported box truck explosion at 209 East 10th Street in Manhattan's East Village. The box truck was parked outside a Vietnamese restaurant called Madame Vo at the time of the blast. X user Breaking 911 reports: Five people were injured in the Manhattan truck explo",
@@ -1010,6 +1150,26 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://www.zerohedge.com/medical/real-reason-your-hospital-wont-tell-you-price",
+"title": "The Real Reason Your Hospital Won't Tell You The Price",
+"desc": "The Real Reason Your Hospital Won't Tell You The Price Authored by Jeffrey A. Tucker via The Epoch Times , For years, people have observed how crazy it is that vast swaths of our medical system have no posted prices for anything . You are at the doctor and he tells you to get an MRI on your ankle. How much is it? No one can seem to tell you. It's the same with all other diagnostics. You find out w",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-02T03:05:00+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.zerohedge.com/medical/state-banks-nearly-every-newborns-blood-and-researchers-tap-two-decades-it-without-asking",
+"title": "This State Banks Nearly Every Newborn's Blood, And Researchers Tap Two Decades Of It Without Asking",
+"desc": "This State Banks Nearly Every Newborn's Blood, And Researchers Tap Two Decades Of It Without Asking Authored by Jon Fleetwood via Modernity.news , The Michigan Department of Health and Human Services (MDHHS) has stockpiled newborn blood samples from more than 4 million people and allows researchers to access nearly two decades' worth of specimens without obtaining informed consent, according to it",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-02T01:55:00+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://www.zerohedge.com/military/whats-hiding-inside-area-51-new-photos-offer-rare-glimpse-pentagons-black-budget",
 "title": "What's Hiding Inside Area 51? New Photos Offer Rare Glimpse Into Pentagon's Black-Budget Playground",
 "desc": "What's Hiding Inside Area 51? New Photos Offer Rare Glimpse Into Pentagon's Black-Budget Playground There's been a series of UAP-related news stories over the past year, particularly in recent months, following the Trump administration's push to declassify government UFO records. The proliferation of headlines about unidentified anomalous phenomena (UAPs), once known as UFOs, has certainly sparked",
@@ -1017,6 +1177,16 @@
 "grp": "fringe",
 "pub": "2027-01-01T16:20:00+00:00",
 "seen": "2027-01-01T20:56:36.654469+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.zerohedge.com/personal-finance/will-2027-be-year-consumers-unleash-ai-agents-haggle-big-ticket-items",
+"title": "Will 2027 Be The Year Consumers Unleash AI Agents To Haggle Big-Ticket Items?",
+"desc": "Will 2027 Be The Year Consumers Unleash AI Agents To Haggle Big-Ticket Items? The relentless barrage of doom and gloom from AI doomers about societal collapse and humanity's extinction sounds like it was copied from the \" climate crisis \" information operations playbook, with AI safety nonprofits and aligned PR firms doing the dirty work in the corporate press. However here's an of how AI bots giv",
+"src": "ZeroHedge",
+"grp": "fringe",
+"pub": "2027-01-02T01:20:00+00:00",
+"seen": "2027-01-02T05:03:06.028668+00:00",
 "day": "2027-01-01"
 },
 {
